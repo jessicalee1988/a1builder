@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "v001",
+    "topic": "School",
+    "word": "book",
+    "ipa": "/bʊk/",
+    "meaning_vi": "quyển sách",
+    "audioText": "book"
+  },
+  {
+    "id": "v002",
+    "topic": "School",
+    "word": "pen",
+    "ipa": "/pen/",
+    "meaning_vi": "bút mực",
+    "audioText": "pen"
+  },
+  {
+    "id": "v003",
+    "topic": "School",
+    "word": "pencil",
+    "ipa": "/ˈpensəl/",
+    "meaning_vi": "bút chì",
+    "audioText": "pencil"
+  },
+  {
+    "id": "v004",
+    "topic": "School",
+    "word": "eraser",
+    "ipa": "/ɪˈreɪsər/",
+    "meaning_vi": "cục tẩy",
+    "audioText": "eraser"
+  },
+  {
+    "id": "v005",
+    "topic": "School",
+    "word": "ruler",
+    "ipa": "/ˈruːlər/",
+    "meaning_vi": "thước",
+    "audioText": "ruler"
+  },
+  {
+    "id": "v006",
+    "topic": "School",
+    "word": "bag",
+    "ipa": "/bæɡ/",
+    "meaning_vi": "cặp sách",
+    "audioText": "bag"
+  },
+  {
+    "id": "v007",
+    "topic": "School",
+    "word": "desk",
+    "ipa": "/desk/",
+    "meaning_vi": "bàn học",
+    "audioText": "desk"
+  },
+  {
+    "id": "v008",
+    "topic": "School",
+    "word": "chair",
+    "ipa": "/tʃeər/",
+    "meaning_vi": "ghế",
+    "audioText": "chair"
+  },
+  {
+    "id": "v009",
+    "topic": "School",
+    "word": "teacher",
+    "ipa": "/ˈtiːtʃər/",
+    "meaning_vi": "giáo viên",
+    "audioText": "teacher"
+  },
+  {
+    "id": "v010",
+    "topic": "School",
+    "word": "student",
+    "ipa": "/ˈstjuːdənt/",
+    "meaning_vi": "học sinh",
+    "audioText": "student"
+  },
+  {
+    "id": "v011",
+    "topic": "Color",
+    "word": "red",
+    "ipa": "/red/",
+    "meaning_vi": "đỏ",
+    "audioText": "red"
+  },
+  {
+    "id": "v012",
+    "topic": "Color",
+    "word": "blue",
+    "ipa": "/bluː/",
+    "meaning_vi": "xanh dương",
+    "audioText": "blue"
+  },
+  {
+    "id": "v013",
+    "topic": "Color",
+    "word": "green",
+    "ipa": "/ɡriːn/",
+    "meaning_vi": "xanh lá",
+    "audioText": "green"
+  },
+  {
+    "id": "v014",
+    "topic": "Color",
+    "word": "yellow",
+    "ipa": "/ˈjeləʊ/",
+    "meaning_vi": "vàng",
+    "audioText": "yellow"
+  },
+  {
+    "id": "v015",
+    "topic": "Color",
+    "word": "black",
+    "ipa": "/blæk/",
+    "meaning_vi": "đen",
+    "audioText": "black"
+  },
+  {
+    "id": "v016",
+    "topic": "Color",
+    "word": "white",
+    "ipa": "/waɪt/",
+    "meaning_vi": "trắng",
+    "audioText": "white"
+  },
+  {
+    "id": "v017",
+    "topic": "Color",
+    "word": "pink",
+    "ipa": "/pɪŋk/",
+    "meaning_vi": "hồng",
+    "audioText": "pink"
+  },
+  {
+    "id": "v018",
+    "topic": "Color",
+    "word": "orange",
+    "ipa": "/ˈɒrɪndʒ/",
+    "meaning_vi": "cam",
+    "audioText": "orange"
+  },
+  {
+    "id": "v019",
+    "topic": "Color",
+    "word": "brown",
+    "ipa": "/braʊn/",
+    "meaning_vi": "nâu",
+    "audioText": "brown"
+  },
+  {
+    "id": "v020",
+    "topic": "Color",
+    "word": "purple",
+    "ipa": "/ˈpɜːpl/",
+    "meaning_vi": "tím",
+    "audioText": "purple"
+  },
+  {
+    "id": "v021",
+    "topic": "Number",
+    "word": "one",
+    "ipa": "/wʌn/",
+    "meaning_vi": "1",
+    "audioText": "one"
+  },
+  {
+    "id": "v022",
+    "topic": "Number",
+    "word": "two",
+    "ipa": "/tuː/",
+    "meaning_vi": "2",
+    "audioText": "two"
+  },
+  {
+    "id": "v023",
+    "topic": "Number",
+    "word": "three",
+    "ipa": "/θriː/",
+    "meaning_vi": "3",
+    "audioText": "three"
+  },
+  {
+    "id": "v024",
+    "topic": "Number",
+    "word": "four",
+    "ipa": "/fɔː/",
+    "meaning_vi": "4",
+    "audioText": "four"
+  },
+  {
+    "id": "v025",
+    "topic": "Number",
+    "word": "five",
+    "ipa": "/faɪv/",
+    "meaning_vi": "5",
+    "audioText": "five"
+  },
+  {
+    "id": "v026",
+    "topic": "Number",
+    "word": "six",
+    "ipa": "/sɪks/",
+    "meaning_vi": "6",
+    "audioText": "six"
+  },
+  {
+    "id": "v027",
+    "topic": "Number",
+    "word": "seven",
+    "ipa": "/ˈsevən/",
+    "meaning_vi": "7",
+    "audioText": "seven"
+  },
+  {
+    "id": "v028",
+    "topic": "Number",
+    "word": "eight",
+    "ipa": "/eɪt/",
+    "meaning_vi": "8",
+    "audioText": "eight"
+  },
+  {
+    "id": "v029",
+    "topic": "Number",
+    "word": "nine",
+    "ipa": "/naɪn/",
+    "meaning_vi": "9",
+    "audioText": "nine"
+  },
+  {
+    "id": "v030",
+    "topic": "Number",
+    "word": "ten",
+    "ipa": "/ten/",
+    "meaning_vi": "10",
+    "audioText": "ten"
+  },
+  {
+    "id": "v031",
+    "topic": "Family",
+    "word": "mother",
+    "ipa": "/ˈmʌðər/",
+    "meaning_vi": "mẹ",
+    "audioText": "mother"
+  },
+  {
+    "id": "v032",
+    "topic": "Family",
+    "word": "father",
+    "ipa": "/ˈfɑːðər/",
+    "meaning_vi": "bố",
+    "audioText": "father"
+  },
+  {
+    "id": "v033",
+    "topic": "Family",
+    "word": "brother",
+    "ipa": "/ˈbrʌðər/",
+    "meaning_vi": "anh/em trai",
+    "audioText": "brother"
+  },
+  {
+    "id": "v034",
+    "topic": "Family",
+    "word": "sister",
+    "ipa": "/ˈsɪstər/",
+    "meaning_vi": "chị/em gái",
+    "audioText": "sister"
+  },
+  {
+    "id": "v035",
+    "topic": "Family",
+    "word": "grandmother",
+    "ipa": "/ˈɡrænˌmʌðər/",
+    "meaning_vi": "bà",
+    "audioText": "grandmother"
+  },
+  {
+    "id": "v036",
+    "topic": "Family",
+    "word": "grandfather",
+    "ipa": "/ˈɡrænˌfɑːðər/",
+    "meaning_vi": "ông",
+    "audioText": "grandfather"
+  },
+  {
+    "id": "v037",
+    "topic": "Family",
+    "word": "family",
+    "ipa": "/ˈfæməli/",
+    "meaning_vi": "gia đình",
+    "audioText": "family"
+  },
+  {
+    "id": "v038",
+    "topic": "Family",
+    "word": "baby",
+    "ipa": "/ˈbeɪbi/",
+    "meaning_vi": "em bé",
+    "audioText": "baby"
+  },
+  {
+    "id": "v039",
+    "topic": "Family",
+    "word": "son",
+    "ipa": "/sʌn/",
+    "meaning_vi": "con trai",
+    "audioText": "son"
+  },
+  {
+    "id": "v040",
+    "topic": "Family",
+    "word": "daughter",
+    "ipa": "/ˈdɔːtər/",
+    "meaning_vi": "con gái",
+    "audioText": "daughter"
+  },
+  {
+    "id": "v041",
+    "topic": "Body",
+    "word": "head",
+    "ipa": "/hed/",
+    "meaning_vi": "đầu",
+    "audioText": "head"
+  },
+  {
+    "id": "v042",
+    "topic": "Body",
+    "word": "eye",
+    "ipa": "/aɪ/",
+    "meaning_vi": "mắt",
+    "audioText": "eye"
+  },
+  {
+    "id": "v043",
+    "topic": "Body",
+    "word": "ear",
+    "ipa": "/ɪər/",
+    "meaning_vi": "tai",
+    "audioText": "ear"
+  },
+  {
+    "id": "v044",
+    "topic": "Body",
+    "word": "nose",
+    "ipa": "/nəʊz/",
+    "meaning_vi": "mũi",
+    "audioText": "nose"
+  },
+  {
+    "id": "v045",
+    "topic": "Body",
+    "word": "mouth",
+    "ipa": "/maʊθ/",
+    "meaning_vi": "miệng",
+    "audioText": "mouth"
+  },
+  {
+    "id": "v046",
+    "topic": "Body",
+    "word": "hand",
+    "ipa": "/hænd/",
+    "meaning_vi": "bàn tay",
+    "audioText": "hand"
+  },
+  {
+    "id": "v047",
+    "topic": "Body",
+    "word": "arm",
+    "ipa": "/ɑːm/",
+    "meaning_vi": "cánh tay",
+    "audioText": "arm"
+  },
+  {
+    "id": "v048",
+    "topic": "Body",
+    "word": "leg",
+    "ipa": "/leɡ/",
+    "meaning_vi": "chân",
+    "audioText": "leg"
+  },
+  {
+    "id": "v049",
+    "topic": "Body",
+    "word": "foot",
+    "ipa": "/fʊt/",
+    "meaning_vi": "bàn chân",
+    "audioText": "foot"
+  },
+  {
+    "id": "v050",
+    "topic": "Body",
+    "word": "hair",
+    "ipa": "/heər/",
+    "meaning_vi": "tóc",
+    "audioText": "hair"
+  },
+  {
+    "id": "v051",
+    "topic": "Food",
+    "word": "rice",
+    "ipa": "/raɪs/",
+    "meaning_vi": "cơm",
+    "audioText": "rice"
+  },
+  {
+    "id": "v052",
+    "topic": "Food",
+    "word": "bread",
+    "ipa": "/bred/",
+    "meaning_vi": "bánh mì",
+    "audioText": "bread"
+  },
+  {
+    "id": "v053",
+    "topic": "Food",
+    "word": "egg",
+    "ipa": "/eɡ/",
+    "meaning_vi": "trứng",
+    "audioText": "egg"
+  },
+  {
+    "id": "v054",
+    "topic": "Food",
+    "word": "milk",
+    "ipa": "/mɪlk/",
+    "meaning_vi": "sữa",
+    "audioText": "milk"
+  },
+  {
+    "id": "v055",
+    "topic": "Food",
+    "word": "water",
+    "ipa": "/ˈwɔːtər/",
+    "meaning_vi": "nước",
+    "audioText": "water"
+  },
+  {
+    "id": "v056",
+    "topic": "Food",
+    "word": "apple",
+    "ipa": "/ˈæpl/",
+    "meaning_vi": "táo",
+    "audioText": "apple"
+  },
+  {
+    "id": "v057",
+    "topic": "Food",
+    "word": "banana",
+    "ipa": "/bəˈnɑːnə/",
+    "meaning_vi": "chuối",
+    "audioText": "banana"
+  },
+  {
+    "id": "v058",
+    "topic": "Food",
+    "word": "orange",
+    "ipa": "/ˈɒrɪndʒ/",
+    "meaning_vi": "cam",
+    "audioText": "orange"
+  },
+  {
+    "id": "v059",
+    "topic": "Food",
+    "word": "chicken",
+    "ipa": "/ˈtʃɪkɪn/",
+    "meaning_vi": "gà",
+    "audioText": "chicken"
+  },
+  {
+    "id": "v060",
+    "topic": "Food",
+    "word": "fish",
+    "ipa": "/fɪʃ/",
+    "meaning_vi": "cá",
+    "audioText": "fish"
+  },
+  {
+    "id": "v061",
+    "topic": "Animal",
+    "word": "dog",
+    "ipa": "/dɒɡ/",
+    "meaning_vi": "chó",
+    "audioText": "dog"
+  },
+  {
+    "id": "v062",
+    "topic": "Animal",
+    "word": "cat",
+    "ipa": "/kæt/",
+    "meaning_vi": "mèo",
+    "audioText": "cat"
+  },
+  {
+    "id": "v063",
+    "topic": "Animal",
+    "word": "bird",
+    "ipa": "/bɜːd/",
+    "meaning_vi": "chim",
+    "audioText": "bird"
+  },
+  {
+    "id": "v064",
+    "topic": "Animal",
+    "word": "duck",
+    "ipa": "/dʌk/",
+    "meaning_vi": "vịt",
+    "audioText": "duck"
+  },
+  {
+    "id": "v065",
+    "topic": "Animal",
+    "word": "cow",
+    "ipa": "/kaʊ/",
+    "meaning_vi": "bò",
+    "audioText": "cow"
+  },
+  {
+    "id": "v066",
+    "topic": "Animal",
+    "word": "pig",
+    "ipa": "/pɪɡ/",
+    "meaning_vi": "heo",
+    "audioText": "pig"
+  },
+  {
+    "id": "v067",
+    "topic": "Animal",
+    "word": "horse",
+    "ipa": "/hɔːs/",
+    "meaning_vi": "ngựa",
+    "audioText": "horse"
+  },
+  {
+    "id": "v068",
+    "topic": "Animal",
+    "word": "fish",
+    "ipa": "/fɪʃ/",
+    "meaning_vi": "cá",
+    "audioText": "fish"
+  },
+  {
+    "id": "v069",
+    "topic": "Animal",
+    "word": "chicken",
+    "ipa": "/ˈtʃɪkɪn/",
+    "meaning_vi": "gà",
+    "audioText": "chicken"
+  },
+  {
+    "id": "v070",
+    "topic": "Animal",
+    "word": "rabbit",
+    "ipa": "/ˈræbɪt/",
+    "meaning_vi": "thỏ",
+    "audioText": "rabbit"
+  },
+  {
+    "id": "v071",
+    "topic": "Weather",
+    "word": "sunny",
+    "ipa": "/ˈsʌni/",
+    "meaning_vi": "nắng",
+    "audioText": "sunny"
+  },
+  {
+    "id": "v072",
+    "topic": "Weather",
+    "word": "rainy",
+    "ipa": "/ˈreɪni/",
+    "meaning_vi": "mưa",
+    "audioText": "rainy"
+  },
+  {
+    "id": "v073",
+    "topic": "Weather",
+    "word": "windy",
+    "ipa": "/ˈwɪndi/",
+    "meaning_vi": "gió",
+    "audioText": "windy"
+  },
+  {
+    "id": "v074",
+    "topic": "Weather",
+    "word": "cloudy",
+    "ipa": "/ˈklaʊdi/",
+    "meaning_vi": "nhiều mây",
+    "audioText": "cloudy"
+  },
+  {
+    "id": "v075",
+    "topic": "Weather",
+    "word": "hot",
+    "ipa": "/hɒt/",
+    "meaning_vi": "nóng",
+    "audioText": "hot"
+  },
+  {
+    "id": "v076",
+    "topic": "Weather",
+    "word": "cold",
+    "ipa": "/kəʊld/",
+    "meaning_vi": "lạnh",
+    "audioText": "cold"
+  },
+  {
+    "id": "v077",
+    "topic": "Weather",
+    "word": "warm",
+    "ipa": "/wɔːm/",
+    "meaning_vi": "ấm",
+    "audioText": "warm"
+  },
+  {
+    "id": "v078",
+    "topic": "Weather",
+    "word": "cool",
+    "ipa": "/kuːl/",
+    "meaning_vi": "mát",
+    "audioText": "cool"
+  },
+  {
+    "id": "v079",
+    "topic": "Weather",
+    "word": "wet",
+    "ipa": "/wet/",
+    "meaning_vi": "ướt",
+    "audioText": "wet"
+  },
+  {
+    "id": "v080",
+    "topic": "Weather",
+    "word": "dry",
+    "ipa": "/draɪ/",
+    "meaning_vi": "khô",
+    "audioText": "dry"
+  },
+  {
+    "id": "v081",
+    "topic": "House",
+    "word": "house",
+    "ipa": "/haʊs/",
+    "meaning_vi": "ngôi nhà",
+    "audioText": "house"
+  },
+  {
+    "id": "v082",
+    "topic": "House",
+    "word": "room",
+    "ipa": "/ruːm/",
+    "meaning_vi": "phòng",
+    "audioText": "room"
+  },
+  {
+    "id": "v083",
+    "topic": "House",
+    "word": "kitchen",
+    "ipa": "/ˈkɪtʃɪn/",
+    "meaning_vi": "nhà bếp",
+    "audioText": "kitchen"
+  },
+  {
+    "id": "v084",
+    "topic": "House",
+    "word": "bedroom",
+    "ipa": "/ˈbedruːm/",
+    "meaning_vi": "phòng ngủ",
+    "audioText": "bedroom"
+  },
+  {
+    "id": "v085",
+    "topic": "House",
+    "word": "bathroom",
+    "ipa": "/ˈbɑːθruːm/",
+    "meaning_vi": "phòng tắm",
+    "audioText": "bathroom"
+  },
+  {
+    "id": "v086",
+    "topic": "House",
+    "word": "door",
+    "ipa": "/dɔːr/",
+    "meaning_vi": "cửa",
+    "audioText": "door"
+  },
+  {
+    "id": "v087",
+    "topic": "House",
+    "word": "window",
+    "ipa": "/ˈwɪndəʊ/",
+    "meaning_vi": "cửa sổ",
+    "audioText": "window"
+  },
+  {
+    "id": "v088",
+    "topic": "House",
+    "word": "table",
+    "ipa": "/ˈteɪbl/",
+    "meaning_vi": "bàn",
+    "audioText": "table"
+  },
+  {
+    "id": "v089",
+    "topic": "House",
+    "word": "chair",
+    "ipa": "/tʃeər/",
+    "meaning_vi": "ghế",
+    "audioText": "chair"
+  },
+  {
+    "id": "v090",
+    "topic": "House",
+    "word": "bed",
+    "ipa": "/bed/",
+    "meaning_vi": "giường",
+    "audioText": "bed"
+  },
+  {
+    "id": "v091",
+    "topic": "Clothes",
+    "word": "shirt",
+    "ipa": "/ʃɜːt/",
+    "meaning_vi": "áo sơ mi",
+    "audioText": "shirt"
+  },
+  {
+    "id": "v092",
+    "topic": "Clothes",
+    "word": "t-shirt",
+    "ipa": "/ˈtiː ʃɜːt/",
+    "meaning_vi": "áo thun",
+    "audioText": "t-shirt"
+  },
+  {
+    "id": "v093",
+    "topic": "Clothes",
+    "word": "dress",
+    "ipa": "/dres/",
+    "meaning_vi": "váy",
+    "audioText": "dress"
+  },
+  {
+    "id": "v094",
+    "topic": "Clothes",
+    "word": "skirt",
+    "ipa": "/skɜːt/",
+    "meaning_vi": "chân váy",
+    "audioText": "skirt"
+  },
+  {
+    "id": "v095",
+    "topic": "Clothes",
+    "word": "trousers",
+    "ipa": "/ˈtraʊzəz/",
+    "meaning_vi": "quần dài",
+    "audioText": "trousers"
+  },
+  {
+    "id": "v096",
+    "topic": "Clothes",
+    "word": "shorts",
+    "ipa": "/ʃɔːts/",
+    "meaning_vi": "quần short",
+    "audioText": "shorts"
+  },
+  {
+    "id": "v097",
+    "topic": "Clothes",
+    "word": "shoes",
+    "ipa": "/ʃuːz/",
+    "meaning_vi": "giày",
+    "audioText": "shoes"
+  },
+  {
+    "id": "v098",
+    "topic": "Clothes",
+    "word": "hat",
+    "ipa": "/hæt/",
+    "meaning_vi": "mũ",
+    "audioText": "hat"
+  },
+  {
+    "id": "v099",
+    "topic": "Clothes",
+    "word": "cap",
+    "ipa": "/kæp/",
+    "meaning_vi": "mũ lưỡi trai",
+    "audioText": "cap"
+  },
+  {
+    "id": "v100",
+    "topic": "Clothes",
+    "word": "coat",
+    "ipa": "/kəʊt/",
+    "meaning_vi": "áo khoác",
+    "audioText": "coat"
+  },
+  {
+    "id": "v101",
+    "topic": "Action",
+    "word": "run",
+    "ipa": "/rʌn/",
+    "meaning_vi": "chạy",
+    "audioText": "run"
+  },
+  {
+    "id": "v102",
+    "topic": "Action",
+    "word": "walk",
+    "ipa": "/wɔːk/",
+    "meaning_vi": "đi bộ",
+    "audioText": "walk"
+  },
+  {
+    "id": "v103",
+    "topic": "Action",
+    "word": "eat",
+    "ipa": "/iːt/",
+    "meaning_vi": "ăn",
+    "audioText": "eat"
+  },
+  {
+    "id": "v104",
+    "topic": "Action",
+    "word": "drink",
+    "ipa": "/drɪŋk/",
+    "meaning_vi": "uống",
+    "audioText": "drink"
+  },
+  {
+    "id": "v105",
+    "topic": "Action",
+    "word": "read",
+    "ipa": "/riːd/",
+    "meaning_vi": "đọc",
+    "audioText": "read"
+  },
+  {
+    "id": "v106",
+    "topic": "Action",
+    "word": "write",
+    "ipa": "/raɪt/",
+    "meaning_vi": "viết",
+    "audioText": "write"
+  },
+  {
+    "id": "v107",
+    "topic": "Action",
+    "word": "speak",
+    "ipa": "/spiːk/",
+    "meaning_vi": "nói",
+    "audioText": "speak"
+  },
+  {
+    "id": "v108",
+    "topic": "Action",
+    "word": "listen",
+    "ipa": "/ˈlɪsn/",
+    "meaning_vi": "nghe",
+    "audioText": "listen"
+  },
+  {
+    "id": "v109",
+    "topic": "Action",
+    "word": "watch",
+    "ipa": "/wɒtʃ/",
+    "meaning_vi": "xem",
+    "audioText": "watch"
+  },
+  {
+    "id": "v110",
+    "topic": "Action",
+    "word": "play",
+    "ipa": "/pleɪ/",
+    "meaning_vi": "chơi",
+    "audioText": "play"
+  },
+  {
+    "id": "v111",
+    "topic": "Feeling",
+    "word": "happy",
+    "ipa": "/ˈhæpi/",
+    "meaning_vi": "vui",
+    "audioText": "happy"
+  },
+  {
+    "id": "v112",
+    "topic": "Feeling",
+    "word": "sad",
+    "ipa": "/sæd/",
+    "meaning_vi": "buồn",
+    "audioText": "sad"
+  },
+  {
+    "id": "v113",
+    "topic": "Feeling",
+    "word": "angry",
+    "ipa": "/ˈæŋɡri/",
+    "meaning_vi": "giận",
+    "audioText": "angry"
+  },
+  {
+    "id": "v114",
+    "topic": "Feeling",
+    "word": "tired",
+    "ipa": "/ˈtaɪəd/",
+    "meaning_vi": "mệt",
+    "audioText": "tired"
+  },
+  {
+    "id": "v115",
+    "topic": "Feeling",
+    "word": "hungry",
+    "ipa": "/ˈhʌŋɡri/",
+    "meaning_vi": "đói",
+    "audioText": "hungry"
+  },
+  {
+    "id": "v116",
+    "topic": "Feeling",
+    "word": "thirsty",
+    "ipa": "/ˈθɜːsti/",
+    "meaning_vi": "khát",
+    "audioText": "thirsty"
+  },
+  {
+    "id": "v117",
+    "topic": "Feeling",
+    "word": "cold",
+    "ipa": "/kəʊld/",
+    "meaning_vi": "lạnh",
+    "audioText": "cold"
+  },
+  {
+    "id": "v118",
+    "topic": "Feeling",
+    "word": "hot",
+    "ipa": "/hɒt/",
+    "meaning_vi": "nóng",
+    "audioText": "hot"
+  },
+  {
+    "id": "v119",
+    "topic": "Feeling",
+    "word": "fine",
+    "ipa": "/faɪn/",
+    "meaning_vi": "khỏe",
+    "audioText": "fine"
+  },
+  {
+    "id": "v120",
+    "topic": "Feeling",
+    "word": "well",
+    "ipa": "/wel/",
+    "meaning_vi": "khỏe",
+    "audioText": "well"
+  },
+  {
+    "id": "v121",
+    "topic": "Time",
+    "word": "today",
+    "ipa": "/təˈdeɪ/",
+    "meaning_vi": "hôm nay",
+    "audioText": "today"
+  },
+  {
+    "id": "v122",
+    "topic": "Time",
+    "word": "tomorrow",
+    "ipa": "/təˈmɒrəʊ/",
+    "meaning_vi": "ngày mai",
+    "audioText": "tomorrow"
+  },
+  {
+    "id": "v123",
+    "topic": "Time",
+    "word": "yesterday",
+    "ipa": "/ˈjestədeɪ/",
+    "meaning_vi": "hôm qua",
+    "audioText": "yesterday"
+  },
+  {
+    "id": "v124",
+    "topic": "Time",
+    "word": "morning",
+    "ipa": "/ˈmɔːnɪŋ/",
+    "meaning_vi": "buổi sáng",
+    "audioText": "morning"
+  },
+  {
+    "id": "v125",
+    "topic": "Time",
+    "word": "afternoon",
+    "ipa": "/ˌɑːftəˈnuːn/",
+    "meaning_vi": "buổi chiều",
+    "audioText": "afternoon"
+  },
+  {
+    "id": "v126",
+    "topic": "Time",
+    "word": "evening",
+    "ipa": "/ˈiːvnɪŋ/",
+    "meaning_vi": "buổi tối",
+    "audioText": "evening"
+  },
+  {
+    "id": "v127",
+    "topic": "Time",
+    "word": "night",
+    "ipa": "/naɪt/",
+    "meaning_vi": "ban đêm",
+    "audioText": "night"
+  },
+  {
+    "id": "v128",
+    "topic": "Time",
+    "word": "day",
+    "ipa": "/deɪ/",
+    "meaning_vi": "ngày",
+    "audioText": "day"
+  },
+  {
+    "id": "v129",
+    "topic": "Time",
+    "word": "week",
+    "ipa": "/wiːk/",
+    "meaning_vi": "tuần",
+    "audioText": "week"
+  },
+  {
+    "id": "v130",
+    "topic": "Time",
+    "word": "month",
+    "ipa": "/mʌnθ/",
+    "meaning_vi": "tháng",
+    "audioText": "month"
+  },
+  {
+    "id": "v131",
+    "topic": "Day",
+    "word": "Monday",
+    "ipa": "/ˈmʌndeɪ/",
+    "meaning_vi": "thứ hai",
+    "audioText": "Monday"
+  },
+  {
+    "id": "v132",
+    "topic": "Day",
+    "word": "Tuesday",
+    "ipa": "/ˈtjuːzdeɪ/",
+    "meaning_vi": "thứ ba",
+    "audioText": "Tuesday"
+  },
+  {
+    "id": "v133",
+    "topic": "Day",
+    "word": "Wednesday",
+    "ipa": "/ˈwenzdeɪ/",
+    "meaning_vi": "thứ tư",
+    "audioText": "Wednesday"
+  },
+  {
+    "id": "v134",
+    "topic": "Day",
+    "word": "Thursday",
+    "ipa": "/ˈθɜːzdeɪ/",
+    "meaning_vi": "thứ năm",
+    "audioText": "Thursday"
+  },
+  {
+    "id": "v135",
+    "topic": "Day",
+    "word": "Friday",
+    "ipa": "/ˈfraɪdeɪ/",
+    "meaning_vi": "thứ sáu",
+    "audioText": "Friday"
+  },
+  {
+    "id": "v136",
+    "topic": "Day",
+    "word": "Saturday",
+    "ipa": "/ˈsætədeɪ/",
+    "meaning_vi": "thứ bảy",
+    "audioText": "Saturday"
+  },
+  {
+    "id": "v137",
+    "topic": "Day",
+    "word": "Sunday",
+    "ipa": "/ˈsʌndeɪ/",
+    "meaning_vi": "chủ nhật",
+    "audioText": "Sunday"
+  },
+  {
+    "id": "v138",
+    "topic": "Day",
+    "word": "weekend",
+    "ipa": "/ˌwiːkˈend/",
+    "meaning_vi": "cuối tuần",
+    "audioText": "weekend"
+  },
+  {
+    "id": "v139",
+    "topic": "Day",
+    "word": "holiday",
+    "ipa": "/ˈhɒlədeɪ/",
+    "meaning_vi": "ngày lễ",
+    "audioText": "holiday"
+  },
+  {
+    "id": "v140",
+    "topic": "Day",
+    "word": "school day",
+    "ipa": "/skuːl deɪ/",
+    "meaning_vi": "ngày đi học",
+    "audioText": "school day"
+  },
+  {
+    "id": "v141",
+    "topic": "Transport",
+    "word": "bike",
+    "ipa": "/baɪk/",
+    "meaning_vi": "xe đạp",
+    "audioText": "bike"
+  },
+  {
+    "id": "v142",
+    "topic": "Transport",
+    "word": "car",
+    "ipa": "/kɑːr/",
+    "meaning_vi": "xe hơi",
+    "audioText": "car"
+  },
+  {
+    "id": "v143",
+    "topic": "Transport",
+    "word": "bus",
+    "ipa": "/bʌs/",
+    "meaning_vi": "xe buýt",
+    "audioText": "bus"
+  },
+  {
+    "id": "v144",
+    "topic": "Transport",
+    "word": "train",
+    "ipa": "/treɪn/",
+    "meaning_vi": "tàu hỏa",
+    "audioText": "train"
+  },
+  {
+    "id": "v145",
+    "topic": "Transport",
+    "word": "plane",
+    "ipa": "/pleɪn/",
+    "meaning_vi": "máy bay",
+    "audioText": "plane"
+  },
+  {
+    "id": "v146",
+    "topic": "Transport",
+    "word": "boat",
+    "ipa": "/bəʊt/",
+    "meaning_vi": "thuyền",
+    "audioText": "boat"
+  },
+  {
+    "id": "v147",
+    "topic": "Transport",
+    "word": "ship",
+    "ipa": "/ʃɪp/",
+    "meaning_vi": "tàu",
+    "audioText": "ship"
+  },
+  {
+    "id": "v148",
+    "topic": "Transport",
+    "word": "motorbike",
+    "ipa": "/ˈməʊtəbaɪk/",
+    "meaning_vi": "xe máy",
+    "audioText": "motorbike"
+  },
+  {
+    "id": "v149",
+    "topic": "Transport",
+    "word": "taxi",
+    "ipa": "/ˈtæksi/",
+    "meaning_vi": "taxi",
+    "audioText": "taxi"
+  },
+  {
+    "id": "v150",
+    "topic": "Transport",
+    "word": "truck",
+    "ipa": "/trʌk/",
+    "meaning_vi": "xe tải",
+    "audioText": "truck"
+  },
+  {
+    "id": "v151",
+    "topic": "Sport",
+    "word": "football",
+    "ipa": "/ˈfʊtbɔːl/",
+    "meaning_vi": "bóng đá",
+    "audioText": "football"
+  },
+  {
+    "id": "v152",
+    "topic": "Sport",
+    "word": "basketball",
+    "ipa": "/ˈbɑːskɪtbɔːl/",
+    "meaning_vi": "bóng rổ",
+    "audioText": "basketball"
+  },
+  {
+    "id": "v153",
+    "topic": "Sport",
+    "word": "tennis",
+    "ipa": "/ˈtenɪs/",
+    "meaning_vi": "tennis",
+    "audioText": "tennis"
+  },
+  {
+    "id": "v154",
+    "topic": "Sport",
+    "word": "badminton",
+    "ipa": "/ˈbædmɪntən/",
+    "meaning_vi": "cầu lông",
+    "audioText": "badminton"
+  },
+  {
+    "id": "v155",
+    "topic": "Sport",
+    "word": "swimming",
+    "ipa": "/ˈswɪmɪŋ/",
+    "meaning_vi": "bơi",
+    "audioText": "swimming"
+  },
+  {
+    "id": "v156",
+    "topic": "Sport",
+    "word": "running",
+    "ipa": "/ˈrʌnɪŋ/",
+    "meaning_vi": "chạy",
+    "audioText": "running"
+  },
+  {
+    "id": "v157",
+    "topic": "Sport",
+    "word": "jumping",
+    "ipa": "/ˈdʒʌmpɪŋ/",
+    "meaning_vi": "nhảy",
+    "audioText": "jumping"
+  },
+  {
+    "id": "v158",
+    "topic": "Sport",
+    "word": "skipping",
+    "ipa": "/ˈskɪpɪŋ/",
+    "meaning_vi": "nhảy dây",
+    "audioText": "skipping"
+  },
+  {
+    "id": "v159",
+    "topic": "Sport",
+    "word": "yoga",
+    "ipa": "/ˈjəʊɡə/",
+    "meaning_vi": "yoga",
+    "audioText": "yoga"
+  },
+  {
+    "id": "v160",
+    "topic": "Sport",
+    "word": "cycling",
+    "ipa": "/ˈsaɪklɪŋ/",
+    "meaning_vi": "đạp xe",
+    "audioText": "cycling"
+  },
+  {
+    "id": "v161",
+    "topic": "Place",
+    "word": "school",
+    "ipa": "/skuːl/",
+    "meaning_vi": "trường học",
+    "audioText": "school"
+  },
+  {
+    "id": "v162",
+    "topic": "Place",
+    "word": "hospital",
+    "ipa": "/ˈhɒspɪtl/",
+    "meaning_vi": "bệnh viện",
+    "audioText": "hospital"
+  },
+  {
+    "id": "v163",
+    "topic": "Place",
+    "word": "park",
+    "ipa": "/pɑːk/",
+    "meaning_vi": "công viên",
+    "audioText": "park"
+  },
+  {
+    "id": "v164",
+    "topic": "Place",
+    "word": "zoo",
+    "ipa": "/zuː/",
+    "meaning_vi": "sở thú",
+    "audioText": "zoo"
+  },
+  {
+    "id": "v165",
+    "topic": "Place",
+    "word": "shop",
+    "ipa": "/ʃɒp/",
+    "meaning_vi": "cửa hàng",
+    "audioText": "shop"
+  },
+  {
+    "id": "v166",
+    "topic": "Place",
+    "word": "market",
+    "ipa": "/ˈmɑːkɪt/",
+    "meaning_vi": "chợ",
+    "audioText": "market"
+  },
+  {
+    "id": "v167",
+    "topic": "Place",
+    "word": "restaurant",
+    "ipa": "/ˈrestrɒnt/",
+    "meaning_vi": "nhà hàng",
+    "audioText": "restaurant"
+  },
+  {
+    "id": "v168",
+    "topic": "Place",
+    "word": "library",
+    "ipa": "/ˈlaɪbrəri/",
+    "meaning_vi": "thư viện",
+    "audioText": "library"
+  },
+  {
+    "id": "v169",
+    "topic": "Place",
+    "word": "cinema",
+    "ipa": "/ˈsɪnəmə/",
+    "meaning_vi": "rạp phim",
+    "audioText": "cinema"
+  },
+  {
+    "id": "v170",
+    "topic": "Place",
+    "word": "hotel",
+    "ipa": "/həʊˈtel/",
+    "meaning_vi": "khách sạn",
+    "audioText": "hotel"
+  },
+  {
+    "id": "v171",
+    "topic": "Adjective",
+    "word": "big",
+    "ipa": "/bɪɡ/",
+    "meaning_vi": "to",
+    "audioText": "big"
+  },
+  {
+    "id": "v172",
+    "topic": "Adjective",
+    "word": "small",
+    "ipa": "/smɔːl/",
+    "meaning_vi": "nhỏ",
+    "audioText": "small"
+  },
+  {
+    "id": "v173",
+    "topic": "Adjective",
+    "word": "long",
+    "ipa": "/lɒŋ/",
+    "meaning_vi": "dài",
+    "audioText": "long"
+  },
+  {
+    "id": "v174",
+    "topic": "Adjective",
+    "word": "short",
+    "ipa": "/ʃɔːt/",
+    "meaning_vi": "ngắn",
+    "audioText": "short"
+  },
+  {
+    "id": "v175",
+    "topic": "Adjective",
+    "word": "tall",
+    "ipa": "/tɔːl/",
+    "meaning_vi": "cao",
+    "audioText": "tall"
+  },
+  {
+    "id": "v176",
+    "topic": "Adjective",
+    "word": "fat",
+    "ipa": "/fæt/",
+    "meaning_vi": "mập",
+    "audioText": "fat"
+  },
+  {
+    "id": "v177",
+    "topic": "Adjective",
+    "word": "thin",
+    "ipa": "/θɪn/",
+    "meaning_vi": "gầy",
+    "audioText": "thin"
+  },
+  {
+    "id": "v178",
+    "topic": "Adjective",
+    "word": "beautiful",
+    "ipa": "/ˈbjuːtɪfl/",
+    "meaning_vi": "đẹp",
+    "audioText": "beautiful"
+  },
+  {
+    "id": "v179",
+    "topic": "Adjective",
+    "word": "ugly",
+    "ipa": "/ˈʌɡli/",
+    "meaning_vi": "xấu",
+    "audioText": "ugly"
+  },
+  {
+    "id": "v180",
+    "topic": "Adjective",
+    "word": "clean",
+    "ipa": "/kliːn/",
+    "meaning_vi": "sạch",
+    "audioText": "clean"
+  },
+  {
+    "id": "v181",
+    "topic": "Opposite",
+    "word": "open",
+    "ipa": "/ˈəʊpən/",
+    "meaning_vi": "mở",
+    "audioText": "open"
+  },
+  {
+    "id": "v182",
+    "topic": "Opposite",
+    "word": "close",
+    "ipa": "/kləʊz/",
+    "meaning_vi": "đóng",
+    "audioText": "close"
+  },
+  {
+    "id": "v183",
+    "topic": "Opposite",
+    "word": "up",
+    "ipa": "/ʌp/",
+    "meaning_vi": "lên",
+    "audioText": "up"
+  },
+  {
+    "id": "v184",
+    "topic": "Opposite",
+    "word": "down",
+    "ipa": "/daʊn/",
+    "meaning_vi": "xuống",
+    "audioText": "down"
+  },
+  {
+    "id": "v185",
+    "topic": "Opposite",
+    "word": "in",
+    "ipa": "/ɪn/",
+    "meaning_vi": "trong",
+    "audioText": "in"
+  },
+  {
+    "id": "v186",
+    "topic": "Opposite",
+    "word": "out",
+    "ipa": "/aʊt/",
+    "meaning_vi": "ngoài",
+    "audioText": "out"
+  },
+  {
+    "id": "v187",
+    "topic": "Opposite",
+    "word": "left",
+    "ipa": "/left/",
+    "meaning_vi": "trái",
+    "audioText": "left"
+  },
+  {
+    "id": "v188",
+    "topic": "Opposite",
+    "word": "right",
+    "ipa": "/raɪt/",
+    "meaning_vi": "phải",
+    "audioText": "right"
+  },
+  {
+    "id": "v189",
+    "topic": "Opposite",
+    "word": "before",
+    "ipa": "/bɪˈfɔː/",
+    "meaning_vi": "trước",
+    "audioText": "before"
+  },
+  {
+    "id": "v190",
+    "topic": "Opposite",
+    "word": "after",
+    "ipa": "/ˈɑːftər/",
+    "meaning_vi": "sau",
+    "audioText": "after"
+  },
+  {
+    "id": "v191",
+    "topic": "Greeting",
+    "word": "hello",
+    "ipa": "/həˈləʊ/",
+    "meaning_vi": "xin chào",
+    "audioText": "hello"
+  },
+  {
+    "id": "v192",
+    "topic": "Greeting",
+    "word": "hi",
+    "ipa": "/haɪ/",
+    "meaning_vi": "chào",
+    "audioText": "hi"
+  },
+  {
+    "id": "v193",
+    "topic": "Greeting",
+    "word": "goodbye",
+    "ipa": "/ˌɡʊdˈbaɪ/",
+    "meaning_vi": "tạm biệt",
+    "audioText": "goodbye"
+  },
+  {
+    "id": "v194",
+    "topic": "Greeting",
+    "word": "thanks",
+    "ipa": "/θæŋks/",
+    "meaning_vi": "cảm ơn",
+    "audioText": "thanks"
+  },
+  {
+    "id": "v195",
+    "topic": "Greeting",
+    "word": "thank you",
+    "ipa": "/ˈθæŋk juː/",
+    "meaning_vi": "cảm ơn",
+    "audioText": "thank you"
+  },
+  {
+    "id": "v196",
+    "topic": "Greeting",
+    "word": "sorry",
+    "ipa": "/ˈsɒri/",
+    "meaning_vi": "xin lỗi",
+    "audioText": "sorry"
+  },
+  {
+    "id": "v197",
+    "topic": "Greeting",
+    "word": "please",
+    "ipa": "/pliːz/",
+    "meaning_vi": "làm ơn",
+    "audioText": "please"
+  },
+  {
+    "id": "v198",
+    "topic": "Greeting",
+    "word": "yes",
+    "ipa": "/jes/",
+    "meaning_vi": "vâng",
+    "audioText": "yes"
+  },
+  {
+    "id": "v199",
+    "topic": "Greeting",
+    "word": "no",
+    "ipa": "/nəʊ/",
+    "meaning_vi": "không",
+    "audioText": "no"
+  },
+  {
+    "id": "v200",
+    "topic": "Greeting",
+    "word": "ok",
+    "ipa": "/ˌəʊˈkeɪ/",
+    "meaning_vi": "được",
+    "audioText": "ok"
+  }
+]

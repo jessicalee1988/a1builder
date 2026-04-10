@@ -1,0 +1,4714 @@
+{
+  "theory": [
+    {
+      "id": "structures",
+      "title": "Basic Sentence Structures",
+      "titleVi": "Cấu trúc câu cơ bản",
+      "content": "Subject + Verb + Object (S + V + O)\nExample: I like apples.",
+      "contentVi": "Chủ ngữ + Động từ + Tân ngữ (S + V + O)\nVí dụ: I like apples."
+    },
+    {
+      "id": "tenses_intro",
+      "title": "Basic Tenses Overview",
+      "titleVi": "Tổng quan các thì cơ bản",
+      "content": "1. Present Simple: S + V(s/es)\n2. Present Continuous: S + am/is/are + V-ing",
+      "contentVi": "1. Thì Hiện tại đơn: S + V(s/es)\n2. Thì Hiện tại tiếp diễn: S + am/is/are + V-ing"
+    }
+  ],
+  "tenses": [
+    {
+      "id": "te001",
+      "title": "Present Simple",
+      "usage": "Dùng để nói thói quen hằng ngày, sự thật hiển nhiên, thời gian biểu đơn giản.",
+      "form": "Affirmative: S + V/V-s(es) | Negative: S + do/does not + V | Question: Do/Does + S + V?",
+      "signal_words": ["every day", "every morning", "always", "usually", "often", "sometimes", "never"],
+      "example": "She goes to school every day.",
+      "note": "Với he, she, it, động từ thường thêm s/es."
+    },
+    {
+      "id": "te002",
+      "title": "Present Continuous",
+      "usage": "Dùng để nói hành động đang xảy ra ngay lúc nói hoặc trong thời điểm hiện tại.",
+      "form": "Affirmative: S + am/is/are + V-ing | Negative: S + am/is/are not + V-ing | Question: Am/Is/Are + S + V-ing?",
+      "signal_words": ["now", "right now", "at the moment", "look", "listen"],
+      "example": "He is reading a book now.",
+      "note": "Động từ chính thêm ing. Dùng am/is/are phù hợp với chủ ngữ."
+    },
+    {
+      "id": "te003",
+      "title": "Past Simple",
+      "usage": "Dùng để nói hành động đã xảy ra và kết thúc trong quá khứ.",
+      "form": "Affirmative: S + V2/ed | Negative: S + did not + V | Question: Did + S + V?",
+      "signal_words": ["yesterday", "last night", "last week", "ago", "in 2024"],
+      "example": "We visited our grandparents yesterday.",
+      "note": "Động từ có thể ở dạng bất quy tắc hoặc thêm ed."
+    },
+    {
+      "id": "te004",
+      "title": "Future Simple with will",
+      "usage": "Dùng để nói dự đoán đơn giản, quyết định ngay lúc nói hoặc lời hứa.",
+      "form": "Affirmative: S + will + V | Negative: S + will not + V | Question: Will + S + V?",
+      "signal_words": ["tomorrow", "next week", "next month", "in the future", "I think"],
+      "example": "I will help you tomorrow.",
+      "note": "Sau will luôn dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "te005",
+      "title": "Be going to",
+      "usage": "Dùng để nói kế hoạch hoặc dự định đã có từ trước.",
+      "form": "Affirmative: S + am/is/are going to + V | Negative: S + am/is/are not going to + V | Question: Am/Is/Are + S + going to + V?",
+      "signal_words": ["tomorrow", "next Sunday", "this weekend", "tonight"],
+      "example": "They are going to visit the zoo this weekend.",
+      "note": "Dùng khi đã có kế hoạch trước khi nói."
+    },
+    {
+      "id": "te006",
+      "title": "Imperatives",
+      "usage": "Dùng để ra lệnh, yêu cầu, hướng dẫn hoặc nhắc nhở.",
+      "form": "Affirmative: V | Negative: Don't + V",
+      "signal_words": ["please", "now", "carefully"],
+      "example": "Open your book, please.",
+      "note": "Không cần chủ ngữ trong câu mệnh lệnh."
+    },
+    {
+      "id": "te007",
+      "title": "There is / There are",
+      "usage": "Dùng để nói có cái gì đó ở đâu.",
+      "form": "Affirmative: There is + singular noun / There are + plural noun | Negative: There isn't / There aren't | Question: Is there / Are there ...?",
+      "signal_words": ["in", "on", "under", "behind", "next to"],
+      "example": "There are two books on the table.",
+      "note": "Dùng there is với danh từ số ít, there are với danh từ số nhiều."
+    },
+    {
+      "id": "te008",
+      "title": "Can / Can't",
+      "usage": "Dùng để nói khả năng hoặc việc ai đó có thể/không thể làm.",
+      "form": "Affirmative: S + can + V | Negative: S + can't + V | Question: Can + S + V?",
+      "signal_words": ["can", "can't"],
+      "example": "She can swim very well.",
+      "note": "Sau can luôn dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "te009",
+      "title": "Have got / Has got",
+      "usage": "Dùng để nói ai đó có cái gì hoặc bị làm sao trong một số mẫu câu quen thuộc.",
+      "form": "Affirmative: S + have/has got + noun | Negative: S + haven't/hasn't got + noun | Question: Have/Has + S + got ...?",
+      "signal_words": ["have got", "has got"],
+      "example": "He has got a headache.",
+      "note": "Dùng has got với he, she, it."
+    },
+    {
+      "id": "te010",
+      "title": "Would like",
+      "usage": "Dùng để mời hoặc nói điều ai đó muốn một cách lịch sự.",
+      "form": "Affirmative: S + would like + noun / to V | Question: Would you like + noun / to V?",
+      "signal_words": ["would like", "please"],
+      "example": "Would you like some milk?",
+      "note": "Câu trả lời thường là Yes, please. hoặc No, thanks."
+    }
+  ],
+  "sentence_structures": [
+    {
+      "id": "ss001",
+      "title": "Tặng quà cho bạn",
+      "pattern": "This/That + noun + is for + someone.",
+      "meaning_vi": "Dùng để nói món quà này/đó dành cho ai.",
+      "example": "This gift is for you.",
+      "note": "Với số nhiều dùng: These/Those ... are for ..."
+    },
+    {
+      "id": "ss002",
+      "title": "Đưa quà hoặc đồ vật cho ai",
+      "pattern": "Here is/are + noun + for + someone.",
+      "meaning_vi": "Dùng để đưa hoặc giới thiệu món đồ dành cho ai.",
+      "example": "Here are some cards for you.",
+      "note": "Dùng is với số ít, are với số nhiều."
+    },
+    {
+      "id": "ss003",
+      "title": "Đề nghị mua quà",
+      "pattern": "Let's buy + noun + for + someone.",
+      "meaning_vi": "Cùng đề nghị mua gì đó cho ai.",
+      "example": "Let's buy a birthday cake for her birthday party.",
+      "note": "Sau Let's dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "ss004",
+      "title": "Hỏi người với Who",
+      "pattern": "Who is/are + ... ?",
+      "meaning_vi": "Dùng để hỏi một người hoặc nhiều người là ai.",
+      "example": "Who is the man wearing the black vest?",
+      "note": "Câu trả lời thường bắt đầu bằng It's / He is / She is / They are."
+    },
+    {
+      "id": "ss005",
+      "title": "Hỏi sống với ai",
+      "pattern": "Who do you live with?",
+      "meaning_vi": "Dùng để hỏi ai sống cùng em.",
+      "example": "Who do you live with? – I live with my parents.",
+      "note": "Dùng with ở cuối câu hỏi."
+    },
+    {
+      "id": "ss006",
+      "title": "Hỏi ai có thể làm gì",
+      "pattern": "Who can + verb + ... ?",
+      "meaning_vi": "Dùng để hỏi ai có thể làm việc gì.",
+      "example": "Who can answer the third question?",
+      "note": "Sau can dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "ss007",
+      "title": "Hỏi đồ vật số ít",
+      "pattern": "What's this/that/it? – It's a/an + noun.",
+      "meaning_vi": "Dùng để hỏi đây/kia/nó là vật gì.",
+      "example": "What's this? – It's a yellow pencil sharpener.",
+      "note": "Dùng an trước từ bắt đầu bằng nguyên âm."
+    },
+    {
+      "id": "ss008",
+      "title": "Hỏi đồ vật số nhiều",
+      "pattern": "What are these/those/they? – They're + plural noun.",
+      "meaning_vi": "Dùng để hỏi đây/kia/chúng là những vật gì.",
+      "example": "What are these? – They're ballpoint pens.",
+      "note": "Danh từ số nhiều thường thêm s/es."
+    },
+    {
+      "id": "ss009",
+      "title": "Hỏi tên người",
+      "pattern": "What's + possessive noun + name?",
+      "meaning_vi": "Dùng để hỏi tên của ai đó.",
+      "example": "What's your brother's name? – His name's Minh.",
+      "note": "Có thể trả lời: He's Minh."
+    },
+    {
+      "id": "ss010",
+      "title": "Hỏi tên trường hoặc địa danh",
+      "pattern": "What's the name of + place/thing?",
+      "meaning_vi": "Dùng để hỏi tên của trường, địa điểm hoặc sự vật.",
+      "example": "What's the name of your school? – Its name's Oxford Primary School.",
+      "note": "Dùng its cho vật hoặc địa điểm."
+    },
+    {
+      "id": "ss011",
+      "title": "Hỏi nghề nghiệp",
+      "pattern": "What do you do? / What does he/she do?",
+      "meaning_vi": "Dùng để hỏi nghề nghiệp.",
+      "example": "What does your father do? – He's a factory worker.",
+      "note": "Có thể dùng cấu trúc tương đương: What's his/her job?"
+    },
+    {
+      "id": "ss012",
+      "title": "Hỏi sở thích",
+      "pattern": "What's your hobby? – I like + V-ing.",
+      "meaning_vi": "Dùng để hỏi sở thích của ai đó.",
+      "example": "What's your hobby? – I like dancing.",
+      "note": "Cũng có thể trả lời: My hobby is dancing."
+    },
+    {
+      "id": "ss013",
+      "title": "Hỏi điều yêu thích",
+      "pattern": "What's your favourite + noun?",
+      "meaning_vi": "Dùng để hỏi màu sắc, môn học, đồ ăn, đồ uống yêu thích.",
+      "example": "What's your favourite food? – My favourite food is hamburger.",
+      "note": "Có thể trả lời bằng I like ..."
+    },
+    {
+      "id": "ss014",
+      "title": "Hỏi thích nhất",
+      "pattern": "What do you like best/the most?",
+      "meaning_vi": "Dùng để hỏi thích cái gì nhất.",
+      "example": "What do you like best? – I like English best.",
+      "note": "Có thể dùng best / the most / very much."
+    },
+    {
+      "id": "ss015",
+      "title": "Hỏi hoạt động thời gian rảnh",
+      "pattern": "What do you do in your free time? – I often + verb ...",
+      "meaning_vi": "Dùng để hỏi em thường làm gì lúc rảnh.",
+      "example": "What do you do in your free time? – I often go fishing.",
+      "note": "Thường đi với trạng từ tần suất."
+    },
+    {
+      "id": "ss016",
+      "title": "Hỏi giờ",
+      "pattern": "What time is it? – It's + time.",
+      "meaning_vi": "Dùng để hỏi bây giờ là mấy giờ.",
+      "example": "What time is it? – It's half past eight.",
+      "note": "Có thể dùng quarter past / quarter to / half past."
+    },
+    {
+      "id": "ss017",
+      "title": "Hỏi thứ",
+      "pattern": "What day is it? – It's + day.",
+      "meaning_vi": "Dùng để hỏi hôm nay là thứ mấy.",
+      "example": "What day is it today? – It's Sunday.",
+      "note": "Thường trả lời bằng tên ngày trong tuần."
+    },
+    {
+      "id": "ss018",
+      "title": "Hỏi ngày tháng",
+      "pattern": "What is the date? – It's + month + ordinal number.",
+      "meaning_vi": "Dùng để hỏi hôm nay là ngày mấy.",
+      "example": "What is the date today? – It's March 1st.",
+      "note": "Cũng có thể nói: It's the first of March."
+    },
+    {
+      "id": "ss019",
+      "title": "Hỏi tháng",
+      "pattern": "What month is it? – It's + month.",
+      "meaning_vi": "Dùng để hỏi hiện tại là tháng mấy.",
+      "example": "What month is it? – It's May.",
+      "note": "Trả lời bằng tên tháng."
+    },
+    {
+      "id": "ss020",
+      "title": "Hỏi môn học",
+      "pattern": "What subject do you like/have?",
+      "meaning_vi": "Dùng để hỏi thích môn gì hoặc có môn gì.",
+      "example": "What subject do you like? – I like English.",
+      "note": "Dùng like để hỏi thích, have để hỏi có môn."
+    },
+    {
+      "id": "ss021",
+      "title": "Hỏi màu sắc",
+      "pattern": "What colour is/are + noun?",
+      "meaning_vi": "Dùng để hỏi màu của đồ vật.",
+      "example": "What colour are those sneakers? – They're white.",
+      "note": "Dùng is với số ít, are với số nhiều."
+    },
+    {
+      "id": "ss022",
+      "title": "Hỏi lớp hoặc khối",
+      "pattern": "What/Which class/grade are you in?",
+      "meaning_vi": "Dùng để hỏi ai học lớp mấy hoặc khối mấy.",
+      "example": "What grade is your little sister in? – She's in grade 4.",
+      "note": "Có thể dùng class hoặc grade."
+    },
+    {
+      "id": "ss023",
+      "title": "Hỏi quốc tịch",
+      "pattern": "What nationality are you/is he/is she?",
+      "meaning_vi": "Dùng để hỏi quốc tịch.",
+      "example": "What nationality is your new pen-friend? – He's Filipino.",
+      "note": "Cũng có thể dùng: What's his/her nationality?"
+    },
+    {
+      "id": "ss024",
+      "title": "Hỏi bệnh",
+      "pattern": "What's the matter with + someone?",
+      "meaning_vi": "Dùng để hỏi ai bị làm sao.",
+      "example": "What's the matter with Phong? – He has got a headache.",
+      "note": "Có thể trả lời bằng have got / has got."
+    },
+    {
+      "id": "ss025",
+      "title": "Hỏi ngoại hình",
+      "pattern": "What does he/she look like? – He/She is + adjective.",
+      "meaning_vi": "Dùng để hỏi ngoại hình hoặc vẻ ngoài.",
+      "example": "What does your sister look like? – She's pretty and cute.",
+      "note": "Thường dùng tính từ mô tả người."
+    },
+    {
+      "id": "ss026",
+      "title": "Hỏi vị trí đồ vật",
+      "pattern": "Where is/are + noun? – It's/They're + place phrase.",
+      "meaning_vi": "Dùng để hỏi đồ vật ở đâu.",
+      "example": "Where are the books? – They're on the table.",
+      "note": "Dùng các giới từ: in, on, under, behind, in front of..."
+    },
+    {
+      "id": "ss027",
+      "title": "Hỏi quê quán hoặc đang ở đâu",
+      "pattern": "Where are you/is he/is she from?",
+      "meaning_vi": "Dùng để hỏi ai đến từ đâu.",
+      "example": "Where is she from? – She's from Viet Nam.",
+      "note": "Có thể hỏi nơi đang ở: Where is she now?"
+    },
+    {
+      "id": "ss028",
+      "title": "Hỏi thời điểm",
+      "pattern": "When do you have + subject? – I have it on/in/at ...",
+      "meaning_vi": "Dùng để hỏi khi nào có môn học hoặc sự kiện.",
+      "example": "When do you have Music? – I have it on Thursday.",
+      "note": "on + day/date, in + month/year, at + time"
+    },
+    {
+      "id": "ss029",
+      "title": "Hỏi sinh nhật hoặc ngày đặc biệt",
+      "pattern": "When's + event? – It's on/in/at ...",
+      "meaning_vi": "Dùng để hỏi khi nào diễn ra sự kiện.",
+      "example": "When's your birthday? – It's in May.",
+      "note": "Dùng giới từ thời gian phù hợp."
+    },
+    {
+      "id": "ss030",
+      "title": "Hỏi lý do với Why",
+      "pattern": "Why are you/is he/is she + adjective? – Because ...",
+      "meaning_vi": "Dùng để hỏi lý do.",
+      "example": "Why is Mary happy? – Because today is her birthday.",
+      "note": "Mệnh đề trả lời thường bắt đầu bằng Because."
+    },
+    {
+      "id": "ss031",
+      "title": "Hỏi mục đích",
+      "pattern": "What do/does + subject + verb + for? – ... to + verb",
+      "meaning_vi": "Dùng để hỏi ai làm việc gì để làm gì.",
+      "example": "What does Mary go to the library for? – She goes there to read books.",
+      "note": "Câu trả lời thường dùng to + động từ."
+    },
+    {
+      "id": "ss032",
+      "title": "Hỏi sức khỏe",
+      "pattern": "How are you/is he/is she? – I'm/He's/She's ...",
+      "meaning_vi": "Dùng để hỏi sức khỏe.",
+      "example": "How is your father? – He's very well, thanks.",
+      "note": "Thường trả lời bằng fine, well, great..."
+    },
+    {
+      "id": "ss033",
+      "title": "Hỏi cảm giác",
+      "pattern": "How do you feel? – I'm + adjective.",
+      "meaning_vi": "Dùng để hỏi cảm giác hiện tại.",
+      "example": "How do you feel? – I'm thirsty.",
+      "note": "Có thể nối thêm: I want ..."
+    },
+    {
+      "id": "ss034",
+      "title": "Hỏi số lượng",
+      "pattern": "How many + plural noun + are there? – There is/There are ...",
+      "meaning_vi": "Dùng để hỏi có bao nhiêu cái gì.",
+      "example": "How many books are there in your backpack? – There are three books.",
+      "note": "Sau many dùng danh từ số nhiều."
+    },
+    {
+      "id": "ss035",
+      "title": "Hỏi giá",
+      "pattern": "How much is/are + noun? – It's/They're + price.",
+      "meaning_vi": "Dùng để hỏi giá tiền.",
+      "example": "How much is the red skirt? – It's 50,000 dong.",
+      "note": "Dùng is với số ít, are với số nhiều."
+    },
+    {
+      "id": "ss036",
+      "title": "Hỏi tần suất",
+      "pattern": "How often do you + verb? – I + adverb of frequency / number of times.",
+      "meaning_vi": "Dùng để hỏi ai thường xuyên làm gì.",
+      "example": "How often do you go swimming? – I go swimming twice a week.",
+      "note": "Có thể dùng always, usually, often, sometimes, never..."
+    },
+    {
+      "id": "ss037",
+      "title": "Hỏi thời tiết",
+      "pattern": "How's the weather? / What's the weather like? – It's + adjective.",
+      "meaning_vi": "Dùng để hỏi thời tiết.",
+      "example": "What's the weather like? – It's foggy and humid.",
+      "note": "Thường dùng sunny, rainy, windy..."
+    },
+    {
+      "id": "ss038",
+      "title": "Hỏi khoảng cách",
+      "pattern": "How far is it from ... to ... ? – It's ...",
+      "meaning_vi": "Dùng để hỏi khoảng cách từ nơi này đến nơi khác.",
+      "example": "How far is it from your house to your school? – It's 500 metres.",
+      "note": "Có thể trả lời bằng metres hoặc kilometres."
+    },
+    {
+      "id": "ss039",
+      "title": "Hỏi khoảng thời gian",
+      "pattern": "How long do/did you + verb? – I ... for/about ...",
+      "meaning_vi": "Dùng để hỏi ai làm gì trong bao lâu.",
+      "example": "How long do you stay at Ha Long Bay? – I stay there for two days.",
+      "note": "Thường trả lời với for + khoảng thời gian."
+    },
+    {
+      "id": "ss040",
+      "title": "Xin phép",
+      "pattern": "May I + verb ... ?",
+      "meaning_vi": "Dùng để xin phép làm việc gì.",
+      "example": "May I sit on that chair, please? – Sure.",
+      "note": "Câu trả lời thường là Sure / OK / Yes, you can / No, you can't."
+    },
+    {
+      "id": "ss041",
+      "title": "Câu hỏi Yes/No với động từ to be, do, can",
+      "pattern": "Is/Are/Do/Does/Can + subject + ... ?",
+      "meaning_vi": "Dùng để hỏi có/không, đúng/sai, có thể/không thể.",
+      "example": "Can your brother play football? – Yes, he can.",
+      "note": "Câu trả lời ngắn: Yes, ... can / No, ... can't."
+    },
+    {
+      "id": "ss042",
+      "title": "Hỏi có hay không với There is/There are",
+      "pattern": "Is/Are there any + noun ... ?",
+      "meaning_vi": "Dùng để hỏi có cái gì đó hay không.",
+      "example": "Are there any fruit in the fridge? – No, there aren't.",
+      "note": "Thường dùng any trong câu hỏi và phủ định."
+    },
+    {
+      "id": "ss043",
+      "title": "Mời ai đó",
+      "pattern": "Would you like + noun ... ?",
+      "meaning_vi": "Dùng để mời ai đó dùng cái gì.",
+      "example": "Would you like some milk? – No, thanks.",
+      "note": "Trả lời: Yes, please / No, thanks."
+    },
+    {
+      "id": "ss044",
+      "title": "Bảo ai cho xem hoặc đưa gì",
+      "pattern": "Show me ... / Give me ...",
+      "meaning_vi": "Dùng để yêu cầu ai đó chỉ hoặc đưa cái gì.",
+      "example": "Give me the blue book.",
+      "note": "Sau me là tân ngữ chỉ đồ vật."
+    },
+    {
+      "id": "ss045",
+      "title": "Câu hỏi lựa chọn",
+      "pattern": "... or ... ?",
+      "meaning_vi": "Dùng để đưa ra hai lựa chọn.",
+      "example": "Would you like tea or coffee? – Coffee, please.",
+      "note": "Người nghe chọn một trong hai."
+    },
+    {
+      "id": "ss046",
+      "title": "Hỏi sở hữu",
+      "pattern": "Whose + noun + is it/are they? – It's/They're ...",
+      "meaning_vi": "Dùng để hỏi đồ vật thuộc về ai.",
+      "example": "Whose books are they? – They're mine.",
+      "note": "Có thể trả lời bằng đại từ sở hữu: mine, yours, his..."
+    },
+    {
+      "id": "ss047",
+      "title": "Nói tháng là tháng thứ mấy",
+      "pattern": "Month + is the + ordinal number + month of the year.",
+      "meaning_vi": "Dùng để nói tháng đó là tháng thứ mấy trong năm.",
+      "example": "August is the eighth month of the year.",
+      "note": "Dùng số thứ tự như first, second, third..."
+    },
+    {
+      "id": "ss048",
+      "title": "Câu cảm thán với What",
+      "pattern": "What + a/an + adjective + singular noun!",
+      "meaning_vi": "Dùng để cảm thán về người hoặc vật.",
+      "example": "What a nice girl!",
+      "note": "Với danh từ không đếm được: What terrible weather!"
+    },
+    {
+      "id": "ss049",
+      "title": "Câu đề nghị",
+      "pattern": "What about + V-ing? / Why don't we + V? / Let's + V.",
+      "meaning_vi": "Dùng để rủ rê hoặc đưa ra đề nghị.",
+      "example": "Why don't we go out for dinner? – I'd love to.",
+      "note": "Sau What about dùng V-ing; sau Let's dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "ss050",
+      "title": "Lời yêu cầu lịch sự",
+      "pattern": "Would you mind + V-ing?",
+      "meaning_vi": "Dùng để yêu cầu ai làm gì một cách lịch sự.",
+      "example": "Would you mind opening the window?",
+      "note": "Sau mind dùng động từ thêm ing."
+    },
+    {
+      "id": "ss051",
+      "title": "So sánh hơn",
+      "pattern": "short adjective + er + than / more + long adjective + than",
+      "meaning_vi": "Dùng để so sánh hai người hoặc hai vật.",
+      "example": "Tony is taller than his brother.",
+      "note": "Tính từ ngắn thêm -er; tính từ dài dùng more."
+    },
+    {
+      "id": "ss052",
+      "title": "So sánh nhất",
+      "pattern": "the + short adjective + est / the most + long adjective",
+      "meaning_vi": "Dùng để nói ai hoặc vật gì nhất trong một nhóm.",
+      "example": "Nam is the tallest in my class.",
+      "note": "Dùng the trước tính từ so sánh nhất."
+    },
+    {
+      "id": "ss053",
+      "title": "Nối ý bằng but",
+      "pattern": "Clause 1 + but + Clause 2",
+      "meaning_vi": "Dùng để nối hai ý trái ngược nhau.",
+      "example": "She studies very hard but she can't ride a bicycle.",
+      "note": "But diễn tả sự tương phản."
+    },
+    {
+      "id": "ss054",
+      "title": "Nối ý bằng and",
+      "pattern": "Clause/word 1 + and + Clause/word 2",
+      "meaning_vi": "Dùng để nối hai từ hoặc hai ý cùng loại, cùng hướng.",
+      "example": "He is traveling by bicycle and visiting many places.",
+      "note": "And dùng để thêm thông tin."
+    },
+    {
+      "id": "ss055",
+      "title": "Giữa hai vật hoặc hai người",
+      "pattern": "between + A + and + B",
+      "meaning_vi": "Dùng để chỉ vị trí ở giữa hai vật/người.",
+      "example": "My house is between the bakery and the hotel.",
+      "note": "Với hai danh từ cụ thể, dùng between ... and ..."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "g001",
+      "category": "present_simple",
+      "question": "I ___ to school every day.",
+      "options": ["go", "goes", "going", "went"],
+      "answer": "go",
+      "explanation": "'Every day' là dấu hiệu của thì Hiện tại đơn. Chủ ngữ 'I' đi với động từ nguyên thể."
+    },
+    {
+      "id": "g002",
+      "category": "present_simple",
+      "question": "She ___ apples very much.",
+      "options": ["like", "likes", "liking", "liked"],
+      "answer": "likes",
+      "explanation": "Chủ ngữ 'She' (ngôi thứ 3 số ít) trong thì Hiện tại đơn nên động từ thêm 's'."
+    },
+    {
+      "id": "g003",
+      "category": "present_simple",
+      "question": "They ___ football in the park on Sundays.",
+      "options": ["play", "plays", "playing", "played"],
+      "answer": "play",
+      "explanation": "Chủ ngữ 'They' số nhiều nên động từ 'play' giữ nguyên."
+    },
+    {
+      "id": "g004",
+      "category": "present_simple",
+      "question": "My mom always ___ delicious food.",
+      "options": ["cook", "cooks", "cooking", "cooked"],
+      "answer": "cooks",
+      "explanation": "'Always' chỉ thói quen. 'My mom' là số ít nên động từ 'cook' thêm 's'."
+    },
+    {
+      "id": "g005",
+      "category": "present_simple",
+      "question": "We ___ watch TV in the morning.",
+      "options": ["don't", "doesn't", "isn't", "aren't"],
+      "answer": "don't",
+      "explanation": "Chủ ngữ 'We' dùng trợ động từ 'don't' trong câu phủ định của thì Hiện tại đơn."
+    },
+    {
+      "id": "g006",
+      "category": "present_simple",
+      "question": "___ he read books at night?",
+      "options": ["Do", "Does", "Is", "Are"],
+      "answer": "Does",
+      "explanation": "Câu hỏi với chủ ngữ 'he' (số ít), ta đảo trợ động từ 'Does' lên đầu câu."
+    },
+    {
+      "id": "g007",
+      "category": "present_simple",
+      "question": "The sun ___ in the East.",
+      "options": ["rise", "rises", "rising", "rose"],
+      "answer": "rises",
+      "explanation": "Sự thật hiển nhiên dùng thì Hiện tại đơn. 'The sun' là số ít nên động từ thêm 's'."
+    },
+    {
+      "id": "g008",
+      "category": "present_simple",
+      "question": "Cats ___ mice.",
+      "options": ["catch", "catches", "catching", "caught"],
+      "answer": "catch",
+      "explanation": "'Cats' là danh từ số nhiều nên động từ 'catch' giữ nguyên."
+    },
+    {
+      "id": "g009",
+      "category": "present_simple",
+      "question": "He usually ___ up early.",
+      "options": ["get", "gets", "getting", "got"],
+      "answer": "gets",
+      "explanation": "'Usually' chỉ thói quen. 'He' là ngôi thứ 3 số ít nên động từ thêm 's'."
+    },
+    {
+      "id": "g010",
+      "category": "present_simple",
+      "question": "___ you like ice cream?",
+      "options": ["Do", "Does", "Are", "Is"],
+      "answer": "Do",
+      "explanation": "Câu hỏi với chủ ngữ 'you', ta dùng trợ động từ 'Do'."
+    },
+    {
+      "id": "g011",
+      "category": "present_simple",
+      "question": "I ___ a student.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "am",
+      "explanation": "Động từ 'to be' đi với chủ ngữ 'I' là 'am'."
+    },
+    {
+      "id": "g012",
+      "category": "present_simple",
+      "question": "She ___ very happy today.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "is",
+      "explanation": "Động từ 'to be' đi với chủ ngữ 'She' là 'is'."
+    },
+    {
+      "id": "g013",
+      "category": "present_simple",
+      "question": "They ___ my best friends.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "are",
+      "explanation": "Động từ 'to be' đi với chủ ngữ 'They' (số nhiều) là 'are'."
+    },
+    {
+      "id": "g014",
+      "category": "present_simple",
+      "question": "My dog ___ loudly.",
+      "options": ["bark", "barks", "barking", "barked"],
+      "answer": "barks",
+      "explanation": "'My dog' là ngôi thứ 3 số ít, động từ thêm 's'."
+    },
+    {
+      "id": "g015",
+      "category": "present_simple",
+      "question": "Mary ___ like math.",
+      "options": ["don't", "doesn't", "isn't", "aren't"],
+      "answer": "doesn't",
+      "explanation": "'Mary' là tên riêng số ít, dùng trợ động từ 'doesn't'."
+    },
+    {
+      "id": "g016",
+      "category": "present_simple",
+      "question": "We usually ___ lunch at 12 o'clock.",
+      "options": ["has", "have", "having", "had"],
+      "answer": "have",
+      "explanation": "Chủ ngữ 'We' đi với động từ nguyên thể 'have'."
+    },
+    {
+      "id": "g017",
+      "category": "present_simple",
+      "question": "He ___ English at school.",
+      "options": ["study", "studies", "studying", "studied"],
+      "answer": "studies",
+      "explanation": "'He' là số ít, động từ tận cùng bằng 'y' đổi thành 'ies'."
+    },
+    {
+      "id": "g018",
+      "category": "present_simple",
+      "question": "Birds ___ in the sky.",
+      "options": ["fly", "flies", "flying", "flew"],
+      "answer": "fly",
+      "explanation": "'Birds' số nhiều nên động từ 'fly' giữ nguyên."
+    },
+    {
+      "id": "g019",
+      "category": "present_simple",
+      "question": "___ they live in a big house?",
+      "options": ["Do", "Does", "Are", "Is"],
+      "answer": "Do",
+      "explanation": "Chủ ngữ 'they' đi với trợ động từ 'Do' trong câu hỏi."
+    },
+    {
+      "id": "g020",
+      "category": "present_simple",
+      "question": "The baby ___ every night.",
+      "options": ["cry", "cries", "crying", "cried"],
+      "answer": "cries",
+      "explanation": "'The baby' số ít, tận cùng 'y' đổi thành 'ies'."
+    },
+    {
+      "id": "g021",
+      "category": "present_simple",
+      "question": "I never ___ breakfast late.",
+      "options": ["eat", "eats", "eating", "ate"],
+      "answer": "eat",
+      "explanation": "'Never' là trạng từ chỉ tần suất (Hiện tại đơn). Chủ ngữ 'I' động từ giữ nguyên."
+    },
+    {
+      "id": "g022",
+      "category": "present_simple",
+      "question": "She often ___ her grandparents.",
+      "options": ["visit", "visits", "visiting", "visited"],
+      "answer": "visits",
+      "explanation": "'Often' (Hiện tại đơn), 'She' là số ít nên động từ thêm 's'."
+    },
+    {
+      "id": "g023",
+      "category": "present_simple",
+      "question": "Monkeys ___ bananas.",
+      "options": ["love", "loves", "loving", "loved"],
+      "answer": "love",
+      "explanation": "'Monkeys' là số nhiều, động từ giữ nguyên."
+    },
+    {
+      "id": "g024",
+      "category": "present_simple",
+      "question": "Water ___ at 100 degrees Celsius.",
+      "options": ["boil", "boils", "boiling", "boiled"],
+      "answer": "boils",
+      "explanation": "Sự thật hiển nhiên. 'Water' không đếm được (tính là số ít), động từ thêm 's'."
+    },
+    {
+      "id": "g025",
+      "category": "present_simple",
+      "question": "My father ___ a car.",
+      "options": ["drive", "drives", "driving", "drove"],
+      "answer": "drives",
+      "explanation": "'My father' là ngôi số ít, động từ thêm 's'."
+    },
+    {
+      "id": "g026",
+      "category": "present_continuous",
+      "question": "I ___ reading a comic book now.",
+      "options": ["am", "is", "are", "do"],
+      "answer": "am",
+      "explanation": "'Now' (bây giờ) chỉ Hiện tại tiếp diễn. Cấu trúc: am/is/are + V-ing."
+    },
+    {
+      "id": "g027",
+      "category": "present_continuous",
+      "question": "She ___ playing the piano at the moment.",
+      "options": ["am", "is", "are", "do"],
+      "answer": "is",
+      "explanation": "'At the moment' (ngay lúc này). Chủ ngữ 'She' đi với 'is'."
+    },
+    {
+      "id": "g028",
+      "category": "present_continuous",
+      "question": "Look! The bird ___ flying.",
+      "options": ["am", "is", "are", "does"],
+      "answer": "is",
+      "explanation": "'Look!' gây chú ý đến một việc đang xảy ra. 'The bird' số ít dùng 'is'."
+    },
+    {
+      "id": "g029",
+      "category": "present_continuous",
+      "question": "They ___ watching TV right now.",
+      "options": ["am", "is", "are", "do"],
+      "answer": "are",
+      "explanation": "'Right now' chỉ Hiện tại tiếp diễn. 'They' đi với 'are'."
+    },
+    {
+      "id": "g030",
+      "category": "present_continuous",
+      "question": "We ___ not sleeping now.",
+      "options": ["am", "is", "are", "do"],
+      "answer": "are",
+      "explanation": "Hiện tại tiếp diễn dạng phủ định, chủ ngữ 'We' dùng 'are not'."
+    },
+    {
+      "id": "g031",
+      "category": "present_continuous",
+      "question": "___ he swimming in the pool?",
+      "options": ["Am", "Is", "Are", "Do"],
+      "answer": "Is",
+      "explanation": "Câu hỏi Hiện tại tiếp diễn, đưa 'Is' lên trước chủ ngữ 'he'."
+    },
+    {
+      "id": "g032",
+      "category": "present_continuous",
+      "question": "Listen! Someone ___ singing a song.",
+      "options": ["is", "are", "am", "does"],
+      "answer": "is",
+      "explanation": "'Listen!' (Lắng nghe kìa!). 'Someone' là đại từ bất định số ít, đi với 'is'."
+    },
+    {
+      "id": "g033",
+      "category": "present_continuous",
+      "question": "My dad ___ driving to work now.",
+      "options": ["am", "is", "are", "do"],
+      "answer": "is",
+      "explanation": "'My dad' số ít dùng to be là 'is'."
+    },
+    {
+      "id": "g034",
+      "category": "present_continuous",
+      "question": "Are you ___ your homework?",
+      "options": ["do", "does", "doing", "did"],
+      "answer": "doing",
+      "explanation": "Cấu trúc hiện tại tiếp diễn: Are + you + V-ing."
+    },
+    {
+      "id": "g035",
+      "category": "present_continuous",
+      "question": "The children ___ running in the garden.",
+      "options": ["is", "are", "am", "do"],
+      "answer": "are",
+      "explanation": "'The children' là danh từ số nhiều (những đứa trẻ), dùng 'are'."
+    },
+    {
+      "id": "g036",
+      "category": "present_continuous",
+      "question": "I am ___ an apple right now.",
+      "options": ["eat", "eats", "eating", "ate"],
+      "answer": "eating",
+      "explanation": "Sau động từ to be 'am' cần dùng V-ing."
+    },
+    {
+      "id": "g037",
+      "category": "present_continuous",
+      "question": "She is ___ a beautiful picture.",
+      "options": ["draw", "draws", "drawing", "drew"],
+      "answer": "drawing",
+      "explanation": "Cấu trúc hiện tại tiếp diễn yêu cầu động từ dạng đuôi -ing."
+    },
+    {
+      "id": "g038",
+      "category": "present_continuous",
+      "question": "It ___ raining at the moment.",
+      "options": ["is", "are", "am", "does"],
+      "answer": "is",
+      "explanation": "Chủ ngữ 'It' đi với to be 'is'."
+    },
+    {
+      "id": "g039",
+      "category": "present_continuous",
+      "question": "They are ___ football now.",
+      "options": ["play", "plays", "playing", "played"],
+      "answer": "playing",
+      "explanation": "Hành động đang diễn ra nên động từ thêm -ing."
+    },
+    {
+      "id": "g040",
+      "category": "present_continuous",
+      "question": "What ___ you doing?",
+      "options": ["am", "is", "are", "do"],
+      "answer": "are",
+      "explanation": "Câu hỏi 'Bạn đang làm gì?', chủ ngữ 'you' đi với 'are'."
+    },
+    {
+      "id": "g041",
+      "category": "present_continuous",
+      "question": "The cat is ___ on the sofa.",
+      "options": ["sleep", "sleeps", "sleeping", "slept"],
+      "answer": "sleeping",
+      "explanation": "Sự việc đang diễn ra ngay lúc nói, dùng V-ing."
+    },
+    {
+      "id": "g042",
+      "category": "present_continuous",
+      "question": "We are ___ English right now.",
+      "options": ["study", "studies", "studying", "studied"],
+      "answer": "studying",
+      "explanation": "Đang học tiếng Anh ngay bây giờ, động từ phải thêm đuôi -ing."
+    },
+    {
+      "id": "g043",
+      "category": "present_continuous",
+      "question": "Is she ___ dinner?",
+      "options": ["cook", "cooks", "cooking", "cooked"],
+      "answer": "cooking",
+      "explanation": "Câu hỏi thì Hiện tại tiếp diễn: Is + she + V-ing."
+    },
+    {
+      "id": "g044",
+      "category": "present_continuous",
+      "question": "He is ___ a blue T-shirt today.",
+      "options": ["wear", "wears", "wearing", "wore"],
+      "answer": "wearing",
+      "explanation": "Mô tả trang phục đang mặc ngày hôm nay dùng thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g045",
+      "category": "present_continuous",
+      "question": "The baby is ___ now.",
+      "options": ["cry", "cries", "crying", "cried"],
+      "answer": "crying",
+      "explanation": "'Now' -> sự việc đang xảy ra -> dùng V-ing."
+    },
+    {
+      "id": "g046",
+      "category": "present_continuous",
+      "question": "I am not ___ a video game.",
+      "options": ["play", "plays", "playing", "played"],
+      "answer": "playing",
+      "explanation": "Câu phủ định của Hiện tại tiếp diễn: am not + V-ing."
+    },
+    {
+      "id": "g047",
+      "category": "present_continuous",
+      "question": "Are they ___ to music?",
+      "options": ["listen", "listens", "listening", "listened"],
+      "answer": "listening",
+      "explanation": "Câu hỏi của Hiện tại tiếp diễn cần động từ đuôi -ing."
+    },
+    {
+      "id": "g048",
+      "category": "present_continuous",
+      "question": "Look! The school bus is ___.",
+      "options": ["come", "comes", "coming", "came"],
+      "answer": "coming",
+      "explanation": "Động từ 'come' bỏ 'e' thêm 'ing' thành 'coming'."
+    },
+    {
+      "id": "g049",
+      "category": "present_continuous",
+      "question": "My sister is ___ on the phone.",
+      "options": ["talk", "talks", "talking", "talked"],
+      "answer": "talking",
+      "explanation": "Hành động đang gọi điện thoại (đang diễn ra)."
+    },
+    {
+      "id": "g050",
+      "category": "present_continuous",
+      "question": "We are ___ a cake for mom.",
+      "options": ["make", "makes", "making", "made"],
+      "answer": "making",
+      "explanation": "Động từ 'make' bỏ 'e' thêm 'ing' thành 'making'."
+    },
+    {
+      "id": "g051",
+      "category": "past_simple",
+      "question": "I ___ to the zoo yesterday.",
+      "options": ["go", "goes", "went", "going"],
+      "answer": "went",
+      "explanation": "'Yesterday' (hôm qua) là Quá khứ đơn. Động từ bất quy tắc của 'go' là 'went'."
+    },
+    {
+      "id": "g052",
+      "category": "past_simple",
+      "question": "She ___ badminton last weekend.",
+      "options": ["play", "plays", "played", "playing"],
+      "answer": "played",
+      "explanation": "'Last weekend' (cuối tuần trước). Động từ có quy tắc thêm -ed."
+    },
+    {
+      "id": "g053",
+      "category": "past_simple",
+      "question": "They ___ a funny movie last night.",
+      "options": ["watch", "watches", "watched", "watching"],
+      "answer": "watched",
+      "explanation": "'Last night' (tối qua) dùng Quá khứ đơn, thêm -ed vào động từ."
+    },
+    {
+      "id": "g054",
+      "category": "past_simple",
+      "question": "We ___ go to school yesterday.",
+      "options": ["don't", "doesn't", "didn't", "aren't"],
+      "answer": "didn't",
+      "explanation": "Câu phủ định trong Quá khứ đơn dùng trợ động từ 'didn't'."
+    },
+    {
+      "id": "g055",
+      "category": "past_simple",
+      "question": "___ you see the small dog?",
+      "options": ["Do", "Does", "Did", "Are"],
+      "answer": "Did",
+      "explanation": "Câu hỏi trong Quá khứ đơn mượn trợ động từ 'Did' đặt lên đầu."
+    },
+    {
+      "id": "g056",
+      "category": "past_simple",
+      "question": "My mom ___ pizza last Sunday.",
+      "options": ["cook", "cooks", "cooked", "cooking"],
+      "answer": "cooked",
+      "explanation": "Sự việc đã xảy ra vào Chủ nhật trước, chia ở Quá khứ đơn."
+    },
+    {
+      "id": "g057",
+      "category": "past_simple",
+      "question": "He ___ a new book yesterday.",
+      "options": ["buy", "buys", "bought", "buying"],
+      "answer": "bought",
+      "explanation": "'Buy' là động từ bất quy tắc, quá khứ là 'bought'."
+    },
+    {
+      "id": "g058",
+      "category": "past_simple",
+      "question": "The dog ___ loudly last night.",
+      "options": ["bark", "barks", "barked", "barking"],
+      "answer": "barked",
+      "explanation": "Hành động đã kết thúc trong quá khứ, thêm -ed."
+    },
+    {
+      "id": "g059",
+      "category": "past_simple",
+      "question": "I ___ at home yesterday.",
+      "options": ["am", "was", "were", "be"],
+      "answer": "was",
+      "explanation": "Động từ to be ở quá khứ đi với chủ ngữ 'I' là 'was'."
+    },
+    {
+      "id": "g060",
+      "category": "past_simple",
+      "question": "They ___ very happy last week.",
+      "options": ["am", "is", "was", "were"],
+      "answer": "were",
+      "explanation": "Động từ to be ở quá khứ đi với chủ ngữ 'They' số nhiều là 'were'."
+    },
+    {
+      "id": "g061",
+      "category": "past_simple",
+      "question": "She ___ like the food.",
+      "options": ["don't", "doesn't", "didn't", "wasn't"],
+      "answer": "didn't",
+      "explanation": "Phủ định của động từ thường trong quá khứ mượn trợ động từ 'didn't'."
+    },
+    {
+      "id": "g062",
+      "category": "past_simple",
+      "question": "Did he ___ his homework?",
+      "options": ["finish", "finishes", "finished", "finishing"],
+      "answer": "finish",
+      "explanation": "Đã có 'Did' thì động từ chính phải trở về dạng nguyên thể."
+    },
+    {
+      "id": "g063",
+      "category": "past_simple",
+      "question": "We ___ delicious ice cream yesterday.",
+      "options": ["eat", "eats", "ate", "eating"],
+      "answer": "ate",
+      "explanation": "Quá khứ bất quy tắc của 'eat' là 'ate'."
+    },
+    {
+      "id": "g064",
+      "category": "past_simple",
+      "question": "Tom ___ a nice pen on the floor.",
+      "options": ["find", "finds", "found", "finding"],
+      "answer": "found",
+      "explanation": "Quá khứ bất quy tắc của 'find' là 'found'."
+    },
+    {
+      "id": "g065",
+      "category": "past_simple",
+      "question": "I ___ milk this morning.",
+      "options": ["drink", "drinks", "drank", "drinking"],
+      "answer": "drank",
+      "explanation": "Quá khứ bất quy tắc của 'drink' là 'drank' (Sáng nay - sự việc đã qua)."
+    },
+    {
+      "id": "g066",
+      "category": "past_simple",
+      "question": "The bus ___ at the station.",
+      "options": ["stop", "stops", "stopped", "stopping"],
+      "answer": "stopped",
+      "explanation": "Hành động đã xảy ra. 'stop' gấp đôi phụ âm cuối trước khi thêm -ed."
+    },
+    {
+      "id": "g067",
+      "category": "past_simple",
+      "question": "She ___ at me and said hello.",
+      "options": ["smile", "smiles", "smiled", "smiling"],
+      "answer": "smiled",
+      "explanation": "Chuỗi hành động trong quá khứ (said). 'Smile' thêm -d thành 'smiled'."
+    },
+    {
+      "id": "g068",
+      "category": "past_simple",
+      "question": "Did they ___ football last month?",
+      "options": ["play", "plays", "played", "playing"],
+      "answer": "play",
+      "explanation": "Có trợ động từ 'Did' thì động từ chính giữ nguyên 'play'."
+    },
+    {
+      "id": "g069",
+      "category": "past_simple",
+      "question": "I ___ very well last night.",
+      "options": ["sleep", "sleeps", "slept", "sleeping"],
+      "answer": "slept",
+      "explanation": "Quá khứ bất quy tắc của 'sleep' là 'slept'."
+    },
+    {
+      "id": "g070",
+      "category": "past_simple",
+      "question": "He ___ a storybook yesterday.",
+      "options": ["read", "reads", "readed", "reading"],
+      "answer": "read",
+      "explanation": "Quá khứ của 'read' viết giống hệt 'read' (nhưng đọc là /red/)."
+    },
+    {
+      "id": "g071",
+      "category": "past_simple",
+      "question": "We ___ a big party last week.",
+      "options": ["have", "has", "had", "having"],
+      "answer": "had",
+      "explanation": "Quá khứ bất quy tắc của 'have/has' là 'had'."
+    },
+    {
+      "id": "g072",
+      "category": "past_simple",
+      "question": "My brother ___ the window yesterday.",
+      "options": ["break", "breaks", "broke", "breaking"],
+      "answer": "broke",
+      "explanation": "Quá khứ bất quy tắc của 'break' là 'broke'."
+    },
+    {
+      "id": "g073",
+      "category": "past_simple",
+      "question": "She ___ me a cute present.",
+      "options": ["give", "gives", "gave", "giving"],
+      "answer": "gave",
+      "explanation": "Quá khứ bất quy tắc của 'give' là 'gave'."
+    },
+    {
+      "id": "g074",
+      "category": "past_simple",
+      "question": "I ___ a beautiful photo yesterday.",
+      "options": ["take", "takes", "took", "taking"],
+      "answer": "took",
+      "explanation": "Quá khứ bất quy tắc của 'take' là 'took'."
+    },
+    {
+      "id": "g075",
+      "category": "past_simple",
+      "question": "They ___ very fast to catch the bus.",
+      "options": ["run", "runs", "ran", "running"],
+      "answer": "ran",
+      "explanation": "Quá khứ bất quy tắc của 'run' là 'ran'."
+    },
+    {
+      "id": "g076",
+      "category": "future_simple",
+      "question": "I ___ to the park tomorrow.",
+      "options": ["go", "goes", "will go", "went"],
+      "answer": "will go",
+      "explanation": "'Tomorrow' (ngày mai) dùng thì Tương lai đơn (will + V)."
+    },
+    {
+      "id": "g077",
+      "category": "future_simple",
+      "question": "She ___ 10 years old next year.",
+      "options": ["is", "was", "will be", "be"],
+      "answer": "will be",
+      "explanation": "'Next year' (năm tới) diễn tả sự việc chắc chắn sẽ xảy ra trong tương lai."
+    },
+    {
+      "id": "g078",
+      "category": "future_simple",
+      "question": "We ___ grandma tomorrow.",
+      "options": ["visit", "will visiting", "are going to visit", "visited"],
+      "answer": "are going to visit",
+      "explanation": "Dự định có kế hoạch từ trước dùng thì Tương lai gần 'be going to + V'."
+    },
+    {
+      "id": "g079",
+      "category": "future_simple",
+      "question": "___ you help me with my homework?",
+      "options": ["Do", "Will", "Are", "Did"],
+      "answer": "Will",
+      "explanation": "Đưa ra lời nhờ vả trong tương lai dùng 'Will'."
+    },
+    {
+      "id": "g080",
+      "category": "future_simple",
+      "question": "I think it ___ rain soon.",
+      "options": ["rains", "rained", "will rain", "raining"],
+      "answer": "will rain",
+      "explanation": "Dự đoán không có căn cứ chắc chắn (có 'I think') dùng Tương lai đơn."
+    },
+    {
+      "id": "g081",
+      "category": "future_simple",
+      "question": "We ___ play football tomorrow.",
+      "options": ["don't", "didn't", "won't", "aren't"],
+      "answer": "won't",
+      "explanation": "Phủ định của thì Tương lai đơn: will not = won't."
+    },
+    {
+      "id": "g082",
+      "category": "future_simple",
+      "question": "Look at the dark clouds! It ___ rain.",
+      "options": ["will", "is going to", "rains", "rained"],
+      "answer": "is going to",
+      "explanation": "Dự đoán có căn cứ hiện tại (mây đen) dùng Tương lai gần 'is going to'."
+    },
+    {
+      "id": "g083",
+      "category": "future_simple",
+      "question": "He ___ a new toy next month.",
+      "options": ["buy", "buys", "will buy", "bought"],
+      "answer": "will buy",
+      "explanation": "'Next month' (tháng sau) dùng Tương lai đơn."
+    },
+    {
+      "id": "g084",
+      "category": "future_simple",
+      "question": "Are you ___ watch TV tonight?",
+      "options": ["going to", "will", "go to", "going"],
+      "answer": "going to",
+      "explanation": "Hỏi về kế hoạch dự định: Are you + going to + V."
+    },
+    {
+      "id": "g085",
+      "category": "future_simple",
+      "question": "I ___ do my homework after dinner.",
+      "options": ["am going to", "going to", "will going", "go"],
+      "answer": "am going to",
+      "explanation": "Cấu trúc Tương lai gần hoàn chỉnh với chủ ngữ I là: I + am going to + V."
+    },
+    {
+      "id": "g086",
+      "category": "review",
+      "question": "She usually ___ to bed at 9 PM.",
+      "options": ["go", "goes", "went", "going"],
+      "answer": "goes",
+      "explanation": "Ôn tập: 'Usually' chỉ thói quen (Hiện tại đơn)."
+    },
+    {
+      "id": "g087",
+      "category": "review",
+      "question": "Look! The dog ___ after the ball.",
+      "options": ["run", "runs", "is running", "ran"],
+      "answer": "is running",
+      "explanation": "Ôn tập: 'Look!' chỉ sự việc đang diễn ra (Hiện tại tiếp diễn)."
+    },
+    {
+      "id": "g088",
+      "category": "review",
+      "question": "We ___ to the beach last summer.",
+      "options": ["go", "goes", "went", "are going"],
+      "answer": "went",
+      "explanation": "Ôn tập: 'Last summer' (mùa hè trước) dùng Quá khứ đơn."
+    },
+    {
+      "id": "g089",
+      "category": "review",
+      "question": "I ___ call you tomorrow morning.",
+      "options": ["call", "calls", "will call", "called"],
+      "answer": "will call",
+      "explanation": "Ôn tập: Hành động sẽ làm vào ngày mai (Tương lai đơn)."
+    },
+    {
+      "id": "g090",
+      "category": "review",
+      "question": "They ___ chess right now.",
+      "options": ["play", "plays", "are playing", "played"],
+      "answer": "are playing",
+      "explanation": "Ôn tập: 'Right now' là Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g091",
+      "category": "review",
+      "question": "Did you ___ the school trip?",
+      "options": ["enjoy", "enjoys", "enjoyed", "enjoying"],
+      "answer": "enjoy",
+      "explanation": "Ôn tập: Quá khứ đơn thể nghi vấn, có 'Did' thì động từ giữ nguyên."
+    },
+    {
+      "id": "g092",
+      "category": "review",
+      "question": "He never ___ green vegetables.",
+      "options": ["eat", "eats", "eating", "ate"],
+      "answer": "eats",
+      "explanation": "Ôn tập: 'Never' là Hiện tại đơn. 'He' số ít, động từ thêm 's'."
+    },
+    {
+      "id": "g093",
+      "category": "review",
+      "question": "I ___ a doctor. I am a teacher.",
+      "options": ["am not", "isn't", "aren't", "don't"],
+      "answer": "am not",
+      "explanation": "Ôn tập: Động từ to be đi với 'I' ở dạng phủ định."
+    },
+    {
+      "id": "g094",
+      "category": "review",
+      "question": "What did you ___ yesterday?",
+      "options": ["do", "does", "did", "doing"],
+      "answer": "do",
+      "explanation": "Ôn tập: Có trợ động từ 'did' thì động từ chính ('do') giữ nguyên."
+    },
+    {
+      "id": "g095",
+      "category": "review",
+      "question": "She ___ make a big cake tomorrow.",
+      "options": ["is going to", "goes to", "going to", "will going"],
+      "answer": "is going to",
+      "explanation": "Ôn tập: Kế hoạch ngày mai dùng Tương lai gần."
+    },
+    {
+      "id": "g096",
+      "category": "review",
+      "question": "The stars ___ at night.",
+      "options": ["shine", "shines", "shining", "shone"],
+      "answer": "shine",
+      "explanation": "Ôn tập: Sự thật hiển nhiên. 'The stars' số nhiều, động từ giữ nguyên."
+    },
+    {
+      "id": "g097",
+      "category": "review",
+      "question": "We ___ watch TV last night.",
+      "options": ["don't", "doesn't", "didn't", "won't"],
+      "answer": "didn't",
+      "explanation": "Ôn tập: Phủ định của Quá khứ đơn (last night)."
+    },
+    {
+      "id": "g098",
+      "category": "review",
+      "question": "Listen! The baby ___.",
+      "options": ["cry", "cries", "is crying", "cried"],
+      "answer": "is crying",
+      "explanation": "Ôn tập: 'Listen!' là dấu hiệu Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g099",
+      "category": "review",
+      "question": "___ they win the game tomorrow?",
+      "options": ["Do", "Did", "Will", "Are"],
+      "answer": "Will",
+      "explanation": "Ôn tập: Hỏi về một việc trong tương lai (tomorrow) dùng Will."
+    },
+    {
+      "id": "g100",
+      "category": "review",
+      "question": "I always ___ my teeth before bed.",
+      "options": ["brush", "brushes", "brushing", "brushed"],
+      "answer": "brush",
+      "explanation": "Ôn tập: Thói quen (always) dùng Hiện tại đơn. Chủ ngữ 'I' động từ giữ nguyên."
+    },
+    {
+      "id": "g101",
+      "category": "sentence_structure",
+      "question": "___ is my school bag.",
+      "options": ["This", "These", "Those", "They"],
+      "answer": "This",
+      "explanation": "Dùng 'This' với một vật ở gần."
+    },
+    {
+      "id": "g102",
+      "category": "sentence_structure",
+      "question": "___ are my crayons.",
+      "options": ["This", "That", "These", "It"],
+      "answer": "These",
+      "explanation": "Danh từ số nhiều ở gần dùng 'These'."
+    },
+    {
+      "id": "g103",
+      "category": "sentence_structure",
+      "question": "There ___ a book on the table.",
+      "options": ["is", "are", "am", "be"],
+      "answer": "is",
+      "explanation": "Danh từ số ít đi với 'is'."
+    },
+    {
+      "id": "g104",
+      "category": "sentence_structure",
+      "question": "There ___ three pens in the box.",
+      "options": ["is", "are", "am", "be"],
+      "answer": "are",
+      "explanation": "Danh từ số nhiều đi với 'are'."
+    },
+    {
+      "id": "g105",
+      "category": "sentence_structure",
+      "question": "It's ___ apple.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "an",
+      "explanation": "Từ bắt đầu bằng nguyên âm dùng 'an'."
+    },
+    {
+      "id": "g106",
+      "category": "sentence_structure",
+      "question": "He is ___ teacher.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "a",
+      "explanation": "Danh từ đếm được số ít bắt đầu bằng phụ âm dùng 'a'."
+    },
+    {
+      "id": "g107",
+      "category": "sentence_structure",
+      "question": "___ is your teacher?",
+      "options": ["What", "Who", "Where", "When"],
+      "answer": "Who",
+      "explanation": "Dùng 'Who' để hỏi người."
+    },
+    {
+      "id": "g108",
+      "category": "sentence_structure",
+      "question": "___ is this? – It's a pen.",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "What",
+      "explanation": "Dùng 'What' để hỏi vật."
+    },
+    {
+      "id": "g109",
+      "category": "sentence_structure",
+      "question": "___ is your book? – It's on the table.",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "Where",
+      "explanation": "Dùng 'Where' để hỏi vị trí."
+    },
+    {
+      "id": "g110",
+      "category": "sentence_structure",
+      "question": "___ do you have English? – On Monday.",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "When",
+      "explanation": "Dùng 'When' để hỏi thời gian."
+    },
+    {
+      "id": "g111",
+      "category": "sentence_structure",
+      "question": "___ books are there?",
+      "options": ["How much", "How many", "How often", "How"],
+      "answer": "How many",
+      "explanation": "Dùng 'How many' với danh từ đếm được số nhiều."
+    },
+    {
+      "id": "g112",
+      "category": "sentence_structure",
+      "question": "___ is this shirt?",
+      "options": ["How many", "How much", "How often", "How"],
+      "answer": "How much",
+      "explanation": "Dùng 'How much' để hỏi giá."
+    },
+    {
+      "id": "g113",
+      "category": "sentence_structure",
+      "question": "___ do you play football?",
+      "options": ["How many", "How much", "How often", "How"],
+      "answer": "How often",
+      "explanation": "Dùng 'How often' để hỏi tần suất."
+    },
+    {
+      "id": "g114",
+      "category": "sentence_structure",
+      "question": "The cat is ___ the table.",
+      "options": ["in", "on", "at", "to"],
+      "answer": "on",
+      "explanation": "Đồ vật trên bề mặt dùng 'on'."
+    },
+    {
+      "id": "g115",
+      "category": "sentence_structure",
+      "question": "The ball is ___ the box.",
+      "options": ["in", "on", "at", "to"],
+      "answer": "in",
+      "explanation": "Đồ vật bên trong dùng 'in'."
+    },
+    {
+      "id": "g116",
+      "category": "sentence_structure",
+      "question": "The dog is ___ the chair.",
+      "options": ["under", "on", "in", "at"],
+      "answer": "under",
+      "explanation": "Ở bên dưới dùng 'under'."
+    },
+    {
+      "id": "g117",
+      "category": "sentence_structure",
+      "question": "She can ___ swim.",
+      "options": ["to", "", "for", "at"],
+      "answer": "",
+      "explanation": "Sau 'can' dùng động từ nguyên mẫu không 'to'."
+    },
+    {
+      "id": "g118",
+      "category": "sentence_structure",
+      "question": "___ you swim?",
+      "options": ["Do", "Does", "Can", "Are"],
+      "answer": "Can",
+      "explanation": "Câu hỏi khả năng dùng 'Can'."
+    },
+    {
+      "id": "g119",
+      "category": "sentence_structure",
+      "question": "Would you like ___ juice?",
+      "options": ["a", "an", "some", "many"],
+      "answer": "some",
+      "explanation": "Lời mời dùng 'some'."
+    },
+    {
+      "id": "g120",
+      "category": "sentence_structure",
+      "question": "Let's ___ football.",
+      "options": ["play", "plays", "playing", "played"],
+      "answer": "play",
+      "explanation": "Sau 'Let's' dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "g121",
+      "category": "present_simple",
+      "question": "My brother ___ his car every Saturday.",
+      "options": ["wash", "washes", "washing", "washed"],
+      "answer": "washes",
+      "explanation": "Thói quen ở hiện tại, chủ ngữ 'My brother' (số ít) nên động từ thêm 'es'."
+    },
+    {
+      "id": "g122",
+      "category": "present_simple",
+      "question": "Do you ___ the answer to this question?",
+      "options": ["know", "knows", "knowing", "knew"],
+      "answer": "know",
+      "explanation": "Trong câu nghi vấn thì Hiện tại đơn, động từ chính giữ nguyên mẫu."
+    },
+    {
+      "id": "g123",
+      "category": "present_simple",
+      "question": "She ___ meat because she is a vegetarian.",
+      "options": ["don't eat", "doesn't eat", "isn't eat", "not eat"],
+      "answer": "doesn't eat",
+      "explanation": "Câu phủ định thì Hiện tại đơn với chủ ngữ 'She' dùng 'doesn't + V'."
+    },
+    {
+      "id": "g124",
+      "category": "present_simple",
+      "question": "The train ___ at 8 o'clock every morning.",
+      "options": ["leave", "leaves", "leaving", "left"],
+      "answer": "leaves",
+      "explanation": "Lịch trình tàu chạy dùng thì Hiện tại đơn, 'The train' là số ít."
+    },
+    {
+      "id": "g125",
+      "category": "present_simple",
+      "question": "Water ___ at 0 degrees Celsius.",
+      "options": ["freeze", "freezes", "freezing", "froze"],
+      "answer": "freezes",
+      "explanation": "Sự thật hiển nhiên dùng thì Hiện tại đơn."
+    },
+    {
+      "id": "g126",
+      "category": "present_simple",
+      "question": "How often ___ you go to the gym?",
+      "options": ["do", "does", "are", "is"],
+      "answer": "do",
+      "explanation": "Câu hỏi tần suất với chủ ngữ 'you' dùng trợ động từ 'do'."
+    },
+    {
+      "id": "g127",
+      "category": "present_simple",
+      "question": "My parents ___ in a small house in the country.",
+      "options": ["live", "lives", "living", "lived"],
+      "answer": "live",
+      "explanation": "Chủ ngữ 'My parents' là số nhiều nên động từ 'live' giữ nguyên."
+    },
+    {
+      "id": "g128",
+      "category": "present_simple",
+      "question": "He ___ very well, he's a professional singer.",
+      "options": ["sing", "sings", "singing", "sang"],
+      "answer": "sings",
+      "explanation": "Diễn tả khả năng/nghề nghiệp ở hiện tại, chủ ngữ 'He' động từ thêm 's'."
+    },
+    {
+      "id": "g129",
+      "category": "present_simple",
+      "question": "___ your sister like chocolate?",
+      "options": ["Do", "Does", "Is", "Are"],
+      "answer": "Does",
+      "explanation": "Câu hỏi với chủ ngữ 'your sister' (số ít) dùng 'Does'."
+    },
+    {
+      "id": "g130",
+      "category": "present_simple",
+      "question": "We ___ have any classes on Saturdays.",
+      "options": ["don't", "doesn't", "aren't", "not"],
+      "answer": "don't",
+      "explanation": "Phủ định với 'We' dùng 'don't'."
+    },
+    {
+      "id": "g131",
+      "category": "present_simple",
+      "question": "The earth ___ around the sun.",
+      "options": ["go", "goes", "going", "went"],
+      "answer": "goes",
+      "explanation": "Sự thật hiển nhiên, 'The earth' số ít."
+    },
+    {
+      "id": "g132",
+      "category": "present_simple",
+      "question": "I ___ usually drink coffee in the evening.",
+      "options": ["don't", "doesn't", "am not", "not"],
+      "answer": "don't",
+      "explanation": "Phủ định thói quen với 'I' dùng 'don't'."
+    },
+    {
+      "id": "g133",
+      "category": "present_simple",
+      "question": "My cat ___ most of the day.",
+      "options": ["sleep", "sleeps", "sleeping", "slept"],
+      "answer": "sleeps",
+      "explanation": "Thói quen của con mèo (số ít), động từ thêm 's'."
+    },
+    {
+      "id": "g134",
+      "category": "present_simple",
+      "question": "Does he ___ English every day?",
+      "options": ["study", "studies", "studying", "studied"],
+      "answer": "study",
+      "explanation": "Sau trợ động từ 'Does', động từ chính ở dạng nguyên mẫu."
+    },
+    {
+      "id": "g135",
+      "category": "present_simple",
+      "question": "They ___ very happy together.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "are",
+      "explanation": "Động từ to be đi với 'They' là 'are'."
+    },
+    {
+      "id": "g136",
+      "category": "present_simple",
+      "question": "Where ___ your best friend live?",
+      "options": ["do", "does", "is", "are"],
+      "answer": "does",
+      "explanation": "Câu hỏi với chủ ngữ 'your best friend' (số ít) dùng 'does'."
+    },
+    {
+      "id": "g137",
+      "category": "present_simple",
+      "question": "I ___ my homework after school.",
+      "options": ["do", "does", "doing", "did"],
+      "answer": "do",
+      "explanation": "Chủ ngữ 'I' đi với động từ nguyên mẫu 'do'."
+    },
+    {
+      "id": "g138",
+      "category": "present_simple",
+      "question": "The flowers ___ beautiful in the spring.",
+      "options": ["look", "looks", "looking", "looked"],
+      "answer": "look",
+      "explanation": "Chủ ngữ 'The flowers' số nhiều, động từ giữ nguyên."
+    },
+    {
+      "id": "g139",
+      "category": "present_simple",
+      "question": "She ___ speak French very well.",
+      "options": ["don't", "doesn't", "isn't", "not"],
+      "answer": "doesn't",
+      "explanation": "Phủ định khả năng ở hiện tại với 'She' dùng 'doesn't'."
+    },
+    {
+      "id": "g140",
+      "category": "present_simple",
+      "question": "___ you hungry?",
+      "options": ["Do", "Does", "Are", "Is"],
+      "answer": "Are",
+      "explanation": "Câu hỏi với tính từ 'hungry', dùng động từ to be 'Are' cho chủ ngữ 'you'."
+    },
+    {
+      "id": "g141",
+      "category": "present_continuous",
+      "question": "What are you ___ right now?",
+      "options": ["do", "does", "doing", "did"],
+      "answer": "doing",
+      "explanation": "Hiện tại tiếp diễn: are + you + V-ing."
+    },
+    {
+      "id": "g142",
+      "category": "present_continuous",
+      "question": "I'm ___ for the bus at the station.",
+      "options": ["wait", "waits", "waiting", "waited"],
+      "answer": "waiting",
+      "explanation": "Hành động đang diễn ra: am + V-ing."
+    },
+    {
+      "id": "g143",
+      "category": "present_continuous",
+      "question": "Is it ___ outside?",
+      "options": ["rain", "rains", "raining", "rained"],
+      "answer": "raining",
+      "explanation": "Câu hỏi hiện tại tiếp diễn: Is + it + V-ing."
+    },
+    {
+      "id": "g144",
+      "category": "present_continuous",
+      "question": "They are ___ dinner in the kitchen.",
+      "options": ["have", "has", "having", "had"],
+      "answer": "having",
+      "explanation": "Đang ăn tối: are + having."
+    },
+    {
+      "id": "g145",
+      "category": "present_continuous",
+      "question": "Listen! The birds are ___.",
+      "options": ["sing", "sings", "singing", "sang"],
+      "answer": "singing",
+      "explanation": "'Listen!' báo hiệu hành động đang xảy ra."
+    },
+    {
+      "id": "g146",
+      "category": "present_continuous",
+      "question": "She ___ a letter to her friend at the moment.",
+      "options": ["write", "writes", "is writing", "was writing"],
+      "answer": "is writing",
+      "explanation": "'At the moment' dùng thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g147",
+      "category": "present_continuous",
+      "question": "Why ___ you crying?",
+      "options": ["do", "are", "is", "am"],
+      "answer": "are",
+      "explanation": "Câu hỏi hiện tại tiếp diễn với 'you' dùng 'are'."
+    },
+    {
+      "id": "g148",
+      "category": "present_continuous",
+      "question": "My brother ___ his homework now.",
+      "options": ["do", "does", "is doing", "doing"],
+      "answer": "is doing",
+      "explanation": "Hành động đang diễn ra với chủ ngữ số ít."
+    },
+    {
+      "id": "g149",
+      "category": "present_continuous",
+      "question": "Look! The cat ___ the tree.",
+      "options": ["climb", "climbs", "is climbing", "climbing"],
+      "answer": "is climbing",
+      "explanation": "'Look!' báo hiệu hành động đang xảy ra."
+    },
+    {
+      "id": "g150",
+      "category": "present_continuous",
+      "question": "We ___ to the cinema tonight.",
+      "options": ["go", "goes", "are going", "went"],
+      "answer": "are going",
+      "explanation": "Dùng hiện tại tiếp diễn cho kế hoạch tương lai gần."
+    },
+    {
+      "id": "g151",
+      "category": "present_continuous",
+      "question": "___ he working today?",
+      "options": ["Is", "Are", "Do", "Does"],
+      "answer": "Is",
+      "explanation": "Câu hỏi hiện tại tiếp diễn với 'he'."
+    },
+    {
+      "id": "g152",
+      "category": "present_continuous",
+      "question": "I am not ___ TV, I'm reading.",
+      "options": ["watch", "watches", "watching", "watched"],
+      "answer": "watching",
+      "explanation": "Phủ định hiện tại tiếp diễn: am not + V-ing."
+    },
+    {
+      "id": "g153",
+      "category": "present_continuous",
+      "question": "The children ___ in the pool.",
+      "options": ["swim", "swims", "are swimming", "is swimming"],
+      "answer": "are swimming",
+      "explanation": "Chủ ngữ 'The children' số nhiều dùng 'are'."
+    },
+    {
+      "id": "g154",
+      "category": "present_continuous",
+      "question": "Quiet please! I ___ on the phone.",
+      "options": ["talk", "talks", "am talking", "talking"],
+      "answer": "am talking",
+      "explanation": "Hành động đang diễn ra ngay lúc nói."
+    },
+    {
+      "id": "g155",
+      "category": "present_continuous",
+      "question": "What is she ___ for dinner?",
+      "options": ["cook", "cooks", "cooking", "cooked"],
+      "answer": "cooking",
+      "explanation": "Câu hỏi hiện tại tiếp diễn."
+    },
+    {
+      "id": "g156",
+      "category": "present_continuous",
+      "question": "They ___ a new house this year.",
+      "options": ["build", "builds", "are building", "building"],
+      "answer": "are building",
+      "explanation": "Hành động đang diễn ra trong khoảng thời gian hiện tại."
+    },
+    {
+      "id": "g157",
+      "category": "present_continuous",
+      "question": "Is your father ___ the newspaper?",
+      "options": ["read", "reads", "reading", "readed"],
+      "answer": "reading",
+      "explanation": "Câu hỏi hiện tại tiếp diễn."
+    },
+    {
+      "id": "g158",
+      "category": "present_continuous",
+      "question": "The sun ___ brightly today.",
+      "options": ["shine", "shines", "is shining", "shining"],
+      "answer": "is shining",
+      "explanation": "Hành động đang diễn ra trong ngày hôm nay."
+    },
+    {
+      "id": "g159",
+      "category": "present_continuous",
+      "question": "We are ___ a party on Sunday.",
+      "options": ["have", "has", "having", "had"],
+      "answer": "having",
+      "explanation": "Kế hoạch tương lai dùng hiện tại tiếp diễn."
+    },
+    {
+      "id": "g160",
+      "category": "present_continuous",
+      "question": "Who ___ you waiting for?",
+      "options": ["is", "are", "am", "do"],
+      "answer": "are",
+      "explanation": "Câu hỏi với 'you' dùng 'are'."
+    },
+    {
+      "id": "g161",
+      "category": "past_simple",
+      "question": "I ___ a great movie last night.",
+      "options": ["see", "sees", "saw", "seeing"],
+      "answer": "saw",
+      "explanation": "Quá khứ của 'see' là 'saw'."
+    },
+    {
+      "id": "g162",
+      "category": "past_simple",
+      "question": "Did you ___ to the party on Saturday?",
+      "options": ["go", "goes", "went", "going"],
+      "answer": "go",
+      "explanation": "Trong câu hỏi có 'Did', động từ chính giữ nguyên mẫu."
+    },
+    {
+      "id": "g163",
+      "category": "past_simple",
+      "question": "We ___ anything at the mall yesterday.",
+      "options": ["don't buy", "didn't buy", "wasn't buy", "not buy"],
+      "answer": "didn't buy",
+      "explanation": "Phủ định quá khứ dùng 'didn't + V'."
+    },
+    {
+      "id": "g164",
+      "category": "past_simple",
+      "question": "He ___ late for work this morning.",
+      "options": ["is", "was", "were", "be"],
+      "answer": "was",
+      "explanation": "Quá khứ của to be với 'He' là 'was'."
+    },
+    {
+      "id": "g165",
+      "category": "past_simple",
+      "question": "They ___ in London two years ago.",
+      "options": ["live", "lives", "lived", "living"],
+      "answer": "lived",
+      "explanation": "Quá khứ đơn với động từ có quy tắc thêm 'ed'."
+    },
+    {
+      "id": "g166",
+      "category": "past_simple",
+      "question": "What time ___ you get up yesterday?",
+      "options": ["do", "does", "did", "was"],
+      "answer": "did",
+      "explanation": "Trợ động từ câu hỏi quá khứ là 'did'."
+    },
+    {
+      "id": "g167",
+      "category": "past_simple",
+      "question": "I ___ my keys this morning.",
+      "options": ["lose", "loses", "lost", "losing"],
+      "answer": "lost",
+      "explanation": "Quá khứ của 'lose' là 'lost'."
+    },
+    {
+      "id": "g168",
+      "category": "past_simple",
+      "question": "She ___ a beautiful dress for the wedding.",
+      "options": ["buy", "buys", "bought", "buying"],
+      "answer": "bought",
+      "explanation": "Quá khứ của 'buy' là 'bought'."
+    },
+    {
+      "id": "g169",
+      "category": "past_simple",
+      "question": "___ it rain last night?",
+      "options": ["Do", "Does", "Did", "Was"],
+      "answer": "Did",
+      "explanation": "Câu hỏi quá khứ với động từ thường 'rain'."
+    },
+    {
+      "id": "g170",
+      "category": "past_simple",
+      "question": "We ___ very tired after the long trip.",
+      "options": ["am", "is", "was", "were"],
+      "answer": "were",
+      "explanation": "Quá khứ của to be với 'We' là 'were'."
+    },
+    {
+      "id": "g171",
+      "category": "past_simple",
+      "question": "My grandfather ___ a teacher 20 years ago.",
+      "options": ["is", "was", "were", "be"],
+      "answer": "was",
+      "explanation": "Quá khứ của to be với 'My grandfather' (số ít)."
+    },
+    {
+      "id": "g172",
+      "category": "past_simple",
+      "question": "I ___ my homework before dinner.",
+      "options": ["finish", "finishes", "finished", "finishing"],
+      "answer": "finished",
+      "explanation": "Hành động đã kết thúc trong quá khứ."
+    },
+    {
+      "id": "g173",
+      "category": "past_simple",
+      "question": "They ___ to the beach last summer.",
+      "options": ["go", "went", "gone", "going"],
+      "answer": "went",
+      "explanation": "Quá khứ của 'go' là 'went'."
+    },
+    {
+      "id": "g174",
+      "category": "past_simple",
+      "question": "Did she ___ you about the news?",
+      "options": ["tell", "tells", "told", "telling"],
+      "answer": "tell",
+      "explanation": "Sau 'Did' động từ giữ nguyên mẫu."
+    },
+    {
+      "id": "g175",
+      "category": "past_simple",
+      "question": "I ___ a delicious cake yesterday.",
+      "options": ["make", "makes", "made", "making"],
+      "answer": "made",
+      "explanation": "Quá khứ của 'make' là 'made'."
+    },
+    {
+      "id": "g176",
+      "category": "past_simple",
+      "question": "The children ___ very happy at the zoo.",
+      "options": ["is", "are", "was", "were"],
+      "answer": "were",
+      "explanation": "Quá khứ của to be với 'The children' (số nhiều)."
+    },
+    {
+      "id": "g177",
+      "category": "past_simple",
+      "question": "He ___ his bike to school yesterday.",
+      "options": ["ride", "rides", "rode", "riding"],
+      "answer": "rode",
+      "explanation": "Quá khứ của 'ride' là 'rode'."
+    },
+    {
+      "id": "g178",
+      "category": "past_simple",
+      "question": "We ___ any milk in the fridge.",
+      "options": ["don't have", "didn't have", "wasn't have", "not have"],
+      "answer": "didn't have",
+      "explanation": "Phủ định quá khứ với động từ 'have'."
+    },
+    {
+      "id": "g179",
+      "category": "past_simple",
+      "question": "Where ___ you go on holiday last year?",
+      "options": ["do", "did", "was", "were"],
+      "answer": "did",
+      "explanation": "Câu hỏi quá khứ với động từ 'go'."
+    },
+    {
+      "id": "g180",
+      "category": "past_simple",
+      "question": "It ___ a very cold day yesterday.",
+      "options": ["is", "was", "were", "be"],
+      "answer": "was",
+      "explanation": "Quá khứ của to be với 'It'."
+    },
+    {
+      "id": "g181",
+      "category": "future_simple",
+      "question": "I will ___ you as soon as I arrive.",
+      "options": ["call", "calls", "called", "calling"],
+      "answer": "call",
+      "explanation": "Sau 'will' dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "g182",
+      "category": "future_simple",
+      "question": "Are you going to ___ around the world?",
+      "options": ["travel", "travels", "traveled", "traveling"],
+      "answer": "travel",
+      "explanation": "Cấu trúc 'be going to + V'."
+    },
+    {
+      "id": "g183",
+      "category": "future_simple",
+      "question": "I think he ___ the race tomorrow.",
+      "options": ["win", "wins", "will win", "won"],
+      "answer": "will win",
+      "explanation": "Dự đoán tương lai với 'I think' dùng 'will'."
+    },
+    {
+      "id": "g184",
+      "category": "future_simple",
+      "question": "We are going to ___ a movie tonight.",
+      "options": ["watch", "watches", "watched", "watching"],
+      "answer": "watch",
+      "explanation": "Dự định tương lai dùng 'be going to + V'."
+    },
+    {
+      "id": "g185",
+      "category": "future_simple",
+      "question": "Will it ___ sunny tomorrow?",
+      "options": ["is", "are", "be", "was"],
+      "answer": "be",
+      "explanation": "Sau 'will' dùng động từ nguyên mẫu 'be'."
+    },
+    {
+      "id": "g186",
+      "category": "future_simple",
+      "question": "I ___ help you with your bags.",
+      "options": ["will", "am", "do", "going to"],
+      "answer": "will",
+      "explanation": "Quyết định giúp đỡ ngay lúc nói dùng 'will'."
+    },
+    {
+      "id": "g187",
+      "category": "future_simple",
+      "question": "She ___ going to visit her aunt next week.",
+      "options": ["am", "is", "are", "will"],
+      "answer": "is",
+      "explanation": "Chủ ngữ 'She' đi với 'is' trong cấu trúc 'be going to'."
+    },
+    {
+      "id": "g188",
+      "category": "future_simple",
+      "question": "They ___ won't come to the party.",
+      "options": ["will", "do", "are", "probably"],
+      "answer": "probably",
+      "explanation": "'Probably' thường đứng trước 'won't' hoặc sau 'will'."
+    },
+    {
+      "id": "g189",
+      "category": "future_simple",
+      "question": "What ___ you going to do this weekend?",
+      "options": ["will", "are", "do", "is"],
+      "answer": "are",
+      "explanation": "Câu hỏi với 'be going to' cho chủ ngữ 'you'."
+    },
+    {
+      "id": "g190",
+      "category": "future_simple",
+      "question": "I promise I ___ tell anyone your secret.",
+      "options": ["will", "won't", "don't", "am not"],
+      "answer": "won't",
+      "explanation": "Lời hứa không làm gì trong tương lai dùng 'won't'."
+    },
+    {
+      "id": "g191",
+      "category": "future_simple",
+      "question": "Look at those clouds! It ___ rain.",
+      "options": ["will", "is going to", "rains", "is raining"],
+      "answer": "is going to",
+      "explanation": "Dự đoán có căn cứ hiện tại dùng 'be going to'."
+    },
+    {
+      "id": "g192",
+      "category": "future_simple",
+      "question": "We ___ have a picnic if the weather is good.",
+      "options": ["will", "are", "do", "going to"],
+      "answer": "will",
+      "explanation": "Câu điều kiện loại 1, mệnh đề chính dùng 'will'."
+    },
+    {
+      "id": "g193",
+      "category": "future_simple",
+      "question": "___ you be at home tonight?",
+      "options": ["Will", "Are", "Do", "Is"],
+      "answer": "Will",
+      "explanation": "Câu hỏi tương lai với 'will'."
+    },
+    {
+      "id": "g194",
+      "category": "future_simple",
+      "question": "He ___ going to start a new job on Monday.",
+      "options": ["is", "will", "does", "am"],
+      "answer": "is",
+      "explanation": "Dự định chắc chắn dùng 'be going to'."
+    },
+    {
+      "id": "g195",
+      "category": "future_simple",
+      "question": "I think the robots ___ do the housework in the future.",
+      "options": ["will", "are", "do", "going to"],
+      "answer": "will",
+      "explanation": "Dự đoán tương lai xa dùng 'will'."
+    },
+    {
+      "id": "g196",
+      "category": "future_simple",
+      "question": "They ___ not going to play football today.",
+      "options": ["will", "are", "do", "is"],
+      "answer": "are",
+      "explanation": "Phủ định của 'be going to' với 'They'."
+    },
+    {
+      "id": "g197",
+      "category": "future_simple",
+      "question": "Wait! I ___ open the door for you.",
+      "options": ["will", "am", "do", "going to"],
+      "answer": "will",
+      "explanation": "Quyết định tức thời dùng 'will'."
+    },
+    {
+      "id": "g198",
+      "category": "future_simple",
+      "question": "___ she going to buy a new car?",
+      "options": ["Will", "Is", "Does", "Are"],
+      "answer": "Is",
+      "explanation": "Câu hỏi 'be going to' với 'She'."
+    },
+    {
+      "id": "g199",
+      "category": "future_simple",
+      "question": "I ___ probably stay at home tonight.",
+      "options": ["will", "am", "do", "going to"],
+      "answer": "will",
+      "explanation": "Dự đoán cá nhân dùng 'will'."
+    },
+    {
+      "id": "g200",
+      "category": "future_simple",
+      "question": "We ___ see you tomorrow.",
+      "options": ["will", "are", "do", "going to"],
+      "answer": "will",
+      "explanation": "Hành động trong tương lai."
+    },
+    {
+      "id": "g201",
+      "category": "review",
+      "question": "Yesterday, I ___ to the park and played football.",
+      "options": ["go", "went", "going", "will go"],
+      "answer": "went",
+      "explanation": "Hành động trong quá khứ (Yesterday)."
+    },
+    {
+      "id": "g202",
+      "category": "review",
+      "question": "She ___ her teeth twice a day.",
+      "options": ["brush", "brushes", "brushing", "brushed"],
+      "answer": "brushes",
+      "explanation": "Thói quen hàng ngày (Hiện tại đơn)."
+    },
+    {
+      "id": "g203",
+      "category": "review",
+      "question": "Look! The baby ___.",
+      "options": ["sleep", "sleeps", "is sleeping", "slept"],
+      "answer": "is sleeping",
+      "explanation": "Hành động đang diễn ra (Look!)."
+    },
+    {
+      "id": "g204",
+      "category": "review",
+      "question": "I think it ___ rain tomorrow.",
+      "options": ["rains", "rained", "will rain", "is raining"],
+      "answer": "will rain",
+      "explanation": "Dự đoán tương lai (tomorrow)."
+    },
+    {
+      "id": "g205",
+      "category": "review",
+      "question": "Did you ___ the movie last night?",
+      "options": ["like", "likes", "liked", "liking"],
+      "answer": "like",
+      "explanation": "Câu hỏi quá khứ với 'Did', động từ giữ nguyên."
+    },
+    {
+      "id": "g206",
+      "category": "review",
+      "question": "We ___ having dinner now.",
+      "options": ["am", "is", "are", "do"],
+      "answer": "are",
+      "explanation": "Hiện tại tiếp diễn với 'We'."
+    },
+    {
+      "id": "g207",
+      "category": "review",
+      "question": "My father ___ a new car last month.",
+      "options": ["buy", "buys", "bought", "buying"],
+      "answer": "bought",
+      "explanation": "Hành động trong quá khứ (last month)."
+    },
+    {
+      "id": "g208",
+      "category": "review",
+      "question": "They ___ always late for school.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "are",
+      "explanation": "Sự thật/trạng thái ở hiện tại."
+    },
+    {
+      "id": "g209",
+      "category": "review",
+      "question": "Are you ___ to the party tonight?",
+      "options": ["go", "goes", "going", "went"],
+      "answer": "going",
+      "explanation": "Kế hoạch tương lai (tonight)."
+    },
+    {
+      "id": "g210",
+      "category": "review",
+      "question": "I ___ not see him yesterday.",
+      "options": ["do", "does", "did", "was"],
+      "answer": "did",
+      "explanation": "Phủ định quá khứ (yesterday)."
+    },
+    {
+      "id": "g211",
+      "category": "review",
+      "question": "He ___ English every day.",
+      "options": ["study", "studies", "studying", "studied"],
+      "answer": "studies",
+      "explanation": "Thói quen hiện tại (every day)."
+    },
+    {
+      "id": "g212",
+      "category": "review",
+      "question": "Listen! Someone ___ the piano.",
+      "options": ["play", "plays", "is playing", "played"],
+      "answer": "is playing",
+      "explanation": "Hành động đang diễn ra (Listen!)."
+    },
+    {
+      "id": "g213",
+      "category": "review",
+      "question": "We ___ to the zoo next Sunday.",
+      "options": ["go", "went", "are going", "goes"],
+      "answer": "are going",
+      "explanation": "Dự định tương lai (next Sunday)."
+    },
+    {
+      "id": "g214",
+      "category": "review",
+      "question": "I ___ a student ten years ago.",
+      "options": ["am", "is", "was", "were"],
+      "answer": "was",
+      "explanation": "Trạng thái trong quá khứ (ten years ago)."
+    },
+    {
+      "id": "g215",
+      "category": "review",
+      "question": "Does she ___ chocolate?",
+      "options": ["like", "likes", "liked", "liking"],
+      "answer": "like",
+      "explanation": "Câu hỏi hiện tại đơn, động từ giữ nguyên."
+    },
+    {
+      "id": "g216",
+      "category": "review",
+      "question": "They ___ not watching TV right now.",
+      "options": ["am", "is", "are", "do"],
+      "answer": "are",
+      "explanation": "Phủ định hiện tại tiếp diễn (right now)."
+    },
+    {
+      "id": "g217",
+      "category": "review",
+      "question": "I ___ my homework two hours ago.",
+      "options": ["finish", "finishes", "finished", "finishing"],
+      "answer": "finished",
+      "explanation": "Hành động quá khứ (two hours ago)."
+    },
+    {
+      "id": "g218",
+      "category": "review",
+      "question": "Will you ___ me with this exercise?",
+      "options": ["help", "helps", "helped", "helping"],
+      "answer": "help",
+      "explanation": "Câu hỏi nhờ vả tương lai."
+    },
+    {
+      "id": "g219",
+      "category": "review",
+      "question": "The sun ___ in the West.",
+      "options": ["set", "sets", "setting", "setted"],
+      "answer": "sets",
+      "explanation": "Sự thật hiển nhiên (Mặt trời lặn hướng Tây)."
+    },
+    {
+      "id": "g220",
+      "category": "review",
+      "question": "We ___ happy to see you again.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "are",
+      "explanation": "Trạng thái hiện tại."
+    },
+    {
+      "id": "g221",
+      "category": "sentence_structure",
+      "question": "I have ___ orange in my bag.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "an",
+      "explanation": "Dùng 'an' trước danh từ bắt đầu bằng nguyên âm (o)."
+    },
+    {
+      "id": "g222",
+      "category": "sentence_structure",
+      "question": "She is ___ best student in my class.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "the",
+      "explanation": "Dùng 'the' trước so sánh nhất (best)."
+    },
+    {
+      "id": "g223",
+      "category": "sentence_structure",
+      "question": "This is my book. ___ is on the desk.",
+      "options": ["It", "He", "She", "They"],
+      "answer": "It",
+      "explanation": "Dùng đại từ 'It' thay thế cho vật số ít (book)."
+    },
+    {
+      "id": "g224",
+      "category": "sentence_structure",
+      "question": "These are my friends. ___ are very kind.",
+      "options": ["He", "She", "It", "They"],
+      "answer": "They",
+      "explanation": "Dùng đại từ 'They' thay thế cho người số nhiều (friends)."
+    },
+    {
+      "id": "g225",
+      "category": "sentence_structure",
+      "question": "Give ___ that pen, please.",
+      "options": ["I", "me", "my", "mine"],
+      "answer": "me",
+      "explanation": "Dùng đại từ tân ngữ 'me' sau động từ."
+    },
+    {
+      "id": "g226",
+      "category": "sentence_structure",
+      "question": "Is this ___ pencil?",
+      "options": ["you", "your", "yours", "you're"],
+      "answer": "your",
+      "explanation": "Dùng tính từ sở hữu 'your' trước danh từ."
+    },
+    {
+      "id": "g227",
+      "category": "sentence_structure",
+      "question": "That bag is ___.",
+      "options": ["she", "her", "hers", "herself"],
+      "answer": "hers",
+      "explanation": "Dùng đại từ sở hữu 'hers' khi không có danh từ đi kèm."
+    },
+    {
+      "id": "g228",
+      "category": "sentence_structure",
+      "question": "We love ___ school.",
+      "options": ["we", "us", "our", "ours"],
+      "answer": "our",
+      "explanation": "Dùng tính từ sở hữu 'our' trước danh từ."
+    },
+    {
+      "id": "g229",
+      "category": "sentence_structure",
+      "question": "The cat is hiding ___ the sofa.",
+      "options": ["in", "on", "under", "at"],
+      "answer": "under",
+      "explanation": "Dùng 'under' để chỉ vị trí bên dưới."
+    },
+    {
+      "id": "g230",
+      "category": "sentence_structure",
+      "question": "The picture is ___ the wall.",
+      "options": ["in", "on", "at", "to"],
+      "answer": "on",
+      "explanation": "Dùng 'on' cho bề mặt (tường)."
+    },
+    {
+      "id": "g231",
+      "category": "sentence_structure",
+      "question": "I usually go to school ___ 7 o'clock.",
+      "options": ["in", "on", "at", "to"],
+      "answer": "at",
+      "explanation": "Dùng 'at' trước giờ giấc cụ thể."
+    },
+    {
+      "id": "g232",
+      "category": "sentence_structure",
+      "question": "My birthday is ___ May.",
+      "options": ["in", "on", "at", "for"],
+      "answer": "in",
+      "explanation": "Dùng 'in' trước tháng."
+    },
+    {
+      "id": "g233",
+      "category": "sentence_structure",
+      "question": "We have English class ___ Monday.",
+      "options": ["in", "on", "at", "by"],
+      "answer": "on",
+      "explanation": "Dùng 'on' trước các ngày trong tuần."
+    },
+    {
+      "id": "g234",
+      "category": "sentence_structure",
+      "question": "The library is ___ the park and the school.",
+      "options": ["next to", "between", "behind", "opposite"],
+      "answer": "between",
+      "explanation": "Dùng 'between... and...' để chỉ vị trí ở giữa hai vật/địa điểm."
+    },
+    {
+      "id": "g235",
+      "category": "sentence_structure",
+      "question": "___ is your favorite color?",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "What",
+      "explanation": "Dùng 'What' để hỏi về sự vật, tính chất."
+    },
+    {
+      "id": "g236",
+      "category": "sentence_structure",
+      "question": "___ is that boy? – He's my brother.",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "Who",
+      "explanation": "Dùng 'Who' để hỏi về người."
+    },
+    {
+      "id": "g237",
+      "category": "sentence_structure",
+      "question": "___ are you from? – I'm from Vietnam.",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "Where",
+      "explanation": "Dùng 'Where' để hỏi về nơi chốn."
+    },
+    {
+      "id": "g238",
+      "category": "sentence_structure",
+      "question": "___ do you go to bed? – At 10 PM.",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "When",
+      "explanation": "Dùng 'When' để hỏi về thời gian."
+    },
+    {
+      "id": "g239",
+      "category": "sentence_structure",
+      "question": "___ are you late? – Because I missed the bus.",
+      "options": ["Who", "What", "Where", "Why"],
+      "answer": "Why",
+      "explanation": "Dùng 'Why' để hỏi lý do."
+    },
+    {
+      "id": "g240",
+      "category": "sentence_structure",
+      "question": "___ old are you?",
+      "options": ["How", "What", "Who", "Where"],
+      "answer": "How",
+      "explanation": "Cấu trúc hỏi tuổi: 'How old are you?'"
+    },
+    {
+      "id": "g241",
+      "category": "sentence_structure",
+      "question": "___ many apples are there?",
+      "options": ["How", "What", "Who", "Where"],
+      "answer": "How",
+      "explanation": "Cấu trúc hỏi số lượng: 'How many + danh từ số nhiều'."
+    },
+    {
+      "id": "g242",
+      "category": "sentence_structure",
+      "question": "___ much is this shirt?",
+      "options": ["How", "What", "Who", "Where"],
+      "answer": "How",
+      "explanation": "Cấu trúc hỏi giá tiền: 'How much is...?'"
+    },
+    {
+      "id": "g243",
+      "category": "sentence_structure",
+      "question": "I like apples ___ bananas.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "and",
+      "explanation": "Dùng 'and' để nối hai sự vật tương đồng."
+    },
+    {
+      "id": "g244",
+      "category": "sentence_structure",
+      "question": "I am tall, ___ my brother is short.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "but",
+      "explanation": "Dùng 'but' để nối hai vế đối lập."
+    },
+    {
+      "id": "g245",
+      "category": "sentence_structure",
+      "question": "Do you like tea ___ coffee?",
+      "options": ["and", "but", "or", "so"],
+      "answer": "or",
+      "explanation": "Dùng 'or' để đưa ra sự lựa chọn."
+    },
+    {
+      "id": "g246",
+      "category": "sentence_structure",
+      "question": "I'm tired ___ I'll go to bed early.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "so",
+      "explanation": "Dùng 'so' để chỉ kết quả."
+    },
+    {
+      "id": "g247",
+      "category": "sentence_structure",
+      "question": "I'm happy ___ it's my birthday.",
+      "options": ["and", "but", "or", "because"],
+      "answer": "because",
+      "explanation": "Dùng 'because' để chỉ nguyên nhân."
+    },
+    {
+      "id": "g248",
+      "category": "sentence_structure",
+      "question": "I ___ brush my teeth in the morning.",
+      "options": ["always", "never", "sometimes", "rarely"],
+      "answer": "always",
+      "explanation": "Dùng 'always' để chỉ tần suất 100% (luôn luôn)."
+    },
+    {
+      "id": "g249",
+      "category": "sentence_structure",
+      "question": "He ___ plays football on Sundays.",
+      "options": ["usually", "never", "sometimes", "always"],
+      "answer": "usually",
+      "explanation": "Dùng 'usually' để chỉ thói quen thường xuyên."
+    },
+    {
+      "id": "g250",
+      "category": "sentence_structure",
+      "question": "I ___ eat durian because I don't like the smell.",
+      "options": ["always", "usually", "often", "never"],
+      "answer": "never",
+      "explanation": "Dùng 'never' để chỉ tần suất 0% (không bao giờ)."
+    },
+    {
+      "id": "g251",
+      "category": "sentence_structure",
+      "question": "She ___ goes to the cinema, maybe once a year.",
+      "options": ["always", "usually", "often", "rarely"],
+      "answer": "rarely",
+      "explanation": "Dùng 'rarely' để chỉ tần suất hiếm khi."
+    },
+    {
+      "id": "g252",
+      "category": "sentence_structure",
+      "question": "You ___ wash your hands before meals.",
+      "options": ["can", "should", "may", "might"],
+      "answer": "should",
+      "explanation": "Dùng 'should' để đưa ra lời khuyên."
+    },
+    {
+      "id": "g253",
+      "category": "sentence_structure",
+      "question": "___ I borrow your pen?",
+      "options": ["Can", "Should", "Must", "Do"],
+      "answer": "Can",
+      "explanation": "Dùng 'Can' để đưa ra lời yêu cầu/xin phép."
+    },
+    {
+      "id": "g254",
+      "category": "sentence_structure",
+      "question": "You ___ speak loudly in the library.",
+      "options": ["must", "mustn't", "can", "should"],
+      "answer": "mustn't",
+      "explanation": "Dùng 'mustn't' để chỉ sự cấm đoán."
+    },
+    {
+      "id": "g255",
+      "category": "sentence_structure",
+      "question": "___ your window, please.",
+      "options": ["Open", "Opens", "Opening", "Opened"],
+      "answer": "Open",
+      "explanation": "Câu mệnh lệnh dùng động từ nguyên mẫu đứng đầu câu."
+    },
+    {
+      "id": "g256",
+      "category": "sentence_structure",
+      "question": "Don't ___ on the grass.",
+      "options": ["walk", "walks", "walking", "walked"],
+      "answer": "walk",
+      "explanation": "Câu mệnh lệnh phủ định: 'Don't + V nguyên mẫu'."
+    },
+    {
+      "id": "g257",
+      "category": "sentence_structure",
+      "question": "An elephant is ___ than a mouse.",
+      "options": ["big", "bigger", "biggest", "more big"],
+      "answer": "bigger",
+      "explanation": "So sánh hơn với tính từ ngắn: 'adj-er + than'."
+    },
+    {
+      "id": "g258",
+      "category": "sentence_structure",
+      "question": "This book is ___ than that one.",
+      "options": ["interesting", "more interesting", "most interesting", "interestinger"],
+      "answer": "more interesting",
+      "explanation": "So sánh hơn với tính từ dài: 'more + adj + than'."
+    },
+    {
+      "id": "g259",
+      "category": "sentence_structure",
+      "question": "Summer is the ___ season of the year.",
+      "options": ["hot", "hotter", "hottest", "more hot"],
+      "answer": "hottest",
+      "explanation": "So sánh nhất với tính từ ngắn: 'the + adj-est'."
+    },
+    {
+      "id": "g260",
+      "category": "sentence_structure",
+      "question": "This is the ___ movie I've ever seen.",
+      "options": ["good", "better", "best", "goodest"],
+      "answer": "best",
+      "explanation": "So sánh nhất của 'good' là 'best'."
+    },
+    {
+      "id": "g261",
+      "category": "sentence_structure",
+      "question": "I have ___ water in the bottle.",
+      "options": ["some", "any", "many", "a"],
+      "answer": "some",
+      "explanation": "Dùng 'some' trong câu khẳng định với danh từ không đếm được."
+    },
+    {
+      "id": "g262",
+      "category": "sentence_structure",
+      "question": "Do you have ___ milk?",
+      "options": ["some", "any", "many", "a"],
+      "answer": "any",
+      "explanation": "Dùng 'any' trong câu nghi vấn."
+    },
+    {
+      "id": "g263",
+      "category": "sentence_structure",
+      "question": "There aren't ___ students in the classroom.",
+      "options": ["some", "any", "much", "a"],
+      "answer": "any",
+      "explanation": "Dùng 'any' trong câu phủ định."
+    },
+    {
+      "id": "g264",
+      "category": "sentence_structure",
+      "question": "How ___ sugar do you want?",
+      "options": ["many", "much", "some", "any"],
+      "answer": "much",
+      "explanation": "Dùng 'How much' với danh từ không đếm được."
+    },
+    {
+      "id": "g265",
+      "category": "sentence_structure",
+      "question": "I have ___ of friends.",
+      "options": ["many", "much", "a lot", "any"],
+      "answer": "a lot",
+      "explanation": "Cấu trúc 'a lot of' dùng được cho cả danh từ đếm được và không đếm được."
+    },
+    {
+      "id": "g266",
+      "category": "sentence_structure",
+      "question": "___ is a pen on the table.",
+      "options": ["There", "They", "These", "Those"],
+      "answer": "There",
+      "explanation": "Cấu trúc 'There is' chỉ sự tồn tại của một vật."
+    },
+    {
+      "id": "g267",
+      "category": "sentence_structure",
+      "question": "___ are some apples in the basket.",
+      "options": ["There", "They", "These", "Those"],
+      "answer": "There",
+      "explanation": "Cấu trúc 'There are' chỉ sự tồn tại của nhiều vật."
+    },
+    {
+      "id": "g268",
+      "category": "sentence_structure",
+      "question": "___ is my teacher over there.",
+      "options": ["This", "That", "These", "Those"],
+      "answer": "That",
+      "explanation": "Dùng 'That' cho một người/vật ở xa."
+    },
+    {
+      "id": "g269",
+      "category": "sentence_structure",
+      "question": "___ are my shoes here.",
+      "options": ["This", "That", "These", "Those"],
+      "answer": "These",
+      "explanation": "Dùng 'These' cho nhiều vật ở gần."
+    },
+    {
+      "id": "g270",
+      "category": "sentence_structure",
+      "question": "___ are birds in the sky.",
+      "options": ["This", "That", "These", "Those"],
+      "answer": "Those",
+      "explanation": "Dùng 'Those' cho nhiều vật ở xa."
+    },
+    {
+      "id": "g271",
+      "category": "sentence_structure",
+      "question": "I go to school ___ foot.",
+      "options": ["by", "on", "in", "at"],
+      "answer": "on",
+      "explanation": "Cụm từ 'on foot' nghĩa là đi bộ."
+    },
+    {
+      "id": "g272",
+      "category": "sentence_structure",
+      "question": "He travels to work ___ bus.",
+      "options": ["by", "on", "in", "at"],
+      "answer": "by",
+      "explanation": "Dùng 'by + phương tiện giao thông'."
+    },
+    {
+      "id": "g273",
+      "category": "sentence_structure",
+      "question": "The cat is sitting ___ the two chairs.",
+      "options": ["in", "on", "between", "under"],
+      "answer": "between",
+      "explanation": "Dùng 'between' khi ở giữa hai vật."
+    },
+    {
+      "id": "g274",
+      "category": "sentence_structure",
+      "question": "The dog is sleeping ___ the table.",
+      "options": ["in", "on", "under", "at"],
+      "answer": "under",
+      "explanation": "Dùng 'under' cho vị trí bên dưới."
+    },
+    {
+      "id": "g275",
+      "category": "sentence_structure",
+      "question": "There is a lamp ___ the bed.",
+      "options": ["next to", "between", "under", "in"],
+      "answer": "next to",
+      "explanation": "Dùng 'next to' cho vị trí bên cạnh."
+    },
+    {
+      "id": "g276",
+      "category": "sentence_structure",
+      "question": "The school is ___ the post office.",
+      "options": ["opposite", "between", "in", "on"],
+      "answer": "opposite",
+      "explanation": "Dùng 'opposite' cho vị trí đối diện."
+    },
+    {
+      "id": "g277",
+      "category": "sentence_structure",
+      "question": "I am interested ___ learning English.",
+      "options": ["in", "on", "at", "for"],
+      "answer": "in",
+      "explanation": "Cấu trúc 'be interested in' (quan tâm/thích thú cái gì)."
+    },
+    {
+      "id": "g278",
+      "category": "sentence_structure",
+      "question": "She is good ___ math.",
+      "options": ["in", "on", "at", "for"],
+      "answer": "at",
+      "explanation": "Cấu trúc 'be good at' (giỏi môn gì/việc gì)."
+    },
+    {
+      "id": "g279",
+      "category": "sentence_structure",
+      "question": "He is afraid ___ spiders.",
+      "options": ["in", "of", "at", "with"],
+      "answer": "of",
+      "explanation": "Cấu trúc 'be afraid of' (sợ cái gì)."
+    },
+    {
+      "id": "g280",
+      "category": "sentence_structure",
+      "question": "I am proud ___ you.",
+      "options": ["in", "of", "at", "with"],
+      "answer": "of",
+      "explanation": "Cấu trúc 'be proud of' (tự hào về ai/cái gì)."
+    },
+    {
+      "id": "g281",
+      "category": "sentence_structure",
+      "question": "___ you like some tea?",
+      "options": ["Do", "Does", "Would", "Are"],
+      "answer": "Would",
+      "explanation": "Cấu trúc mời lịch sự: 'Would you like...?'"
+    },
+    {
+      "id": "g282",
+      "category": "sentence_structure",
+      "question": "What ___ you like for dinner?",
+      "options": ["do", "does", "would", "are"],
+      "answer": "would",
+      "explanation": "Cấu trúc hỏi mong muốn: 'What would you like...?'"
+    },
+    {
+      "id": "g283",
+      "category": "sentence_structure",
+      "question": "I'd like ___ orange juice, please.",
+      "options": ["a", "an", "some", "any"],
+      "answer": "some",
+      "explanation": "Dùng 'some' trong câu yêu cầu/mời lịch sự."
+    },
+    {
+      "id": "g284",
+      "category": "sentence_structure",
+      "question": "How ___ is it from here to the school?",
+      "options": ["long", "far", "much", "many"],
+      "answer": "far",
+      "explanation": "Cấu trúc hỏi khoảng cách: 'How far is it...?'"
+    },
+    {
+      "id": "g285",
+      "category": "sentence_structure",
+      "question": "How ___ does it take to get there?",
+      "options": ["long", "far", "much", "many"],
+      "answer": "long",
+      "explanation": "Cấu trúc hỏi thời gian: 'How long does it take...?'"
+    },
+    {
+      "id": "g286",
+      "category": "sentence_structure",
+      "question": "___ is your name?",
+      "options": ["Who", "What", "Where", "How"],
+      "answer": "What",
+      "explanation": "Câu hỏi tên cơ bản."
+    },
+    {
+      "id": "g287",
+      "category": "sentence_structure",
+      "question": "___ do you spell your name?",
+      "options": ["Who", "What", "Where", "How"],
+      "answer": "How",
+      "explanation": "Câu hỏi cách thức: 'How do you spell...?'"
+    },
+    {
+      "id": "g288",
+      "category": "sentence_structure",
+      "question": "___ is your birthday?",
+      "options": ["Who", "What", "Where", "When"],
+      "answer": "When",
+      "explanation": "Câu hỏi thời gian sinh nhật."
+    },
+    {
+      "id": "g289",
+      "category": "sentence_structure",
+      "question": "___ is the weather like today?",
+      "options": ["Who", "What", "Where", "How"],
+      "answer": "What",
+      "explanation": "Cấu trúc hỏi thời tiết: 'What is the weather like?'"
+    },
+    {
+      "id": "g290",
+      "category": "sentence_structure",
+      "question": "___ is the weather today?",
+      "options": ["Who", "What", "Where", "How"],
+      "answer": "How",
+      "explanation": "Cấu trúc hỏi thời tiết: 'How is the weather?'"
+    },
+    {
+      "id": "g291",
+      "category": "sentence_structure",
+      "question": "I have a headache. I ___ see a doctor.",
+      "options": ["can", "should", "mustn't", "may"],
+      "answer": "should",
+      "explanation": "Đưa ra lời khuyên cho sức khỏe."
+    },
+    {
+      "id": "g292",
+      "category": "sentence_structure",
+      "question": "It's raining. You ___ take an umbrella.",
+      "options": ["can", "should", "mustn't", "may"],
+      "answer": "should",
+      "explanation": "Đưa ra lời khuyên dựa trên tình huống."
+    },
+    {
+      "id": "g293",
+      "category": "sentence_structure",
+      "question": "You ___ touch that hot stove. It's dangerous.",
+      "options": ["must", "mustn't", "can", "should"],
+      "answer": "mustn't",
+      "explanation": "Lời cấm đoán vì nguy hiểm."
+    },
+    {
+      "id": "g294",
+      "category": "sentence_structure",
+      "question": "___ I help you?",
+      "options": ["Can", "Should", "Must", "Do"],
+      "answer": "Can",
+      "explanation": "Lời đề nghị giúp đỡ."
+    },
+    {
+      "id": "g295",
+      "category": "sentence_structure",
+      "question": "I ___ swim when I was five.",
+      "options": ["can", "could", "should", "must"],
+      "answer": "could",
+      "explanation": "Khả năng trong quá khứ dùng 'could'."
+    },
+    {
+      "id": "g296",
+      "category": "sentence_structure",
+      "question": "This is ___ interesting book.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "an",
+      "explanation": "Dùng 'an' trước tính từ bắt đầu bằng nguyên âm."
+    },
+    {
+      "id": "g297",
+      "category": "sentence_structure",
+      "question": "He is ___ tall man.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "a",
+      "explanation": "Dùng 'a' trước phụ âm."
+    },
+    {
+      "id": "g298",
+      "category": "sentence_structure",
+      "question": "The sun rises in ___ East.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "the",
+      "explanation": "Dùng 'the' trước các danh từ duy nhất (phương hướng)."
+    },
+    {
+      "id": "g299",
+      "category": "sentence_structure",
+      "question": "I like playing ___ piano.",
+      "options": ["a", "an", "the", "some"],
+      "answer": "the",
+      "explanation": "Dùng 'the' trước tên các nhạc cụ."
+    },
+    {
+      "id": "g300",
+      "category": "sentence_structure",
+      "question": "He likes playing ___ football.",
+      "options": ["a", "an", "the", ""],
+      "answer": "",
+      "explanation": "Không dùng mạo từ trước tên các môn thể thao."
+    },
+    {
+      "id": "g301",
+      "category": "sentence_structure",
+      "question": "___ you like to go to the park?",
+      "options": ["Do", "Does", "Would", "Are"],
+      "answer": "Would",
+      "explanation": "Lời mời lịch sự."
+    },
+    {
+      "id": "g302",
+      "category": "sentence_structure",
+      "question": "Let's ___ a song.",
+      "options": ["sing", "sings", "singing", "sang"],
+      "answer": "sing",
+      "explanation": "Sau 'Let's' dùng động từ nguyên mẫu."
+    },
+    {
+      "id": "g303",
+      "category": "sentence_structure",
+      "question": "How about ___ to the beach?",
+      "options": ["go", "goes", "going", "went"],
+      "answer": "going",
+      "explanation": "Cấu trúc gợi ý: 'How about + V-ing?'"
+    },
+    {
+      "id": "g304",
+      "category": "sentence_structure",
+      "question": "Why don't we ___ a game?",
+      "options": ["play", "plays", "playing", "played"],
+      "answer": "play",
+      "explanation": "Cấu trúc gợi ý: 'Why don't we + V nguyên mẫu?'"
+    },
+    {
+      "id": "g305",
+      "category": "sentence_structure",
+      "question": "I'm good ___ drawing.",
+      "options": ["in", "on", "at", "for"],
+      "answer": "at",
+      "explanation": "Cấu trúc 'be good at + V-ing'."
+    },
+    {
+      "id": "g306",
+      "category": "sentence_structure",
+      "question": "She is afraid ___ dogs.",
+      "options": ["in", "of", "at", "with"],
+      "answer": "of",
+      "explanation": "Cấu trúc 'be afraid of'."
+    },
+    {
+      "id": "g307",
+      "category": "sentence_structure",
+      "question": "We are excited ___ the trip.",
+      "options": ["about", "of", "at", "with"],
+      "answer": "about",
+      "explanation": "Cấu trúc 'be excited about' (hào hứng về cái gì)."
+    },
+    {
+      "id": "g308",
+      "category": "sentence_structure",
+      "question": "He is famous ___ his songs.",
+      "options": ["for", "of", "at", "with"],
+      "answer": "for",
+      "explanation": "Cấu trúc 'be famous for' (nổi tiếng vì cái gì)."
+    },
+    {
+      "id": "g309",
+      "category": "sentence_structure",
+      "question": "I'm bored ___ this book.",
+      "options": ["with", "of", "at", "in"],
+      "answer": "with",
+      "explanation": "Cấu trúc 'be bored with' (chán cái gì)."
+    },
+    {
+      "id": "g310",
+      "category": "sentence_structure",
+      "question": "She is different ___ her sister.",
+      "options": ["from", "of", "at", "with"],
+      "answer": "from",
+      "explanation": "Cấu trúc 'be different from' (khác với ai/cái gì)."
+    },
+    {
+      "id": "g311",
+      "category": "sentence_structure",
+      "question": "There is ___ milk in the fridge.",
+      "options": ["a", "an", "some", "many"],
+      "answer": "some",
+      "explanation": "Dùng 'some' với danh từ không đếm được."
+    },
+    {
+      "id": "g312",
+      "category": "sentence_structure",
+      "question": "There are ___ oranges on the table.",
+      "options": ["a", "an", "some", "much"],
+      "answer": "some",
+      "explanation": "Dùng 'some' với danh từ đếm được số nhiều."
+    },
+    {
+      "id": "g313",
+      "category": "sentence_structure",
+      "question": "Is there ___ water?",
+      "options": ["a", "an", "any", "many"],
+      "answer": "any",
+      "explanation": "Dùng 'any' trong câu hỏi."
+    },
+    {
+      "id": "g314",
+      "category": "sentence_structure",
+      "question": "Are there ___ books?",
+      "options": ["a", "an", "any", "much"],
+      "answer": "any",
+      "explanation": "Dùng 'any' trong câu hỏi số nhiều."
+    },
+    {
+      "id": "g315",
+      "category": "sentence_structure",
+      "question": "There isn't ___ bread.",
+      "options": ["a", "an", "any", "many"],
+      "answer": "any",
+      "explanation": "Dùng 'any' trong câu phủ định."
+    },
+    {
+      "id": "g316",
+      "category": "sentence_structure",
+      "question": "How ___ brothers do you have?",
+      "options": ["many", "much", "some", "any"],
+      "answer": "many",
+      "explanation": "Dùng 'How many' cho danh từ đếm được."
+    },
+    {
+      "id": "g317",
+      "category": "sentence_structure",
+      "question": "How ___ money do you have?",
+      "options": ["many", "much", "some", "any"],
+      "answer": "much",
+      "explanation": "Dùng 'How much' cho danh từ không đếm được (money)."
+    },
+    {
+      "id": "g318",
+      "category": "sentence_structure",
+      "question": "I have ___ of homework today.",
+      "options": ["many", "much", "a lot", "any"],
+      "answer": "a lot",
+      "explanation": "Cấu trúc 'a lot of'."
+    },
+    {
+      "id": "g319",
+      "category": "sentence_structure",
+      "question": "There are ___ people in the park.",
+      "options": ["a lot", "much", "any", "a"],
+      "answer": "a lot",
+      "explanation": "Dùng 'a lot of' (ở đây là 'a lot' vì thiếu 'of' trong options nhưng là lựa chọn đúng nhất)."
+    },
+    {
+      "id": "g320",
+      "category": "sentence_structure",
+      "question": "We don't have ___ time.",
+      "options": ["many", "much", "some", "a"],
+      "answer": "much",
+      "explanation": "Dùng 'much' trong câu phủ định với danh từ không đếm được."
+    },
+    {
+      "id": "g321",
+      "category": "sentence_structure",
+      "question": "This is ___ car.",
+      "options": ["John", "John's", "Johns", "Johns'"],
+      "answer": "John's",
+      "explanation": "Dùng sở hữu cách ('s) cho danh từ số ít."
+    },
+    {
+      "id": "g322",
+      "category": "sentence_structure",
+      "question": "The ___ toys are on the floor.",
+      "options": ["children", "children's", "childrens", "childs"],
+      "answer": "children's",
+      "explanation": "Sở hữu cách của danh từ số nhiều bất quy tắc (children) vẫn thêm 's."
+    },
+    {
+      "id": "g323",
+      "category": "sentence_structure",
+      "question": "My ___ house is very big.",
+      "options": ["parent", "parents", "parents'", "parent's"],
+      "answer": "parents'",
+      "explanation": "Danh từ số nhiều kết thúc bằng 's' thì chỉ thêm dấu nháy đơn (')."
+    },
+    {
+      "id": "g324",
+      "category": "sentence_structure",
+      "question": "Whose book is this? – It's ___.",
+      "options": ["mine", "my", "me", "I"],
+      "answer": "mine",
+      "explanation": "Dùng đại từ sở hữu 'mine' để thay thế cho 'my book'."
+    },
+    {
+      "id": "g325",
+      "category": "sentence_structure",
+      "question": "Is this your pen? – No, it's ___.",
+      "options": ["his", "him", "he", "he's"],
+      "answer": "his",
+      "explanation": "Đại từ sở hữu 'his' (của anh ấy)."
+    },
+    {
+      "id": "g326",
+      "category": "sentence_structure",
+      "question": "That house is ___.",
+      "options": ["ours", "our", "us", "we"],
+      "answer": "ours",
+      "explanation": "Đại từ sở hữu 'ours' (của chúng tôi)."
+    },
+    {
+      "id": "g327",
+      "category": "sentence_structure",
+      "question": "These bags are ___.",
+      "options": ["theirs", "their", "them", "they"],
+      "answer": "theirs",
+      "explanation": "Đại từ sở hữu 'theirs' (của họ)."
+    },
+    {
+      "id": "g328",
+      "category": "sentence_structure",
+      "question": "I can see ___ in the mirror.",
+      "options": ["myself", "me", "mine", "my"],
+      "answer": "myself",
+      "explanation": "Đại từ phản thân 'myself' (chính tôi)."
+    },
+    {
+      "id": "g329",
+      "category": "sentence_structure",
+      "question": "She made this cake ___.",
+      "options": ["herself", "her", "hers", "she"],
+      "answer": "herself",
+      "explanation": "Đại từ phản thân 'herself' (chính cô ấy)."
+    },
+    {
+      "id": "g330",
+      "category": "sentence_structure",
+      "question": "They cleaned the room ___.",
+      "options": ["themselves", "their", "theirs", "them"],
+      "answer": "themselves",
+      "explanation": "Đại từ phản thân 'themselves' (chính họ)."
+    },
+    {
+      "id": "g331",
+      "category": "sentence_structure",
+      "question": "He runs very ___.",
+      "options": ["fast", "fastly", "faster", "fastest"],
+      "answer": "fast",
+      "explanation": "'Fast' vừa là tính từ vừa là trạng từ, không có 'fastly'."
+    },
+    {
+      "id": "g332",
+      "category": "sentence_structure",
+      "question": "She sings ___.",
+      "options": ["beautiful", "beautifully", "beauty", "beauties"],
+      "answer": "beautifully",
+      "explanation": "Dùng trạng từ (adj + ly) để bổ nghĩa cho động từ 'sing'."
+    },
+    {
+      "id": "g333",
+      "category": "sentence_structure",
+      "question": "You must drive ___.",
+      "options": ["careful", "carefully", "care", "caring"],
+      "answer": "carefully",
+      "explanation": "Dùng trạng từ bổ nghĩa cho động từ 'drive'."
+    },
+    {
+      "id": "g334",
+      "category": "sentence_structure",
+      "question": "He speaks English ___.",
+      "options": ["good", "well", "goodly", "better"],
+      "answer": "well",
+      "explanation": "Trạng từ của 'good' là 'well'."
+    },
+    {
+      "id": "g335",
+      "category": "sentence_structure",
+      "question": "They are playing ___.",
+      "options": ["happy", "happily", "happiness", "happier"],
+      "answer": "happily",
+      "explanation": "Trạng từ của 'happy' là 'happily' (y đổi thành i rồi thêm ly)."
+    },
+    {
+      "id": "g336",
+      "category": "sentence_structure",
+      "question": "The test was ___ easy.",
+      "options": ["real", "really", "reality", "realize"],
+      "answer": "really",
+      "explanation": "Dùng trạng từ 'really' để nhấn mạnh tính từ 'easy'."
+    },
+    {
+      "id": "g337",
+      "category": "sentence_structure",
+      "question": "Please speak ___.",
+      "options": ["quiet", "quietly", "quietness", "quieter"],
+      "answer": "quietly",
+      "explanation": "Dùng trạng từ bổ nghĩa cho động từ 'speak'."
+    },
+    {
+      "id": "g338",
+      "category": "sentence_structure",
+      "question": "He works ___.",
+      "options": ["hard", "hardly", "harder", "hardest"],
+      "answer": "hard",
+      "explanation": "'Hard' là trạng từ (chăm chỉ), 'hardly' nghĩa là hầu như không."
+    },
+    {
+      "id": "g339",
+      "category": "sentence_structure",
+      "question": "She finished her homework ___.",
+      "options": ["quick", "quickly", "quickness", "quicker"],
+      "answer": "quickly",
+      "explanation": "Dùng trạng từ bổ nghĩa cho động từ 'finish'."
+    },
+    {
+      "id": "g340",
+      "category": "sentence_structure",
+      "question": "The sun is shining ___.",
+      "options": ["bright", "brightly", "brightness", "brighter"],
+      "answer": "brightly",
+      "explanation": "Dùng trạng từ bổ nghĩa cho động từ 'shine'."
+    },
+    {
+      "id": "g341",
+      "category": "sentence_structure",
+      "question": "I enjoy ___ football.",
+      "options": ["play", "to play", "playing", "played"],
+      "answer": "playing",
+      "explanation": "Sau 'enjoy' dùng động từ thêm -ing."
+    },
+    {
+      "id": "g342",
+      "category": "sentence_structure",
+      "question": "She wants ___ a doctor.",
+      "options": ["be", "to be", "being", "been"],
+      "answer": "to be",
+      "explanation": "Sau 'want' dùng 'to + V nguyên mẫu'."
+    },
+    {
+      "id": "g343",
+      "category": "sentence_structure",
+      "question": "They like ___ to music.",
+      "options": ["listen", "to listen", "listening", "listened"],
+      "answer": "listening",
+      "explanation": "Sau 'like' thường dùng V-ing để chỉ sở thích."
+    },
+    {
+      "id": "g344",
+      "category": "sentence_structure",
+      "question": "I need ___ some water.",
+      "options": ["drink", "to drink", "drinking", "drank"],
+      "answer": "to drink",
+      "explanation": "Sau 'need' dùng 'to + V nguyên mẫu'."
+    },
+    {
+      "id": "g345",
+      "category": "sentence_structure",
+      "question": "He hates ___ the dishes.",
+      "options": ["wash", "to wash", "washing", "washed"],
+      "answer": "washing",
+      "explanation": "Sau 'hate' dùng V-ing."
+    },
+    {
+      "id": "g346",
+      "category": "sentence_structure",
+      "question": "Would you like ___ to the park?",
+      "options": ["go", "to go", "going", "went"],
+      "answer": "to go",
+      "explanation": "Cấu trúc 'Would you like + to V'."
+    },
+    {
+      "id": "g347",
+      "category": "sentence_structure",
+      "question": "I'm good at ___.",
+      "options": ["swim", "to swim", "swimming", "swam"],
+      "answer": "swimming",
+      "explanation": "Sau giới từ (at) dùng V-ing."
+    },
+    {
+      "id": "g348",
+      "category": "sentence_structure",
+      "question": "Thank you for ___ me.",
+      "options": ["help", "to help", "helping", "helped"],
+      "answer": "helping",
+      "explanation": "Sau giới từ (for) dùng V-ing."
+    },
+    {
+      "id": "g349",
+      "category": "sentence_structure",
+      "question": "Don't forget ___ the door.",
+      "options": ["lock", "to lock", "locking", "locked"],
+      "answer": "to lock",
+      "explanation": "Cấu trúc 'forget to do something' (quên phải làm gì)."
+    },
+    {
+      "id": "g350",
+      "category": "sentence_structure",
+      "question": "I love ___ books.",
+      "options": ["read", "to read", "reading", "reads"],
+      "answer": "reading",
+      "explanation": "Sau 'love' dùng V-ing."
+    },
+    {
+      "id": "g351",
+      "category": "sentence_structure",
+      "question": "This is the boy ___ lives next door.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "who",
+      "explanation": "Dùng 'who' làm đại từ quan hệ thay thế cho người."
+    },
+    {
+      "id": "g352",
+      "category": "sentence_structure",
+      "question": "I have a dog ___ can jump very high.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "which",
+      "explanation": "Dùng 'which' làm đại từ quan hệ thay thế cho vật/động vật."
+    },
+    {
+      "id": "g353",
+      "category": "sentence_structure",
+      "question": "The school ___ I study is very big.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "where",
+      "explanation": "Dùng 'where' làm trạng từ quan hệ chỉ nơi chốn."
+    },
+    {
+      "id": "g354",
+      "category": "sentence_structure",
+      "question": "Summer is the time ___ we go on holiday.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "when",
+      "explanation": "Dùng 'when' làm trạng từ quan hệ chỉ thời gian."
+    },
+    {
+      "id": "g355",
+      "category": "sentence_structure",
+      "question": "The man ___ you met yesterday is my uncle.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "who",
+      "explanation": "Dùng 'who' (hoặc whom) thay thế cho người làm tân ngữ."
+    },
+    {
+      "id": "g356",
+      "category": "sentence_structure",
+      "question": "I like the book ___ you gave me.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "which",
+      "explanation": "Dùng 'which' thay thế cho vật."
+    },
+    {
+      "id": "g357",
+      "category": "sentence_structure",
+      "question": "The house ___ has a red door is mine.",
+      "options": ["who", "that", "where", "when"],
+      "answer": "that",
+      "explanation": "Dùng 'that' có thể thay thế cho cả 'who' và 'which'."
+    },
+    {
+      "id": "g358",
+      "category": "sentence_structure",
+      "question": "The girl ___ is wearing a blue dress is my sister.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "who",
+      "explanation": "Dùng 'who' thay thế cho người."
+    },
+    {
+      "id": "g359",
+      "category": "sentence_structure",
+      "question": "This is the park ___ we play football.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "where",
+      "explanation": "Chỉ nơi chốn dùng 'where'."
+    },
+    {
+      "id": "g360",
+      "category": "sentence_structure",
+      "question": "The movie ___ we watched was very funny.",
+      "options": ["who", "which", "where", "when"],
+      "answer": "which",
+      "explanation": "Chỉ vật dùng 'which'."
+    },
+    {
+      "id": "g361",
+      "category": "sentence_structure",
+      "question": "A plane is ___ than a car.",
+      "options": ["fast", "faster", "fastest", "more fast"],
+      "answer": "faster",
+      "explanation": "So sánh hơn với tính từ ngắn: adj + er."
+    },
+    {
+      "id": "g362",
+      "category": "sentence_structure",
+      "question": "This exercise is ___ than that one.",
+      "options": ["difficult", "more difficult", "most difficult", "difficulter"],
+      "answer": "more difficult",
+      "explanation": "So sánh hơn với tính từ dài: more + adj."
+    },
+    {
+      "id": "g363",
+      "category": "sentence_structure",
+      "question": "Mount Everest is the ___ mountain in the world.",
+      "options": ["high", "higher", "highest", "more high"],
+      "answer": "highest",
+      "explanation": "So sánh nhất với tính từ ngắn: the + adj + est."
+    },
+    {
+      "id": "g364",
+      "category": "sentence_structure",
+      "question": "She is the ___ girl in my class.",
+      "options": ["pretty", "prettier", "prettiest", "more pretty"],
+      "answer": "prettiest",
+      "explanation": "So sánh nhất của 'pretty' (y đổi thành i rồi thêm est)."
+    },
+    {
+      "id": "g365",
+      "category": "sentence_structure",
+      "question": "My English is ___ than my Math.",
+      "options": ["good", "better", "best", "gooder"],
+      "answer": "better",
+      "explanation": "So sánh hơn của 'good' là 'better'."
+    },
+    {
+      "id": "g366",
+      "category": "sentence_structure",
+      "question": "This is the ___ day of my life.",
+      "options": ["bad", "worse", "worst", "baddest"],
+      "answer": "worst",
+      "explanation": "So sánh nhất của 'bad' là 'worst'."
+    },
+    {
+      "id": "g367",
+      "category": "sentence_structure",
+      "question": "A lion is ___ than a cat.",
+      "options": ["dangerous", "more dangerous", "most dangerous", "dangerouser"],
+      "answer": "more dangerous",
+      "explanation": "So sánh hơn với tính từ dài."
+    },
+    {
+      "id": "g368",
+      "category": "sentence_structure",
+      "question": "He is the ___ player in the team.",
+      "options": ["tall", "taller", "tallest", "more tall"],
+      "answer": "tallest",
+      "explanation": "So sánh nhất với tính từ ngắn."
+    },
+    {
+      "id": "g369",
+      "category": "sentence_structure",
+      "question": "Your house is ___ than mine.",
+      "options": ["large", "larger", "largest", "more large"],
+      "answer": "larger",
+      "explanation": "So sánh hơn với tính từ ngắn kết thúc bằng 'e'."
+    },
+    {
+      "id": "g370",
+      "category": "sentence_structure",
+      "question": "This is the ___ book I have.",
+      "options": ["expensive", "more expensive", "most expensive", "expensivest"],
+      "answer": "most expensive",
+      "explanation": "So sánh nhất với tính từ dài."
+    },
+    {
+      "id": "g371",
+      "category": "sentence_structure",
+      "question": "He is as ___ as his father.",
+      "options": ["tall", "taller", "tallest", "more tall"],
+      "answer": "tall",
+      "explanation": "So sánh bằng: as + adj + as."
+    },
+    {
+      "id": "g372",
+      "category": "sentence_structure",
+      "question": "This car is not as ___ as that one.",
+      "options": ["fast", "faster", "fastest", "more fast"],
+      "answer": "fast",
+      "explanation": "So sánh không bằng: not as + adj + as."
+    },
+    {
+      "id": "g373",
+      "category": "sentence_structure",
+      "question": "The weather today is ___ than yesterday.",
+      "options": ["hot", "hotter", "hottest", "more hot"],
+      "answer": "hotter",
+      "explanation": "So sánh hơn (gấp đôi phụ âm cuối 't')."
+    },
+    {
+      "id": "g374",
+      "category": "sentence_structure",
+      "question": "She is the ___ person I know.",
+      "options": ["kind", "kinder", "kindest", "more kind"],
+      "answer": "kindest",
+      "explanation": "So sánh nhất với tính từ ngắn."
+    },
+    {
+      "id": "g375",
+      "category": "sentence_structure",
+      "question": "My room is ___ than yours.",
+      "options": ["clean", "cleaner", "cleanest", "more clean"],
+      "answer": "cleaner",
+      "explanation": "So sánh hơn với tính từ ngắn."
+    },
+    {
+      "id": "g376",
+      "category": "sentence_structure",
+      "question": "I like apples ___ I don't like oranges.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "but",
+      "explanation": "Dùng 'but' để chỉ sự đối lập."
+    },
+    {
+      "id": "g377",
+      "category": "sentence_structure",
+      "question": "He was tired, ___ he went to bed.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "so",
+      "explanation": "Dùng 'so' để chỉ kết quả."
+    },
+    {
+      "id": "g378",
+      "category": "sentence_structure",
+      "question": "I stayed at home ___ it was raining.",
+      "options": ["because", "so", "but", "and"],
+      "answer": "because",
+      "explanation": "Dùng 'because' để chỉ nguyên nhân."
+    },
+    {
+      "id": "g379",
+      "category": "sentence_structure",
+      "question": "___ it was cold, he didn't wear a coat.",
+      "options": ["Although", "Because", "So", "But"],
+      "answer": "Although",
+      "explanation": "Dùng 'Although' (Mặc dù) để chỉ sự nhượng bộ."
+    },
+    {
+      "id": "g380",
+      "category": "sentence_structure",
+      "question": "You can have tea ___ coffee.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "or",
+      "explanation": "Dùng 'or' để chỉ sự lựa chọn."
+    },
+    {
+      "id": "g381",
+      "category": "sentence_structure",
+      "question": "I'll call you ___ I arrive.",
+      "options": ["when", "while", "before", "after"],
+      "answer": "when",
+      "explanation": "Dùng 'when' để chỉ thời điểm."
+    },
+    {
+      "id": "g382",
+      "category": "sentence_structure",
+      "question": "Please wash your hands ___ you eat.",
+      "options": ["when", "while", "before", "after"],
+      "answer": "before",
+      "explanation": "Dùng 'before' (trước khi)."
+    },
+    {
+      "id": "g383",
+      "category": "sentence_structure",
+      "question": "I'll do my homework ___ I watch TV.",
+      "options": ["when", "while", "before", "after"],
+      "answer": "after",
+      "explanation": "Dùng 'after' (sau khi)."
+    },
+    {
+      "id": "g384",
+      "category": "sentence_structure",
+      "question": "He was reading ___ I was cooking.",
+      "options": ["when", "while", "before", "after"],
+      "answer": "while",
+      "explanation": "Dùng 'while' để chỉ hai hành động xảy ra song song."
+    },
+    {
+      "id": "g385",
+      "category": "sentence_structure",
+      "question": "I'm study English ___ I want a good job.",
+      "options": ["because", "so", "but", "although"],
+      "answer": "because",
+      "explanation": "Chỉ nguyên nhân."
+    },
+    {
+      "id": "g386",
+      "category": "sentence_structure",
+      "question": "It was late, ___ we took a taxi.",
+      "options": ["because", "so", "but", "although"],
+      "answer": "so",
+      "explanation": "Chỉ kết quả."
+    },
+    {
+      "id": "g387",
+      "category": "sentence_structure",
+      "question": "___ he is rich, he is not happy.",
+      "options": ["Because", "So", "But", "Although"],
+      "answer": "Although",
+      "explanation": "Chỉ sự đối lập/nhượng bộ."
+    },
+    {
+      "id": "g388",
+      "category": "sentence_structure",
+      "question": "I'll wait here ___ you come back.",
+      "options": ["until", "while", "before", "after"],
+      "answer": "until",
+      "explanation": "Dùng 'until' (cho đến khi)."
+    },
+    {
+      "id": "g389",
+      "category": "sentence_structure",
+      "question": "You should study hard ___ you will fail the exam.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "or",
+      "explanation": "Dùng 'or' trong cấu trúc cảnh báo (nếu không thì)."
+    },
+    {
+      "id": "g390",
+      "category": "sentence_structure",
+      "question": "He is both intelligent ___ kind.",
+      "options": ["and", "but", "or", "so"],
+      "answer": "and",
+      "explanation": "Cấu trúc 'both... and...' (vừa... vừa...)."
+    },
+    {
+      "id": "g391",
+      "category": "sentence_structure",
+      "question": "I ___ swim when I was five.",
+      "options": ["can", "could", "must", "should"],
+      "answer": "could",
+      "explanation": "Khả năng trong quá khứ dùng 'could'."
+    },
+    {
+      "id": "g392",
+      "category": "sentence_structure",
+      "question": "You ___ wear a helmet when riding a bike.",
+      "options": ["can", "could", "must", "may"],
+      "answer": "must",
+      "explanation": "Sự bắt buộc dùng 'must'."
+    },
+    {
+      "id": "g393",
+      "category": "sentence_structure",
+      "question": "___ I come in?",
+      "options": ["May", "Must", "Should", "Will"],
+      "answer": "May",
+      "explanation": "Xin phép lịch sự dùng 'May'."
+    },
+    {
+      "id": "g394",
+      "category": "sentence_structure",
+      "question": "You ___ eat too much candy.",
+      "options": ["should", "shouldn't", "must", "can"],
+      "answer": "shouldn't",
+      "explanation": "Lời khuyên không nên làm gì dùng 'shouldn't'."
+    },
+    {
+      "id": "g395",
+      "category": "sentence_structure",
+      "question": "I ___ go to the party, but I'm not sure.",
+      "options": ["might", "must", "should", "can"],
+      "answer": "might",
+      "explanation": "Khả năng không chắc chắn dùng 'might'."
+    },
+    {
+      "id": "g396",
+      "category": "sentence_structure",
+      "question": "You ___ park here. It's forbidden.",
+      "options": ["mustn't", "shouldn't", "can't", "might not"],
+      "answer": "mustn't",
+      "explanation": "Sự cấm đoán dùng 'mustn't'."
+    },
+    {
+      "id": "g397",
+      "category": "sentence_structure",
+      "question": "___ you help me with this box?",
+      "options": ["Could", "Must", "Should", "May"],
+      "answer": "Could",
+      "explanation": "Yêu cầu giúp đỡ lịch sự dùng 'Could'."
+    },
+    {
+      "id": "g398",
+      "category": "sentence_structure",
+      "question": "We ___ hurry or we'll be late.",
+      "options": ["must", "can", "may", "could"],
+      "answer": "must",
+      "explanation": "Sự cần thiết/bắt buộc."
+    },
+    {
+      "id": "g399",
+      "category": "sentence_structure",
+      "question": "You ___ be quiet in the library.",
+      "options": ["should", "can", "may", "might"],
+      "answer": "should",
+      "explanation": "Lời khuyên/quy tắc ứng xử."
+    },
+    {
+      "id": "g400",
+      "category": "sentence_structure",
+      "question": "He ___ speak three languages.",
+      "options": ["can", "must", "should", "may"],
+      "answer": "can",
+      "explanation": "Khả năng ở hiện tại dùng 'can'."
+    },
+    {
+      "id": "g401",
+      "category": "sentence_structure",
+      "question": "If it rains, we ___ stay at home.",
+      "options": ["will", "would", "shall", "should"],
+      "answer": "will",
+      "explanation": "Câu điều kiện loại 1: If + S + V(s/es), S + will + V."
+    },
+    {
+      "id": "g402",
+      "category": "sentence_structure",
+      "question": "If you study hard, you ___ pass the exam.",
+      "options": ["will", "would", "shall", "should"],
+      "answer": "will",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g403",
+      "category": "sentence_structure",
+      "question": "If I ___ time, I will help you.",
+      "options": ["have", "has", "had", "having"],
+      "answer": "have",
+      "explanation": "Mệnh đề If ở hiện tại đơn."
+    },
+    {
+      "id": "g404",
+      "category": "sentence_structure",
+      "question": "If she ___ early, she will catch the bus.",
+      "options": ["leave", "leaves", "left", "leaving"],
+      "answer": "leaves",
+      "explanation": "Mệnh đề If ở hiện tại đơn (chủ ngữ số ít)."
+    },
+    {
+      "id": "g405",
+      "category": "sentence_structure",
+      "question": "What will you do if you ___ the lottery?",
+      "options": ["win", "wins", "won", "winning"],
+      "answer": "win",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g406",
+      "category": "sentence_structure",
+      "question": "If they ___ come, I will be sad.",
+      "options": ["don't", "doesn't", "didn't", "won't"],
+      "answer": "don't",
+      "explanation": "Phủ định ở mệnh đề If (hiện tại đơn)."
+    },
+    {
+      "id": "g407",
+      "category": "sentence_structure",
+      "question": "If you eat too much, you ___ get fat.",
+      "options": ["will", "would", "shall", "should"],
+      "answer": "will",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g408",
+      "category": "sentence_structure",
+      "question": "I will go to the park if the weather ___ good.",
+      "options": ["is", "are", "was", "be"],
+      "answer": "is",
+      "explanation": "Mệnh đề If với động từ to be ở hiện tại."
+    },
+    {
+      "id": "g409",
+      "category": "sentence_structure",
+      "question": "If you ___ me, I will tell you the truth.",
+      "options": ["ask", "asks", "asked", "asking"],
+      "answer": "ask",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g410",
+      "category": "sentence_structure",
+      "question": "She will be happy if she ___ the gift.",
+      "options": ["get", "gets", "got", "getting"],
+      "answer": "gets",
+      "explanation": "Mệnh đề If ở hiện tại đơn (chủ ngữ số ít)."
+    },
+    {
+      "id": "g411",
+      "category": "sentence_structure",
+      "question": "English ___ all over the world.",
+      "options": ["is spoken", "speaks", "is speaking", "spoken"],
+      "answer": "is spoken",
+      "explanation": "Câu bị động hiện tại đơn: am/is/are + V3/ed."
+    },
+    {
+      "id": "g412",
+      "category": "sentence_structure",
+      "question": "This house ___ in 1990.",
+      "options": ["is built", "was built", "built", "was building"],
+      "answer": "was built",
+      "explanation": "Câu bị động quá khứ đơn: was/were + V3/ed."
+    },
+    {
+      "id": "g413",
+      "category": "sentence_structure",
+      "question": "Rice ___ in Vietnam.",
+      "options": ["is grown", "grows", "is growing", "grown"],
+      "answer": "is grown",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g414",
+      "category": "sentence_structure",
+      "question": "The window ___ by the boy yesterday.",
+      "options": ["is broken", "was broken", "broke", "was breaking"],
+      "answer": "was broken",
+      "explanation": "Câu bị động quá khứ đơn."
+    },
+    {
+      "id": "g415",
+      "category": "sentence_structure",
+      "question": "These books ___ by my father.",
+      "options": ["are written", "is written", "wrote", "written"],
+      "answer": "are written",
+      "explanation": "Câu bị động hiện tại đơn (số nhiều)."
+    },
+    {
+      "id": "g416",
+      "category": "sentence_structure",
+      "question": "The car ___ every week.",
+      "options": ["is washed", "was washed", "washes", "washing"],
+      "answer": "is washed",
+      "explanation": "Câu bị động hiện tại đơn chỉ thói quen."
+    },
+    {
+      "id": "g417",
+      "category": "sentence_structure",
+      "question": "The letters ___ this morning.",
+      "options": ["are delivered", "were delivered", "delivered", "was delivered"],
+      "answer": "were delivered",
+      "explanation": "Câu bị động quá khứ đơn (số nhiều)."
+    },
+    {
+      "id": "g418",
+      "category": "sentence_structure",
+      "question": "This cake ___ by my mother.",
+      "options": ["is made", "was made", "made", "making"],
+      "answer": "is made",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g419",
+      "category": "sentence_structure",
+      "question": "The room ___ every day.",
+      "options": ["is cleaned", "was cleaned", "cleans", "cleaning"],
+      "answer": "is cleaned",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g420",
+      "category": "sentence_structure",
+      "question": "The movie ___ by many people.",
+      "options": ["is watched", "was watched", "watches", "watched"],
+      "answer": "is watched",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g421",
+      "category": "review",
+      "question": "Look! The children ___ in the garden.",
+      "options": ["play", "plays", "are playing", "is playing"],
+      "answer": "are playing",
+      "explanation": "'Look!' là dấu hiệu của thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g422",
+      "category": "review",
+      "question": "I ___ my homework at 8 PM yesterday.",
+      "options": ["do", "did", "was doing", "were doing"],
+      "answer": "was doing",
+      "explanation": "Hành động đang xảy ra tại một thời điểm xác định trong quá khứ (Quá khứ tiếp diễn)."
+    },
+    {
+      "id": "g423",
+      "category": "review",
+      "question": "She ___ to London three times.",
+      "options": ["is", "was", "has been", "have been"],
+      "answer": "has been",
+      "explanation": "Thì Hiện tại hoàn thành chỉ trải nghiệm (đã từng đến đâu)."
+    },
+    {
+      "id": "g424",
+      "category": "review",
+      "question": "If I ___ you, I would buy that car.",
+      "options": ["am", "is", "was", "were"],
+      "answer": "were",
+      "explanation": "Câu điều kiện loại 2 (giả định không có thật), dùng 'were' cho tất cả các ngôi."
+    },
+    {
+      "id": "g425",
+      "category": "review",
+      "question": "The man ___ is talking to my teacher is my father.",
+      "options": ["who", "which", "whom", "whose"],
+      "answer": "who",
+      "explanation": "Đại từ quan hệ thay thế cho người làm chủ ngữ."
+    },
+    {
+      "id": "g426",
+      "category": "review",
+      "question": "I haven't seen him ___ last month.",
+      "options": ["for", "since", "during", "in"],
+      "answer": "since",
+      "explanation": "'Since' đi với mốc thời gian trong thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g427",
+      "category": "review",
+      "question": "He is the ___ student in my class.",
+      "options": ["good", "better", "best", "well"],
+      "answer": "best",
+      "explanation": "So sánh nhất của 'good'."
+    },
+    {
+      "id": "g428",
+      "category": "review",
+      "question": "We ___ to the cinema last night.",
+      "options": ["go", "goes", "went", "gone"],
+      "answer": "went",
+      "explanation": "Thì Quá khứ đơn với dấu hiệu 'last night'."
+    },
+    {
+      "id": "g429",
+      "category": "review",
+      "question": "You ___ smoke here. It's not allowed.",
+      "options": ["must", "mustn't", "should", "can"],
+      "answer": "mustn't",
+      "explanation": "Sự cấm đoán dùng 'mustn't'."
+    },
+    {
+      "id": "g430",
+      "category": "review",
+      "question": "How ___ sugar do you need for the cake?",
+      "options": ["many", "much", "some", "any"],
+      "answer": "much",
+      "explanation": "'Sugar' là danh từ không đếm được dùng 'How much'."
+    },
+    {
+      "id": "g431",
+      "category": "review",
+      "question": "I ___ a new car next year.",
+      "options": ["buy", "bought", "will buy", "am buying"],
+      "answer": "will buy",
+      "explanation": "Thì Tương lai đơn với dấu hiệu 'next year'."
+    },
+    {
+      "id": "g432",
+      "category": "review",
+      "question": "She is ___ than her sister.",
+      "options": ["tall", "taller", "tallest", "more tall"],
+      "answer": "taller",
+      "explanation": "So sánh hơn với tính từ ngắn."
+    },
+    {
+      "id": "g433",
+      "category": "review",
+      "question": "The book ___ I bought yesterday is very interesting.",
+      "options": ["who", "which", "whom", "whose"],
+      "answer": "which",
+      "explanation": "Đại từ quan hệ thay thế cho vật."
+    },
+    {
+      "id": "g434",
+      "category": "review",
+      "question": "They ___ English for five years.",
+      "options": ["learn", "learned", "have learned", "are learning"],
+      "answer": "have learned",
+      "explanation": "Thì Hiện tại hoàn thành với 'for + khoảng thời gian'."
+    },
+    {
+      "id": "g435",
+      "category": "review",
+      "question": "Would you like ___ cup of tea?",
+      "options": ["a", "an", "the", "some"],
+      "answer": "a",
+      "explanation": "Mạo từ 'a' đứng trước danh từ đếm được số ít bắt đầu bằng phụ âm."
+    },
+    {
+      "id": "g436",
+      "category": "review",
+      "question": "I ___ my keys. I can't find them.",
+      "options": ["lose", "lost", "have lost", "am losing"],
+      "answer": "have lost",
+      "explanation": "Hành động vừa mới xảy ra hoặc để lại kết quả ở hiện tại."
+    },
+    {
+      "id": "g437",
+      "category": "review",
+      "question": "He ___ football every Sunday.",
+      "options": ["play", "plays", "playing", "played"],
+      "answer": "plays",
+      "explanation": "Thì Hiện tại đơn chỉ thói quen."
+    },
+    {
+      "id": "g438",
+      "category": "review",
+      "question": "The children ___ their breakfast now.",
+      "options": ["eat", "eats", "are eating", "is eating"],
+      "answer": "are eating",
+      "explanation": "Thì Hiện tại tiếp diễn với dấu hiệu 'now'."
+    },
+    {
+      "id": "g439",
+      "category": "review",
+      "question": "If it ___ tomorrow, we will stay at home.",
+      "options": ["rain", "rains", "rained", "will rain"],
+      "answer": "rains",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g440",
+      "category": "review",
+      "question": "This is the ___ movie I've ever seen.",
+      "options": ["exciting", "more exciting", "most exciting", "excitingest"],
+      "answer": "most exciting",
+      "explanation": "So sánh nhất với tính từ dài."
+    },
+    {
+      "id": "g441",
+      "category": "review",
+      "question": "She ___ her room yesterday morning.",
+      "options": ["clean", "cleans", "cleaned", "cleaning"],
+      "answer": "cleaned",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g442",
+      "category": "review",
+      "question": "We ___ to the park if the weather is nice.",
+      "options": ["go", "will go", "went", "goes"],
+      "answer": "will go",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g443",
+      "category": "review",
+      "question": "He is interested ___ learning English.",
+      "options": ["in", "on", "at", "with"],
+      "answer": "in",
+      "explanation": "Cấu trúc 'interested in something'."
+    },
+    {
+      "id": "g444",
+      "category": "review",
+      "question": "The teacher ___ us a lot of homework today.",
+      "options": ["give", "gives", "gave", "has given"],
+      "answer": "has given",
+      "explanation": "Hành động vừa xảy ra trong ngày."
+    },
+    {
+      "id": "g445",
+      "category": "review",
+      "question": "I ___ swim when I was 6 years old.",
+      "options": ["can", "could", "must", "should"],
+      "answer": "could",
+      "explanation": "Khả năng trong quá khứ."
+    },
+    {
+      "id": "g446",
+      "category": "review",
+      "question": "They ___ their dinner when I arrived.",
+      "options": ["eat", "ate", "were eating", "have eaten"],
+      "answer": "were eating",
+      "explanation": "Hành động đang xảy ra thì hành động khác xen vào trong quá khứ."
+    },
+    {
+      "id": "g447",
+      "category": "review",
+      "question": "She ___ a letter to her friend now.",
+      "options": ["write", "writes", "is writing", "are writing"],
+      "answer": "is writing",
+      "explanation": "Thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g448",
+      "category": "review",
+      "question": "I ___ to the radio while I was driving.",
+      "options": ["listen", "listened", "was listening", "were listening"],
+      "answer": "was listening",
+      "explanation": "Hai hành động xảy ra song song trong quá khứ."
+    },
+    {
+      "id": "g449",
+      "category": "review",
+      "question": "He ___ his work yet.",
+      "options": ["finish", "finished", "hasn't finished", "didn't finish"],
+      "answer": "hasn't finished",
+      "explanation": "Thì Hiện tại hoàn thành với 'yet'."
+    },
+    {
+      "id": "g450",
+      "category": "review",
+      "question": "The sun ___ in the East.",
+      "options": ["rise", "rises", "rising", "rose"],
+      "answer": "rises",
+      "explanation": "Sự thật hiển nhiên dùng thì Hiện tại đơn."
+    },
+    {
+      "id": "g451",
+      "category": "review",
+      "question": "I ___ my grandmother next weekend.",
+      "options": ["visit", "visited", "will visit", "am visiting"],
+      "answer": "will visit",
+      "explanation": "Thì Tương lai đơn."
+    },
+    {
+      "id": "g452",
+      "category": "review",
+      "question": "She ___ very well.",
+      "options": ["sing", "sings", "singing", "sang"],
+      "answer": "sings",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g453",
+      "category": "review",
+      "question": "We ___ a movie last night.",
+      "options": ["watch", "watches", "watched", "watching"],
+      "answer": "watched",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g454",
+      "category": "review",
+      "question": "If I ___ a bird, I would fly.",
+      "options": ["am", "is", "was", "were"],
+      "answer": "were",
+      "explanation": "Câu điều kiện loại 2."
+    },
+    {
+      "id": "g455",
+      "category": "review",
+      "question": "The cake ___ by my mother.",
+      "options": ["is made", "makes", "making", "made"],
+      "answer": "is made",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g456",
+      "category": "review",
+      "question": "He is the ___ boy in the class.",
+      "options": ["tall", "taller", "tallest", "more tall"],
+      "answer": "tallest",
+      "explanation": "So sánh nhất."
+    },
+    {
+      "id": "g457",
+      "category": "review",
+      "question": "I ___ to school by bus every day.",
+      "options": ["go", "goes", "going", "went"],
+      "answer": "go",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g458",
+      "category": "review",
+      "question": "She ___ her homework now.",
+      "options": ["do", "does", "is doing", "are doing"],
+      "answer": "is doing",
+      "explanation": "Thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g459",
+      "category": "review",
+      "question": "They ___ to Paris last summer.",
+      "options": ["go", "went", "gone", "going"],
+      "answer": "went",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g460",
+      "category": "review",
+      "question": "I ___ my lunch yet.",
+      "options": ["eat", "ate", "haven't eaten", "didn't eat"],
+      "answer": "haven't eaten",
+      "explanation": "Thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g461",
+      "category": "review",
+      "question": "The flowers ___ every morning.",
+      "options": ["are watered", "water", "watering", "watered"],
+      "answer": "are watered",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g462",
+      "category": "review",
+      "question": "She ___ English since 2010.",
+      "options": ["learn", "learned", "has learned", "is learning"],
+      "answer": "has learned",
+      "explanation": "Thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g463",
+      "category": "review",
+      "question": "I ___ a new book tomorrow.",
+      "options": ["buy", "bought", "will buy", "am buying"],
+      "answer": "will buy",
+      "explanation": "Thì Tương lai đơn."
+    },
+    {
+      "id": "g464",
+      "category": "review",
+      "question": "He ___ very fast.",
+      "options": ["run", "runs", "running", "ran"],
+      "answer": "runs",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g465",
+      "category": "review",
+      "question": "We ___ dinner when the phone rang.",
+      "options": ["have", "had", "were having", "have had"],
+      "answer": "were having",
+      "explanation": "Quá khứ tiếp diễn xen kẽ quá khứ đơn."
+    },
+    {
+      "id": "g466",
+      "category": "review",
+      "question": "If you ___ hard, you will succeed.",
+      "options": ["work", "works", "worked", "working"],
+      "answer": "work",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g467",
+      "category": "review",
+      "question": "The car ___ by my father yesterday.",
+      "options": ["is washed", "was washed", "washed", "washing"],
+      "answer": "was washed",
+      "explanation": "Câu bị động quá khứ đơn."
+    },
+    {
+      "id": "g468",
+      "category": "review",
+      "question": "She is the ___ beautiful girl I know.",
+      "options": ["more", "most", "very", "much"],
+      "answer": "most",
+      "explanation": "So sánh nhất với tính từ dài."
+    },
+    {
+      "id": "g469",
+      "category": "review",
+      "question": "I ___ my keys this morning.",
+      "options": ["lose", "lost", "have lost", "am losing"],
+      "answer": "lost",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g470",
+      "category": "review",
+      "question": "They ___ football in the park now.",
+      "options": ["play", "plays", "are playing", "is playing"],
+      "answer": "are playing",
+      "explanation": "Thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g471",
+      "category": "review",
+      "question": "He ___ to bed at 10 PM every night.",
+      "options": ["go", "goes", "going", "went"],
+      "answer": "goes",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g472",
+      "category": "review",
+      "question": "We ___ a new house last year.",
+      "options": ["buy", "bought", "have bought", "buying"],
+      "answer": "bought",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g473",
+      "category": "review",
+      "question": "I ___ my homework for two hours.",
+      "options": ["do", "did", "have done", "am doing"],
+      "answer": "have done",
+      "explanation": "Thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g474",
+      "category": "review",
+      "question": "The window ___ by the wind.",
+      "options": ["is broken", "breaks", "breaking", "broken"],
+      "answer": "is broken",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g475",
+      "category": "review",
+      "question": "She ___ to the party tonight.",
+      "options": ["go", "goes", "will go", "went"],
+      "answer": "will go",
+      "explanation": "Thì Tương lai đơn."
+    },
+    {
+      "id": "g476",
+      "category": "review",
+      "question": "He ___ a book when I saw him.",
+      "options": ["read", "reads", "was reading", "were reading"],
+      "answer": "was reading",
+      "explanation": "Quá khứ tiếp diễn."
+    },
+    {
+      "id": "g477",
+      "category": "review",
+      "question": "If I ___ rich, I would travel the world.",
+      "options": ["am", "is", "was", "were"],
+      "answer": "were",
+      "explanation": "Câu điều kiện loại 2."
+    },
+    {
+      "id": "g478",
+      "category": "review",
+      "question": "The letters ___ every day.",
+      "options": ["are sent", "send", "sending", "sent"],
+      "answer": "are sent",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g479",
+      "category": "review",
+      "question": "She is ___ than her brother.",
+      "options": ["smart", "smarter", "smartest", "more smart"],
+      "answer": "smarter",
+      "explanation": "So sánh hơn."
+    },
+    {
+      "id": "g480",
+      "category": "review",
+      "question": "I ___ my breakfast at 7 AM.",
+      "options": ["have", "has", "had", "having"],
+      "answer": "have",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g481",
+      "category": "review",
+      "question": "They ___ a song now.",
+      "options": ["sing", "sings", "are singing", "is singing"],
+      "answer": "are singing",
+      "explanation": "Thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g482",
+      "category": "review",
+      "question": "We ___ to the beach last Sunday.",
+      "options": ["go", "went", "gone", "going"],
+      "answer": "went",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g483",
+      "category": "review",
+      "question": "I ___ my keys. Can you help me?",
+      "options": ["lose", "lost", "have lost", "am losing"],
+      "answer": "have lost",
+      "explanation": "Thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g484",
+      "category": "review",
+      "question": "The room ___ every week.",
+      "options": ["is cleaned", "cleans", "cleaning", "cleaned"],
+      "answer": "is cleaned",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g485",
+      "category": "review",
+      "question": "She ___ a new dress for the party.",
+      "options": ["buy", "bought", "will buy", "buying"],
+      "answer": "will buy",
+      "explanation": "Thì Tương lai đơn."
+    },
+    {
+      "id": "g486",
+      "category": "review",
+      "question": "He ___ his homework when I called.",
+      "options": ["do", "does", "was doing", "were doing"],
+      "answer": "was doing",
+      "explanation": "Quá khứ tiếp diễn."
+    },
+    {
+      "id": "g487",
+      "category": "review",
+      "question": "If you ___ me, I will help you.",
+      "options": ["ask", "asks", "asked", "asking"],
+      "answer": "ask",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g488",
+      "category": "review",
+      "question": "The bridge ___ in 2000.",
+      "options": ["is built", "was built", "built", "building"],
+      "answer": "was built",
+      "explanation": "Câu bị động quá khứ đơn."
+    },
+    {
+      "id": "g489",
+      "category": "review",
+      "question": "She is the ___ student in the class.",
+      "options": ["intelligent", "more intelligent", "most intelligent", "intelligentest"],
+      "answer": "most intelligent",
+      "explanation": "So sánh nhất."
+    },
+    {
+      "id": "g490",
+      "category": "review",
+      "question": "I ___ my coffee without sugar.",
+      "options": ["drink", "drinks", "drinking", "drank"],
+      "answer": "drink",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g491",
+      "category": "review",
+      "question": "They ___ their homework at the moment.",
+      "options": ["do", "does", "are doing", "is doing"],
+      "answer": "are doing",
+      "explanation": "Thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g492",
+      "category": "review",
+      "question": "We ___ a great time yesterday.",
+      "options": ["have", "has", "had", "having"],
+      "answer": "had",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g493",
+      "category": "review",
+      "question": "I ___ that movie three times.",
+      "options": ["see", "saw", "have seen", "am seeing"],
+      "answer": "have seen",
+      "explanation": "Thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g494",
+      "category": "review",
+      "question": "The house ___ every year.",
+      "options": ["is painted", "paints", "painting", "painted"],
+      "answer": "is painted",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g495",
+      "category": "review",
+      "question": "She ___ to the doctor tomorrow.",
+      "options": ["go", "goes", "will go", "went"],
+      "answer": "will go",
+      "explanation": "Thì Tương lai đơn."
+    },
+    {
+      "id": "g496",
+      "category": "review",
+      "question": "He ___ a shower when the water stopped.",
+      "options": ["have", "has", "was having", "were having"],
+      "answer": "was having",
+      "explanation": "Quá khứ tiếp diễn."
+    },
+    {
+      "id": "g497",
+      "category": "review",
+      "question": "If I ___ you, I would tell the truth.",
+      "options": ["am", "is", "was", "were"],
+      "answer": "were",
+      "explanation": "Câu điều kiện loại 2."
+    },
+    {
+      "id": "g498",
+      "category": "review",
+      "question": "The dinner ___ at 7 PM every day.",
+      "options": ["is served", "serves", "serving", "served"],
+      "answer": "is served",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g499",
+      "category": "review",
+      "question": "She is ___ than her friend.",
+      "options": ["happy", "happier", "happiest", "more happy"],
+      "answer": "happier",
+      "explanation": "So sánh hơn."
+    },
+    {
+      "id": "g500",
+      "category": "review",
+      "question": "I ___ my teeth twice a day.",
+      "options": ["brush", "brushes", "brushing", "brushed"],
+      "answer": "brush",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g501",
+      "category": "review",
+      "question": "They ___ a game right now.",
+      "options": ["play", "plays", "are playing", "is playing"],
+      "answer": "are playing",
+      "explanation": "Thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g502",
+      "category": "review",
+      "question": "We ___ to the museum last month.",
+      "options": ["go", "went", "gone", "going"],
+      "answer": "went",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g503",
+      "category": "review",
+      "question": "I ___ my homework already.",
+      "options": ["do", "did", "have done", "am doing"],
+      "answer": "have done",
+      "explanation": "Thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g504",
+      "category": "review",
+      "question": "The car ___ by a professional.",
+      "options": ["is repaired", "repairs", "repairing", "repaired"],
+      "answer": "is repaired",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g505",
+      "category": "review",
+      "question": "She ___ a new phone next week.",
+      "options": ["buy", "bought", "will buy", "buying"],
+      "answer": "will buy",
+      "explanation": "Thì Tương lai đơn."
+    },
+    {
+      "id": "g506",
+      "category": "review",
+      "question": "He ___ TV when the lights went out.",
+      "options": ["watch", "watches", "was watching", "were watching"],
+      "answer": "was watching",
+      "explanation": "Quá khứ tiếp diễn."
+    },
+    {
+      "id": "g507",
+      "category": "review",
+      "question": "If you ___ early, you will catch the train.",
+      "options": ["leave", "leaves", "left", "leaving"],
+      "answer": "leave",
+      "explanation": "Câu điều kiện loại 1."
+    },
+    {
+      "id": "g508",
+      "category": "review",
+      "question": "The book ___ in 1950.",
+      "options": ["is written", "was written", "wrote", "writing"],
+      "answer": "was written",
+      "explanation": "Câu bị động quá khứ đơn."
+    },
+    {
+      "id": "g509",
+      "category": "review",
+      "question": "She is the ___ person I know.",
+      "options": ["nice", "nicer", "nicest", "more nice"],
+      "answer": "nicest",
+      "explanation": "So sánh nhất."
+    },
+    {
+      "id": "g510",
+      "category": "review",
+      "question": "I ___ my cat every morning.",
+      "options": ["feed", "feeds", "feeding", "fed"],
+      "answer": "feed",
+      "explanation": "Thì Hiện tại đơn."
+    },
+    {
+      "id": "g511",
+      "category": "review",
+      "question": "They ___ for the bus now.",
+      "options": ["wait", "waits", "are waiting", "is waiting"],
+      "answer": "are waiting",
+      "explanation": "Thì Hiện tại tiếp diễn."
+    },
+    {
+      "id": "g512",
+      "category": "review",
+      "question": "We ___ a lot of fun at the party.",
+      "options": ["have", "has", "had", "having"],
+      "answer": "had",
+      "explanation": "Thì Quá khứ đơn."
+    },
+    {
+      "id": "g513",
+      "category": "review",
+      "question": "I ___ my room today.",
+      "options": ["clean", "cleaned", "have cleaned", "am cleaning"],
+      "answer": "have cleaned",
+      "explanation": "Thì Hiện tại hoàn thành."
+    },
+    {
+      "id": "g514",
+      "category": "review",
+      "question": "The window ___ every morning.",
+      "options": ["is opened", "opens", "opening", "opened"],
+      "answer": "is opened",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g515",
+      "category": "review",
+      "question": "She ___ to the concert tonight.",
+      "options": ["go", "goes", "will go", "went"],
+      "answer": "will go",
+      "explanation": "Thì Tương lai đơn."
+    },
+    {
+      "id": "g516",
+      "category": "review",
+      "question": "He ___ his bike when it started to rain.",
+      "options": ["ride", "rides", "was riding", "were riding"],
+      "answer": "was riding",
+      "explanation": "Quá khứ tiếp diễn."
+    },
+    {
+      "id": "g517",
+      "category": "review",
+      "question": "If I ___ a million dollars, I would buy a boat.",
+      "options": ["have", "has", "had", "having"],
+      "answer": "had",
+      "explanation": "Câu điều kiện loại 2."
+    },
+    {
+      "id": "g518",
+      "category": "review",
+      "question": "The mail ___ at 10 AM every day.",
+      "options": ["is delivered", "delivers", "delivering", "delivered"],
+      "answer": "is delivered",
+      "explanation": "Câu bị động hiện tại đơn."
+    },
+    {
+      "id": "g519",
+      "category": "review",
+      "question": "She is ___ than her sister.",
+      "options": ["pretty", "prettier", "prettiest", "more pretty"],
+      "answer": "prettier",
+      "explanation": "So sánh hơn."
+    },
+    {
+      "id": "g520",
+      "category": "review",
+      "question": "I ___ my face every morning.",
+      "options": ["wash", "washes", "washing", "washed"],
+      "answer": "wash",
+      "explanation": "Thì Hiện tại đơn."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "lq001",
+    "topic": "School",
+    "audioText": "book",
+    "question": "Listen and choose the correct word",
+    "options": ["book", "pen", "bag", "desk"],
+    "answer": "book",
+    "explanation": "You heard 'book'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq002",
+    "topic": "School",
+    "audioText": "pen",
+    "question": "Listen and choose the correct word",
+    "options": ["pencil", "pen", "ruler", "eraser"],
+    "answer": "pen",
+    "explanation": "You heard 'pen'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq003",
+    "topic": "School",
+    "audioText": "pencil",
+    "question": "Listen and choose the correct word",
+    "options": ["pen", "pencil", "book", "desk"],
+    "answer": "pencil",
+    "explanation": "You heard 'pencil'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq004",
+    "topic": "School",
+    "audioText": "teacher",
+    "question": "Listen and choose the correct word",
+    "options": ["student", "teacher", "desk", "chair"],
+    "answer": "teacher",
+    "explanation": "You heard 'teacher'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq005",
+    "topic": "School",
+    "audioText": "student",
+    "question": "Listen and choose the correct word",
+    "options": ["teacher", "student", "pen", "book"],
+    "answer": "student",
+    "explanation": "You heard 'student'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq006",
+    "topic": "Color",
+    "audioText": "red",
+    "question": "Listen and choose the correct word",
+    "options": ["blue", "red", "green", "black"],
+    "answer": "red",
+    "explanation": "You heard 'red'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq007",
+    "topic": "Color",
+    "audioText": "blue",
+    "question": "Listen and choose the correct word",
+    "options": ["blue", "yellow", "pink", "brown"],
+    "answer": "blue",
+    "explanation": "You heard 'blue'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq008",
+    "topic": "Color",
+    "audioText": "green",
+    "question": "Listen and choose the correct word",
+    "options": ["red", "green", "orange", "black"],
+    "answer": "green",
+    "explanation": "You heard 'green'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq009",
+    "topic": "Number",
+    "audioText": "one",
+    "question": "Listen and choose the correct word",
+    "options": ["one", "two", "three", "four"],
+    "answer": "one",
+    "explanation": "You heard 'one'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq010",
+    "topic": "Number",
+    "audioText": "two",
+    "question": "Listen and choose the correct word",
+    "options": ["one", "two", "five", "six"],
+    "answer": "two",
+    "explanation": "You heard 'two'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq011",
+    "topic": "Family",
+    "audioText": "mother",
+    "question": "Listen and choose the correct word",
+    "options": ["father", "mother", "sister", "brother"],
+    "answer": "mother",
+    "explanation": "You heard 'mother'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq012",
+    "topic": "Family",
+    "audioText": "father",
+    "question": "Listen and choose the correct word",
+    "options": ["mother", "father", "son", "daughter"],
+    "answer": "father",
+    "explanation": "You heard 'father'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq013",
+    "topic": "Body",
+    "audioText": "head",
+    "question": "Listen and choose the correct word",
+    "options": ["hand", "head", "leg", "arm"],
+    "answer": "head",
+    "explanation": "You heard 'head'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq014",
+    "topic": "Body",
+    "audioText": "eye",
+    "question": "Listen and choose the correct word",
+    "options": ["ear", "eye", "nose", "mouth"],
+    "answer": "eye",
+    "explanation": "You heard 'eye'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq015",
+    "topic": "Food",
+    "audioText": "apple",
+    "question": "Listen and choose the correct word",
+    "options": ["banana", "apple", "orange", "rice"],
+    "answer": "apple",
+    "explanation": "You heard 'apple'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq016",
+    "topic": "Food",
+    "audioText": "banana",
+    "question": "Listen and choose the correct word",
+    "options": ["banana", "apple", "bread", "milk"],
+    "answer": "banana",
+    "explanation": "You heard 'banana'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq017",
+    "topic": "Animal",
+    "audioText": "dog",
+    "question": "Listen and choose the correct word",
+    "options": ["cat", "dog", "cow", "pig"],
+    "answer": "dog",
+    "explanation": "You heard 'dog'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq018",
+    "topic": "Animal",
+    "audioText": "cat",
+    "question": "Listen and choose the correct word",
+    "options": ["dog", "cat", "bird", "fish"],
+    "answer": "cat",
+    "explanation": "You heard 'cat'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq019",
+    "topic": "Weather",
+    "audioText": "sunny",
+    "question": "Listen and choose the correct word",
+    "options": ["sunny", "rainy", "windy", "cloudy"],
+    "answer": "sunny",
+    "explanation": "You heard 'sunny'.",
+    "level": "easy"
+  },
+  {
+    "id": "lq020",
+    "topic": "Weather",
+    "audioText": "rainy",
+    "question": "Listen and choose the correct word",
+    "options": ["sunny", "rainy", "cold", "hot"],
+    "answer": "rainy",
+    "explanation": "You heard 'rainy'.",
+    "level": "easy"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "v1",
+    "word": "Apple",
+    "ipa": "/ˈæpl/",
+    "meaning": "Quả táo",
+    "topic": "Fruits",
+    "example": "I eat an apple every day."
+  },
+  {
+    "id": "v2",
+    "word": "Banana",
+    "ipa": "/bəˈnɑːnə/",
+    "meaning": "Quả chuối",
+    "topic": "Fruits",
+    "example": "Monkeys like bananas."
+  },
+  {
+    "id": "v3",
+    "word": "School",
+    "ipa": "/skuːl/",
+    "meaning": "Trường học",
+    "topic": "Places",
+    "example": "I go to school by bus."
+  },
+  {
+    "id": "v4",
+    "word": "Teacher",
+    "ipa": "/ˈtiːtʃə(r)/",
+    "meaning": "Giáo viên",
+    "topic": "People",
+    "example": "My teacher is very kind."
+  },
+  {
+    "id": "v5",
+    "word": "Student",
+    "ipa": "/ˈstjuːdnt/",
+    "meaning": "Học sinh",
+    "topic": "People",
+    "example": "I am a student in grade 5."
+  }
+]
